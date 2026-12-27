@@ -2859,6 +2859,3737 @@
      }
     ]
    }
+  },
+  {
+   "titulo": "Speak to Me",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/574y1r7o2tRA009FW0LE7v",
+   "creado": 1798392397028,
+   "ficha": {
+    "titulo": "Speak to Me",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Collage sonoro",
+    "resumen": "Un minuto de latidos, relojes, monedas y risas que adelanta lo que va a sonar en el resto del disco. La firma solo Nick Mason, y ese crédito acabó en disputa.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Mason sostiene que la montó él, a partir de música que ya existía.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Wright y Waters dicen que el crédito fue un regalo para que Mason cobrara derechos de autor. Waters se arrepintió de haberlo hecho tras su ruptura con el grupo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Los sonidos funcionan como un índice: tiempo, dinero, viaje y locura aparecen aquí antes de tener canción propia.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Empezar y acabar el disco con un corazón invita a oírlo como una vida entera.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Latido",
+      "texto": "El pulso entra desde el silencio y marca el paso a todo lo demás.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Acumulación",
+      "texto": "Se suman el tictac, la caja registradora, las voces que hablan de estar loco, la risa y el helicóptero.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Desembocadura",
+      "texto": "Un grito de Clare Torry y un acorde de piano al revés empujan hacia Breathe.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El corazón",
+      "texto": "No es un corazón: es un bombo tratado en el estudio. Vuelve al final de Eclipse.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Caza los adelantos",
+      "texto": "El reloj es de Time, las monedas y el papel rasgado son de Money, y el helicóptero, de On the Run.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Dos voces",
+      "texto": "Primero habla Chris Adamson, técnico de gira. Le sigue Gerry O'Driscoll, el portero de Abbey Road.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El acorde invertido",
+      "texto": "Es el piano de Wright con la cinta al revés: crece en lugar de apagarse.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Nick Mason",
+      "texto": "Composición, percusión, bucles y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Bucles y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano invertido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Clare Torry",
+      "texto": "Voz, tomada de The Great Gig in the Sky.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Peter Watts",
+      "texto": "Risa. Era el mánager de gira y se le vuelve a oír en Brain Damage.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "El 23 de junio de 1972 ya había un primer collage breve, hecho con trozos de canciones terminadas. La voz de Torry no pudo añadirse hasta su sesión del 21 de enero de 1973.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Waters escribió preguntas en tarjetas. Los entrevistados las leían en silencio y contestaban en voz alta: empezaban por el color favorito y llegaban al miedo a morir.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Paul y Linda McCartney también respondieron, pero Waters descartó sus voces por demasiado prudentes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El disco se estrenó en directo en Brighton el 20 de enero de 1972, más de un año antes de publicarse.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Breathe (In the Air)",
+      "artista": "Pink Floyd",
+      "texto": "Continúa sin pausa. Muchas ediciones las juntan en una sola pista."
+     },
+     {
+      "titulo": "Eclipse",
+      "artista": "Pink Floyd",
+      "texto": "El otro extremo del disco, donde el mismo latido se apaga."
+     },
+     {
+      "titulo": "Brain Damage",
+      "artista": "Pink Floyd",
+      "texto": "La risa de Peter Watts reaparece aquí, ya con una canción sobre la locura alrededor."
+     },
+     {
+      "titulo": "Money",
+      "artista": "Pink Floyd",
+      "texto": "De donde salen las monedas y la caja registradora."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Speak to Me (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Speak_to_Me"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Breathe (In the Air)",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/2ctvdKmETyOzPb2GiJJT53",
+   "creado": 1798392397027,
+   "ficha": {
+    "titulo": "Breathe (In the Air)",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Rock progresivo",
+    "resumen": "La primera canción cantada del disco parece un consejo tranquilo a alguien que acaba de nacer y termina avisándole de una carrera hacia la tumba. Uno de sus acordes sale de Miles Davis.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters habló en 1993 de la ingenuidad algo adolescente del disco y consideraba simples los primeros versos de esta canción. Aclaró que no lo decía para menospreciarlo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La voz podría ser la de un padre o una madre. Empieza dando permiso para sentir y acaba describiendo una vida de trabajo sin descanso.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "También se ha leído como una canción ecologista.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "La banda entra completa tras el acorde invertido de Speak to Me y tarda en dar paso a la voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Anima a respirar, a que las cosas importen y a mirar alrededor antes de elegir un sitio propio.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "El tono cambia. El trabajo se compara con el de un animal que nunca da por terminada la tarea.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "La recompensa por seguir la corriente es llegar antes de tiempo a la muerte.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Dos acordes",
+      "texto": "Casi todo se mece entre mi menor y la mayor. Por eso se nota tanto cuando la armonía cambia antes de la estrofa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El acorde de Miles Davis",
+      "texto": "Wright reconoció que tomó el re séptima con novena aumentada de Kind of Blue. Suena justo antes de volver a mi menor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La guitarra que se desliza",
+      "texto": "Gilmour toca una steel con pedal de volumen, así que las notas aparecen sin ataque.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El temblor",
+      "texto": "La guitarra eléctrica pasa por un Uni-Vibe, el efecto que la hace ondular.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, voces, guitarra eléctrica y steel.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Música, órgano Hammond y piano Fender Rhodes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Chris Thomas",
+      "texto": "Supervisión de la mezcla.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó entre junio de 1972 y enero de 1973 en los estudios de EMI en Abbey Road.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Regresa al final de Time durante un minuto, sin steel y con otros teclados: órgano Farfisa y Wurlitzer.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En el Live 8 de 2005, Pink Floyd la unió por primera vez con su repetición en una sola canción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Waters firma todas las letras del disco, que nació de las presiones de la vida del grupo y de los problemas de salud mental de Syd Barrett.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Time",
+      "artista": "Pink Floyd",
+      "texto": "Termina con la vuelta de esta canción, ya de noche y en casa."
+     },
+     {
+      "titulo": "Any Colour You Like",
+      "artista": "Pink Floyd",
+      "texto": "Usa casi los mismos acordes, un tono más abajo y con más ritmo."
+     },
+     {
+      "titulo": "All Blues",
+      "artista": "Miles Davis",
+      "texto": "De Kind of Blue. Aquí está el acorde que Wright se llevó."
+     },
+     {
+      "titulo": "Speak to Me",
+      "artista": "Pink Floyd",
+      "texto": "El collage que la precede y le abre la puerta."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Breathe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Breathe_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "On the Run",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/73OIUNKRi2y24Cu9cOLrzM",
+   "creado": 1798392397026,
+   "ficha": {
+    "titulo": "On the Run",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Electrónica experimental",
+    "resumen": "Ocho notas metidas en un sintetizador y aceleradas hasta parecer una huida. Habla de los viajes en avión sin que nadie cante, y acaba en una explosión.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La pieza trata de la presión de viajar en avión. Wright contaba que esos viajes traían a menudo el miedo a la muerte.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El pulso no descansa ni cambia de notas. Se parece menos a un viaje que a la ansiedad de quien no puede bajarse.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Arranque",
+      "texto": "La secuencia aparece ya a toda velocidad, con pasos de alguien que corre.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Megafonía",
+      "texto": "Una voz de aeropuerto pide tener listos el equipaje y el pasaporte para un vuelo a Roma, El Cairo y Lagos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La carcajada",
+      "texto": "Hacia 1:53 habla y se ríe Roger «The Hat» Manifold, técnico de gira.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Impacto",
+      "texto": "Una explosión, un acorde de guitarra que se apaga y los relojes de Time.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La secuencia",
+      "texto": "Son siempre las mismas ocho notas a 165 pulsos por minuto. Lo que se mueve es el filtro, que las abre y las cierra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El falso plato",
+      "texto": "El charles que marca el ritmo tampoco es una batería: sale de ruido blanco dentro del sintetizador.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Vehículos que pasan",
+      "texto": "Otros sintetizadores imitan el efecto Doppler. Con auriculares cruzan de un oído al otro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Guitarra irreconocible",
+      "texto": "Es un pie de micro arrastrado por el mástil, con la cinta al revés.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Composición, sintetizador Synthi AKS y guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Composición, sintetizador VCS 3 y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond con altavoz Leslie.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Percusión y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Peter James",
+      "texto": "Pasos. Era ayudante de ingeniería y corrió por la cámara de eco del estudio.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Gilmour tuvo la idea de la secuencia y Waters la mejoró con otras notas. Por eso firman los dos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Hasta entonces, en los conciertos ocupaba su lugar The Travel Sequence, una improvisación de guitarra y piano eléctrico.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Los últimos añadidos se grabaron el 9 de febrero de 1973, el día en que terminaron las sesiones del disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Desde 1973, en los conciertos un avión de maqueta cruzaba el recinto y parecía estrellarse. En la gira de A Momentary Lapse of Reason lo sustituyó una cama voladora.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Welcome to the Machine",
+      "artista": "Pink Floyd",
+      "texto": "Dos años después, otra máquina que marca el pulso en lugar de la batería."
+     },
+     {
+      "titulo": "Time",
+      "artista": "Pink Floyd",
+      "texto": "Los relojes que suenan tras la explosión ya son suyos."
+     },
+     {
+      "titulo": "One of These Days",
+      "artista": "Pink Floyd",
+      "texto": "Otro instrumental levantado sobre una sola figura repetida, esta vez con dos bajos."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "On the Run (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/On_the_Run_(instrumental)"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Time",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/3TO7bbrUKrOSPGRTB5MeCz",
+   "creado": 1798392397025,
+   "ficha": {
+    "titulo": "Time",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Rock progresivo",
+    "resumen": "Waters se acercaba a los treinta cuando entendió que la vida no estaba por empezar: llevaba años en marcha. La canción lo cuenta con relojes, dos cantantes y uno de los grandes solos de Gilmour.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó que a los 28 o 29 años se dio cuenta de que ya no se preparaba para la vida, sino que estaba dentro de ella.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La letra pasa de la segunda persona a la primera. Quien regañaba a un joven por perder el tiempo acaba admitiendo que a él le ocurre lo mismo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Se suele entender como una llamada a tomar las riendas en vez de esperar a que algo pase.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Relojes y percusión",
+      "texto": "Suenan las alarmas y después Mason ocupa unos dos minutos casi en solitario.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Alguien deja pasar las horas en su ciudad, a la espera de que otro le diga por dónde ir.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Primer puente",
+      "texto": "Hay juventud y tiempo de sobra, hasta que un día han pasado diez años.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Intenta recuperar lo perdido y descubre que el único que se desgasta es él.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segundo puente",
+      "texto": "Los planes se quedan a medias, y la canción también se acaba con algo por decir.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Regreso de Breathe",
+      "texto": "El narrador ha vuelto a su casa y descansa. La religión aparece de fondo, como el consuelo de otros.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Los relojes",
+      "texto": "Cada uno se grabó por separado en una tienda de antigüedades. Sepáralos antes de que suenen todos juntos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El tictac",
+      "texto": "Lo hace Waters con las cuerdas del bajo apagadas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Rototoms",
+      "texto": "Son tambores sin casco que se afinan al girarlos. Mason toca con ellos casi una melodía.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Cambio de cantante",
+      "texto": "Gilmour canta las estrofas con aspereza y Wright los puentes, más suaves, sobre un coro femenino.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, música, bajo y sintetizador VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, voz principal en las estrofas y guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Música, voz principal en los puentes, órgano Farfisa, Wurlitzer y VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Música, batería y rototoms.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Doris Troy, Lesley Duncan, Liza Strike y Barry St. John",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido y autor de la grabación de los relojes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Parsons había grabado los relojes como prueba de sonido cuadrafónico, sin pensar en este disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Antes de los rototoms, el grupo probó con boo-bams, unos tambores pequeños y afinados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se grabó entre junio de 1972 y febrero de 1973. En Estados Unidos salió como sencillo en febrero de 1974, junto a Us and Them.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Es la única canción del disco que firman los cuatro, y la última de Pink Floyd con ese crédito.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En directo la acompañaba una película de animación de Ian Emes proyectada detrás del grupo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Breathe (In the Air)",
+      "artista": "Pink Floyd",
+      "texto": "Su melodía regresa en el último minuto."
+     },
+     {
+      "titulo": "Childhood's End",
+      "artista": "Pink Floyd",
+      "texto": "Un año antes, Gilmour ya cantaba sobre dejar atrás la juventud."
+     },
+     {
+      "titulo": "Wot's... Uh the Deal",
+      "artista": "Pink Floyd",
+      "texto": "Otro hombre que envejece mientras persigue lo que quería."
+     },
+     {
+      "titulo": "Dogs",
+      "artista": "Pink Floyd",
+      "texto": "La factura llega más tarde y es más dura: una vida entera compitiendo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Time (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Time_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     },
+     {
+      "titulo": "Breathe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Breathe_(Pink_Floyd_song)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "The Great Gig in the Sky",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/2TjdnqlpwOjhijHCwHCP2d",
+   "creado": 1798392397024,
+   "ficha": {
+    "titulo": "The Great Gig in the Sky",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Rock progresivo, góspel",
+    "resumen": "Clare Torry improvisó sobre el piano de Wright una voz sin palabras, cobró 30 libras y se marchó convencida de que no la usarían. En 2005 consiguió figurar como coautora.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Los primeros títulos de Wright ya apuntaban al tema: The Mortality Sequence y The Religion Song.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La voz recorre el miedo, la rabia y la calma sin una sola palabra. Cabe oírla como alguien que se resiste a morir y acaba aceptándolo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Las voces habladas quitan solemnidad: hay quien dice no tener miedo, sin más.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Piano y voz hablada",
+      "texto": "Gerry O'Driscoll, portero de Abbey Road, responde a la pregunta de si teme a la muerte.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Estallido",
+      "texto": "Entran la batería y Torry, que canta con toda la fuerza desde el principio.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Calma",
+      "texto": "El grupo se retira y la voz baja casi al susurro.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "El piano se queda y la voz se va apagando. Aquí terminaba la cara A del vinilo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Una voz como instrumento",
+      "texto": "Torry decidió cantar como si lo fuera. Fíjate en que nunca forma palabras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las costuras",
+      "texto": "Lo que suena combina tres tomas, la última interrumpida a la mitad.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El lap steel",
+      "texto": "Gilmour acompaña el piano del principio con notas largas que se deslizan.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La frase enterrada",
+      "texto": "Patricia Watts, mujer del mánager de gira, dice que nunca ha dicho que le asustara morir. Está muy baja en la mezcla.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Richard Wright",
+      "texto": "Composición, piano y órgano Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Clare Torry",
+      "texto": "Voz y composición vocal, acreditada desde 2005.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Lap steel.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Chris Thomas",
+      "texto": "Supervisión de la mezcla.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "A principios de 1972 era un instrumental de órgano con fragmentos de la Biblia y discursos de Malcolm Muggeridge. En septiembre ya era una pieza de piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Probaron a ponerle grabaciones de astronautas de la NASA. No funcionó.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Parsons propuso a Torry, de 25 años. Grabó el domingo 21 de enero de 1973, a pocas semanas de la entrega del disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Supo que su voz estaba en el disco al ver su nombre en los créditos, en una tienda. En 2004 demandó al grupo y a EMI, y hubo acuerdo antes del juicio.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En la gira de 1974 la cantaban Venetta Fields y Carlena Williams. Torry volvió a hacerlo con Pink Floyd en Knebworth en 1990.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Sonó en el funeral de Wright, cantada por Durga McBroom, tal como él había pedido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Us and Them",
+      "artista": "Pink Floyd",
+      "texto": "La otra gran pieza de piano que Wright aportó al disco."
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "Fields y Williams pasaron de cantar esta en directo a grabar aquella."
+     },
+     {
+      "titulo": "Speak to Me",
+      "artista": "Pink Floyd",
+      "texto": "Adelanta un fragmento de la voz de Torry en el primer minuto del disco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "The Great Gig in the Sky (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Gig_in_the_Sky"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Money",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/0vFOzaXqZHahrZp6enQwQb",
+   "creado": 1798392397023,
+   "ficha": {
+    "titulo": "Money",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Blues rock",
+    "resumen": "Una sátira del dinero que hizo ganar mucho al grupo: fue su primer éxito en las listas de Estados Unidos. Arranca con un bucle de monedas y va casi entera en siete tiempos.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters contó que escribirla le hizo pensar en si estaba del lado del socialismo o del capitalismo. Reconoció que a la vez deseaba tener un Bentley.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El narrador no critica el dinero, lo disfruta. La burla está en lo rápido que pasa de los buenos consejos al avión privado.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Al final repite el tópico de que el dinero es la raíz de los males, pero se queja de que nadie suba los sueldos.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Bucle",
+      "texto": "Monedas, caja registradora, papel rasgado y máquina de sumar marcan el compás antes de que entre el bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Consigue un buen empleo, guarda lo tuyo y haz planes de lujo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "El tono se endurece: que nadie toque su parte.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Solos",
+      "texto": "Primero el saxo de Dick Parry, todavía en siete. Después la guitarra, ya en cuatro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tercera estrofa y voces",
+      "texto": "Llega la moraleja, y varias personas cuentan peleas en las que creen haber tenido razón.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Cuenta hasta siete",
+      "texto": "El riff de bajo dura siete tiempos. Cuando empieza el solo de guitarra pasa a cuatro y la canción parece soltarse.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tres solos en uno",
+      "texto": "El primero lleva eco y está doblado. El segundo suena seco y cercano. El tercero sube a lo más agudo con una guitarra de 24 trastes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Un blues disfrazado",
+      "texto": "Debajo del compás raro hay un blues de doce compases en si menor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El Wurlitzer",
+      "texto": "Wright toca el piano eléctrico a través de un pedal wah-wah.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, música, bajo y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz y guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano eléctrico Wurlitzer.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Dick Parry",
+      "texto": "Saxo tenor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Chris Thomas",
+      "texto": "Supervisión de la mezcla.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters grabó la maqueta en el cobertizo de su jardín. Le parecía remilgada y muy inglesa frente al blues que acabó haciendo el grupo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "El bucle se montó cortando y pegando cinta con grabaciones hechas por Waters.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Las sesiones empezaron el 6 de junio de 1972 y Parry añadió el saxo el 27 de octubre.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En 1981, Gilmour la regrabó tocando casi todo él, porque Capitol no quiso ceder la original para un recopilatorio de Columbia.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El sencillo salió en Estados Unidos el 7 de mayo de 1973 y llegó al número 13. El álbum había alcanzado el número 1 el 28 de abril.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "El 6 de julio de 1977, en Montreal, Waters escupió a un espectador. Ese incidente contribuyó a la idea de The Wall.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Have a Cigar",
+      "artista": "Pink Floyd",
+      "texto": "La continuación, según Waters: el directivo que pide más después de este éxito."
+     },
+     {
+      "titulo": "Us and Them",
+      "artista": "Pink Floyd",
+      "texto": "Las voces habladas del final la enlazan con ella."
+     },
+     {
+      "titulo": "Pigs (Three Different Ones)",
+      "artista": "Pink Floyd",
+      "texto": "Waters vuelve a la sátira en 1977, ya con menos humor."
+     },
+     {
+      "titulo": "Free Four",
+      "artista": "Pink Floyd",
+      "texto": "Un año antes, otra letra amarga de Waters sobre una música que invita a moverse."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Money (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Money_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Us and Them",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/1TKTiKp3zbNgrBH2IwSwIx",
+   "creado": 1798392397022,
+   "ficha": {
+    "titulo": "Us and Them",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Rock progresivo, jazz",
+    "resumen": "Antonioni rechazó esta música de Wright para Zabriskie Point. El grupo la rescató para este disco y Waters le puso una letra sobre la guerra, los prejuicios y mirar hacia otro lado.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters ha explicado cada estrofa. La primera trata de ir a la guerra y de la falta de comunicación en el frente; la segunda, de las libertades civiles y el racismo; la última, de pasar junto a un vagabundo sin ayudarlo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La letra avanza por parejas de contrarios que se deshacen al mirarlas de cerca. Nadie eligió su bando.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "La dulzura de la música choca con lo que se cuenta, y las estrofas suenan casi como una nana.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Hombres corrientes en el frente y un general que mueve líneas sobre un mapa, lejos de los muertos.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Una pelea de palabras y colores en la que ya no se sabe quién es quién.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Voz hablada",
+      "texto": "Roger «The Hat» Manifold cuenta su altercado con un conductor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tercera estrofa",
+      "texto": "La indiferencia en la calle: alguien con prisa ignora a un hombre pobre, y eso tiene consecuencias.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El eco de la voz",
+      "texto": "Las palabras de Gilmour se repiten y se alejan, y dejan huecos que ocupa el órgano.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Suave y fuerte",
+      "texto": "Las estrofas flotan sobre una nota fija de bajo. En los estribillos entran de golpe los coros y la banda entera.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Un acorde de jazz",
+      "texto": "El re menor con séptima mayor es el que enturbia la calma de cada estrofa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El saxo de Parry",
+      "texto": "En Money ruge y aquí apenas sopla. Es el mismo músico, también con el tenor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Richard Wright",
+      "texto": "Música, piano, órgano Hammond y segunda voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz principal y guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Dick Parry",
+      "texto": "Saxo tenor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Doris Troy, Lesley Duncan, Liza Strike y Barry St. John",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Wright la compuso al piano en 1969 con el título The Violent Sequence. El grupo la tocó en directo a principios de 1970, sin letra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "A comienzos de 1972 la cantaban Waters y Wright. En el disco, la voz principal es de Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Salió como sencillo en Estados Unidos en febrero de 1974.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Con 7:49, es la pieza más larga del disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "En la gira de 1977 la reservaban para los bises, a menudo para calmar al público.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Any Colour You Like",
+      "artista": "Pink Floyd",
+      "texto": "Empieza sin pausa cuando esta termina."
+     },
+     {
+      "titulo": "The Great Gig in the Sky",
+      "artista": "Pink Floyd",
+      "texto": "El otro piano de Wright en el disco, esta vez sin letra."
+     },
+     {
+      "titulo": "Money",
+      "artista": "Pink Floyd",
+      "texto": "La anterior. Comparten saxofonista y voces habladas."
+     },
+     {
+      "titulo": "Echoes",
+      "artista": "Pink Floyd",
+      "texto": "Waters ya buscaba aquí la manera de que dos desconocidos se reconocieran."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Us and Them (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Us_and_Them_(song)"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     },
+     {
+      "titulo": "Money (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Money_(Pink_Floyd_song)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Any Colour You Like",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/6FBPOJLxUZEair6x4kLDhf",
+   "creado": 1798392397021,
+   "ficha": {
+    "titulo": "Any Colour You Like",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Rock psicodélico, funk",
+    "resumen": "Tres minutos y medio de sintetizador y guitarra sobre los acordes de Breathe. El título viene de un vendedor ambulante que ofrecía elegir entre vajillas del mismo color.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters recordó a los vendedores que llegaban en furgoneta a Cambridge. Ofrecían la vajilla en cualquier color, siempre que fuera azul. Para él, la frase habla de una elección que no existe.",
+       "nivel": "probable",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Colocada entre Us and Them y Brain Damage, es el último respiro antes de que el disco se ocupe de la locura.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Un instrumental con ese título deja al oyente elegir el significado, o creer que lo elige.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Sintetizador",
+      "texto": "Wright lleva la melodía con notas que suben, bajan y se repiten sobre sí mismas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Guitarras",
+      "texto": "Gilmour toma el relevo con un solo a dos guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Salida",
+      "texto": "La música desemboca directamente en Brain Damage.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El eco larguísimo",
+      "texto": "El VCS 3 de Wright pasa por un bucle de cinta largo. Cada nota se queda sonando debajo de las siguientes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Dos guitarras que se contestan",
+      "texto": "Las dos usan Uni-Vibe. Con auriculares se sigue mejor quién responde a quién.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Breathe escondida",
+      "texto": "Prueba a tararearla encima: los acordes son casi los mismos, un tono más graves.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Gilmour canta sin palabras",
+      "texto": "Dobla la guitarra con la voz, muy baja en la mezcla.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Composición, guitarras y voz sin palabras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Composición, órgano Hammond y sintetizadores VCS 3 y Synthi AKS.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Composición, batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "En los primeros conciertos era una improvisación larga conocida como Scat, sin solo de teclado.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se grabó entre junio de 1972 y febrero de 1973, y fue la cara B del sencillo Money.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En 1975 el grupo llegaba a alargarla en directo hasta casi quince minutos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La funda original escribió mal el apellido de Mason: Marson.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Breathe (In the Air)",
+      "artista": "Pink Floyd",
+      "texto": "La canción de la que toma los acordes."
+     },
+     {
+      "titulo": "Brain Damage",
+      "artista": "Pink Floyd",
+      "texto": "La siguiente, sin pausa entre las dos."
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 6-9)",
+      "artista": "Pink Floyd",
+      "texto": "Su parte VIII recupera el diálogo de teclados y ritmo funk."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Any Colour You Like (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Any_Colour_You_Like"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Brain Damage",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/05uGBKRCuePsf43Hfm0JwX",
+   "creado": 1798392397020,
+   "ficha": {
+    "titulo": "Brain Damage",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Rock progresivo",
+    "resumen": "Waters escribió sobre la locura con Syd Barrett en la cabeza. El estribillo da nombre al disco, y durante un tiempo la canción se llamó igual.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters relacionó la letra con la inestabilidad mental de Barrett y ha hablado de la afinidad que sentía con él.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Un verso recuerda los últimos conciertos de Barrett con el grupo, cuando tocaba una canción distinta de la que tocaban los demás.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "El césped del principio es el que hay detrás del King's College de Cambridge. A Waters le parecía que la locura era prohibir pisarlo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El loco se acerca en cada estrofa: primero está fuera, luego en el pasillo y al final dentro de la cabeza.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Un artículo de psiquiatría de 2008 vio en la letra la descripción distante de una lobotomía.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Friedrich Kittler leyó las tres estrofas como el paso del mono al estéreo y de ahí al sonido envolvente.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera estrofa",
+      "texto": "La locura se ve desde lejos, como algo infantil que la gente de orden prefiere tener controlado.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Ha entrado en casa. La prensa sugiere que los trastornados quizá sean los que mandan.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "El narrador imagina su propio derrumbe y cuenta con que allí tendrá compañía.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Tercera estrofa",
+      "texto": "Una intervención médica pretende corregirlo. El narrador ya no se reconoce del todo a sí mismo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La voz de Waters",
+      "texto": "Es la primera vez que canta como solista en el disco. Suena más frágil que Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La risa",
+      "texto": "Es de Peter Watts, mánager de gira del grupo, y no figura en los créditos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Crecida del estribillo",
+      "texto": "Entran a la vez el órgano, la batería y cuatro coristas tras una estrofa casi desnuda.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Campanas tubulares",
+      "texto": "Las toca Mason, además de la batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, música, voz principal, bajo y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarras y segunda voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond y VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería, campanas tubulares y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Doris Troy, Lesley Duncan, Liza Strike y Barry St. John",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters ya la tocaba en 1971, durante las sesiones de Meddle, con el título The Dark Side of the Moon. En directo la llamaban Lunatic.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se grabó en octubre de 1972, a la vez que Any Colour You Like.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El disco estuvo a punto de llamarse Eclipse porque Medicine Head publicó otro Dark Side of the Moon. Como aquel no se vendió, el grupo recuperó su título.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Sin Waters, Gilmour asumió la voz principal en la gira de The Division Bell. Así aparece en Pulse.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Eclipse",
+      "artista": "Pink Floyd",
+      "texto": "Su continuación directa. Casi siempre suenan juntas."
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "Dos años después, Barrett deja de ser una alusión y pasa a ser el protagonista."
+     },
+     {
+      "titulo": "Wish You Were Here",
+      "artista": "Pink Floyd",
+      "texto": "También se escucha pensando en Barrett, aunque Waters la dirige a sí mismo."
+     },
+     {
+      "titulo": "Echoes",
+      "artista": "Pink Floyd",
+      "texto": "Una idea sobrante de aquellas sesiones acabó convertida en esta canción."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Brain Damage (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Brain_Damage_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Eclipse",
+   "artista": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "url": "https://open.spotify.com/track/1tDWVeCR9oWGX8d5J9rswk",
+   "creado": 1798392397019,
+   "ficha": {
+    "titulo": "Eclipse",
+    "artista": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "anio": "1973",
+    "genero": "Rock progresivo",
+    "resumen": "Dos minutos que enumeran todo lo que cabe en una vida y lo tapan con una sola imagen. Waters la añadió con el resto del ciclo ya en marcha, porque sentía que le faltaba un final.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó que el sol y la luna representan la luz y la oscuridad, lo bueno y lo malo. Lo bueno de la vida está al alcance, pero algo oscuro en nosotros puede impedir que lo cojamos.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Verse en la cara oculta de la luna es, para él, decirle al oyente que comparte sus malos pensamientos. Una forma de acercarse.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La lista lo iguala todo: lo que se toca, se ama, se compra o se destruye pesa lo mismo. El sol las reúne y la luna las cubre.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Enumeración",
+      "texto": "Una frase tras otra con el mismo arranque, sin estribillo ni descanso.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Cumbre",
+      "texto": "El inventario se resume en una imagen de equilibrio que la última palabra estropea.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Epílogo",
+      "texto": "Gerry O'Driscoll, el portero de Abbey Road, contesta que no hay cara oculta: la luna es oscura entera y brilla por el sol.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Latido",
+      "texto": "Queda solo el corazón del principio del disco, cada vez más lejos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Cuatro compases en bucle",
+      "texto": "La armonía repite siempre la misma vuelta, con el bajo en descenso. Lo que crece es la gente que canta encima.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El último giro",
+      "texto": "En la repetición final, el acorde oscuro se resuelve en re mayor y la canción se ilumina.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las coristas",
+      "texto": "Van subiendo de volumen y responden a frases de Waters.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Los Beatles de fondo",
+      "texto": "Sube el volumen al final: se cuela una versión orquestal de Ticket to Ride que sonaba en el estudio mientras grababan a O'Driscoll.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, música, voz principal y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarras y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y efectos de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Doris Troy, Lesley Duncan, Liza Strike y Barry St. John",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Alan Parsons",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters escribió la letra durante la gira, cuando el ciclo ya se tocaba en directo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Gilmour grabó dos arpegios de guitarra distintos, uno en la parte baja del mástil y otro hacia el décimo traste.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "La NASA despertó con ella al robot Opportunity el 10 de marzo de 2004, en Marte, para señalar el paso de Fobos ante el sol.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Sonó en la inauguración de los Juegos de Londres de 2012, tras encenderse el pebetero.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Durante el eclipse solar del 12 de agosto de 2026, sus escuchas en Spotify subieron un 144 %.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Brain Damage",
+      "artista": "Pink Floyd",
+      "texto": "La primera mitad de este final."
+     },
+     {
+      "titulo": "Speak to Me",
+      "artista": "Pink Floyd",
+      "texto": "Comparte el latido: si el disco vuelve a empezar, el círculo se cierra."
+     },
+     {
+      "titulo": "Ticket to Ride",
+      "artista": "The Beatles",
+      "texto": "La melodía que se oye por accidente en los últimos segundos."
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 6-9)",
+      "artista": "Pink Floyd",
+      "texto": "La despedida del disco siguiente, también con una cita escondida al final."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Eclipse (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eclipse_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Dark Side of the Moon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "One of These Days",
+   "artista": "Pink Floyd",
+   "album": "Meddle",
+   "url": "https://open.spotify.com/track/6uU0Hu8oVk9gBihokcrDMH",
+   "creado": 1798392397018,
+   "ficha": {
+    "titulo": "One of These Days",
+    "artista": "Pink Floyd",
+    "album": "Meddle",
+    "anio": "1971",
+    "genero": "Rock progresivo",
+    "resumen": "Dos bajos, un eco y una amenaza. La única frase la dice Nick Mason con la voz deformada, y tenía un destinatario real: un locutor de la BBC.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La amenaza iba dirigida a Jimmy Young, locutor de la BBC al que el grupo no soportaba por su charla. En algunos conciertos ponían su programa cortado y remontado hasta quitarle el sentido.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Durante más de tres minutos la pieza solo prepara un golpe. La frase no explica nada: aprieta el gatillo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Rolling Stone la vio en 1972 como la fórmula habitual del grupo, pero eficaz como apertura enérgica.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Viento",
+      "texto": "Un sonido de viento precede al bajo, que entra solo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Dos bajos",
+      "texto": "Se suman acordes de órgano que llegan como ráfagas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Pausa",
+      "texto": "El ritmo se rompe y queda un pulso tenso y oscuro.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "La frase",
+      "texto": "Habla Mason, y la banda entra entera con la guitarra slide al frente.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Uno a cada lado",
+      "texto": "Gilmour y Waters tocan el mismo bajo, cada uno en un canal. Quítate un auricular y luego el otro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El bajo apagado",
+      "texto": "Uno suena más sordo porque tenía cuerdas viejas. Enviaron a un técnico a por otras y no volvió a tiempo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El eco toca la mitad",
+      "texto": "Las notas son simples. El galope lo crea un Binson Echorec que las repite en tresillos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "¿Doctor Who?",
+      "texto": "En la parte central asoma una cita de la sintonía de la serie, más clara en los directos.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Composición, bajo y guitarra slide.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Composición y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Composición, órgano Hammond y piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Composición, batería y voz hablada.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Peter Bown y John Leckie",
+      "texto": "Ingeniería en Abbey Road y AIR.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Rob Black y Roger Quested",
+      "texto": "Ingeniería en Morgan.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "El riff nació en la guitarra de Gilmour. Waters propuso pasarlo al bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Mason grabó la frase en falsete con la cinta acelerada. A velocidad normal quedó grave y monstruosa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Se grabó entre marzo y julio de 1971 en Abbey Road, AIR y Morgan.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Se estrenó el 30 de septiembre de 1971 en una sesión para la BBC, y en octubre la filmaron en Pompeya.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Al ver en televisión la animación que Ian Emes había hecho con esta música, el grupo la proyectó en sus conciertos y le encargó más.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Sheep",
+      "artista": "Pink Floyd",
+      "texto": "Seis años después, el grupo recupera el truco del bajo con eco."
+     },
+     {
+      "titulo": "On the Run",
+      "artista": "Pink Floyd",
+      "texto": "La misma idea de una figura que no para, ya con sintetizador."
+     },
+     {
+      "titulo": "A Pillow of Winds",
+      "artista": "Pink Floyd",
+      "texto": "El viento del final la une con esta, que es todo lo contrario."
+     },
+     {
+      "titulo": "Clean",
+      "artista": "Depeche Mode",
+      "texto": "Su bajo de 1990 parte de este, según el propio grupo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "One of These Days (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/One_of_These_Days_(instrumental)"
+     },
+     {
+      "titulo": "Meddle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Meddle"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "A Pillow of Winds",
+   "artista": "Pink Floyd",
+   "album": "Meddle",
+   "url": "https://open.spotify.com/track/7krbQbYq63hcwVMNW1R0tD",
+   "creado": 1798392397017,
+   "ficha": {
+    "titulo": "A Pillow of Winds",
+    "artista": "Pink Floyd",
+    "album": "Meddle",
+    "anio": "1971",
+    "genero": "Folk psicodélico",
+    "resumen": "Una canción de amor acústica y casi dormida, rareza en el catálogo de Pink Floyd. El título no es un verso poético: es una jugada del mahjong.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "El título sale de una combinación de fichas del mahjong. Waters, Mason y sus mujeres jugaban durante las vacaciones en el sur de Francia.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1,
+        2
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Describe la frontera entre dormir y despertar junto a otra persona. La noche se acaba y con ella el refugio.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Jean-Michel Guesdon y Philippe Margotin la leen como una pieza pacífica, casi un himno al sol.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Andy Cush encuentra un parecido con Flaming, de Syd Barrett, quizá involuntario.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "El viento de One of These Days se apaga y aparecen los arpegios.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primeras estrofas",
+      "texto": "Una cama, una vela que se extingue y alguien que duerme al lado.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "La armonía se oscurece y la noche se cierra sobre la escena.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Amanece, cantan los pájaros y el sueño se deshace.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Tres guitarras",
+      "texto": "Dos acústicas y una eléctrica se reparten los arpegios del comienzo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Sin batería completa",
+      "texto": "Mason se limita al charles. Eso la mantiene suspendida.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El slide",
+      "texto": "Las notas que resbalan por encima hacen de segunda voz.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Vibráfono",
+      "texto": "Lo toca Wright, además del órgano. Hay que buscarlo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, voz y guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Coautor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond y vibráfono.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Charles.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Peter Bown y John Leckie",
+      "texto": "Ingeniería en Abbey Road y AIR.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Rob Black y Roger Quested",
+      "texto": "Ingeniería en Morgan.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se empezó el 21 de marzo de 1971 en Abbey Road con el título provisional Dave's Guitar Thing. La primera toma quedó como base.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Cuatro días después añadieron el vibráfono y más guitarra. Se terminó en julio en los estudios Morgan.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Pink Floyd nunca la tocó en directo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "El grupo llegó a las sesiones de Meddle sin material. Uno de sus experimentos fue que cada uno grabara sin saber qué tocaban los demás.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Fearless",
+      "artista": "Pink Floyd",
+      "texto": "La siguiente, también de Gilmour y Waters y también acústica."
+     },
+     {
+      "titulo": "Wot's... Uh the Deal",
+      "artista": "Pink Floyd",
+      "texto": "Gilmour regresa a esta calma un año después, con otra letra de Waters."
+     },
+     {
+      "titulo": "Flaming",
+      "artista": "Pink Floyd",
+      "texto": "La canción de Barrett con la que se la ha comparado."
+     },
+     {
+      "titulo": "San Tropez",
+      "artista": "Pink Floyd",
+      "texto": "El mismo sur de Francia, visto a la luz del día."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "A Pillow of Winds (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/A_Pillow_of_Winds"
+     },
+     {
+      "titulo": "Meddle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Meddle"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Fearless",
+   "artista": "Pink Floyd",
+   "album": "Meddle",
+   "url": "https://open.spotify.com/track/7AalBKBoLDR4UmRYRJpdbj",
+   "creado": 1798392397016,
+   "ficha": {
+    "titulo": "Fearless",
+    "artista": "Pink Floyd",
+    "album": "Meddle",
+    "anio": "1971",
+    "genero": "Folk rock",
+    "resumen": "Alguien sube una colina que todos dan por imposible, a su ritmo y sin discutir. Alrededor canta la grada del Liverpool.",
+    "significado": {
+     "autores": [],
+     "interpretaciones": [
+      {
+       "texto": "Classic Rock Review la considera la mejor canción del disco y la resume como una historia sobre afrontar retos en la adversidad.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Quien sube no responde a las burlas. Elige el momento y el camino, y esa calma es su valentía.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El himno del Liverpool habla de no caminar solo. Puesto junto a un personaje solitario, puede ser consuelo o ironía.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "Un riff de guitarra que asciende, con la grada al fondo.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Un desafío casi burlón y una respuesta sin prisa: lo hará cuando le convenga.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Otro personaje, tomado por tonto, aguanta el juicio de la gente sin perder el buen humor.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Coda",
+      "texto": "La música se retira y el canto de Anfield ocupa todo el espacio, con mucha reverberación.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Una escalera",
+      "texto": "El riff sube peldaño a peldaño, igual que el personaje.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "La afinación",
+      "texto": "La guitarra acústica de Waters está en sol abierto: al aire ya suena un acorde. Se la había enseñado Syd Barrett.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Voz doblada",
+      "texto": "Gilmour canta dos veces la misma línea.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El Kop",
+      "texto": "La grada canta You'll Never Walk Alone cerca del principio y al final. Es una grabación real de Anfield.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Coautor, voz y guitarras acústicas y eléctricas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Coautor, bajo y guitarra acústica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y pandereta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Rodgers y Oscar Hammerstein II",
+      "texto": "Autores de You'll Never Walk Alone, incluida en la grabación.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Peter Bown y John Leckie",
+      "texto": "Ingeniería en Abbey Road y AIR.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "You'll Never Walk Alone viene de un musical de Rodgers y Hammerstein. La versión de Gerry and the Pacemakers la convirtió en himno del Liverpool.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Fue la cara B de One of These Days en el sencillo estadounidense de noviembre de 1971.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Pink Floyd nunca la tocó en directo. Waters la recuperó en algunos conciertos de 2016, y Nick Mason, desde 2018 con Saucerful of Secrets.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Estuvo entre las candidatas al recopilatorio Echoes de 2001 y se quedó fuera.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "You'll Never Walk Alone",
+      "artista": "Gerry & The Pacemakers",
+      "texto": "La versión que adoptó la grada de Anfield."
+     },
+     {
+      "titulo": "Wot's... Uh the Deal",
+      "artista": "Pink Floyd",
+      "texto": "Otra pieza de guitarras acústicas de Gilmour y Waters, del año siguiente."
+     },
+     {
+      "titulo": "A Pillow of Winds",
+      "artista": "Pink Floyd",
+      "texto": "La precede en el disco, con los mismos autores."
+     },
+     {
+      "titulo": "Childhood's End",
+      "artista": "Pink Floyd",
+      "texto": "Otro riff de Gilmour que avanza sin prisa, en Obscured by Clouds."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Fearless (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fearless_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "Meddle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Meddle"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "San Tropez",
+   "artista": "Pink Floyd",
+   "album": "Meddle",
+   "url": "https://open.spotify.com/track/3kbUFmLV5SHVQonfOpNgkd",
+   "creado": 1798392397015,
+   "ficha": {
+    "titulo": "San Tropez",
+    "artista": "Pink Floyd",
+    "album": "Meddle",
+    "anio": "1971",
+    "genero": "Pop con aire de jazz",
+    "resumen": "Waters canta a la buena vida en la Costa Azul con ritmo de shuffle y un piano de bar. Muchos italianos siguen convencidos de que menciona a Rita Pavone.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Nació del viaje del grupo al sur de Francia en 1970. Waters pinta un día ideal en Saint-Tropez.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1,
+        2
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El descanso suena algo forzado. Entre melocotones y champán, el narrador sigue pensando en el dinero y en una llamada.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primeras estrofas",
+      "texto": "Playa, sol y paseo sin rumbo, contados con voz de quien no tiene prisa.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "Sueña con hacerse rico y con lo que haría entonces.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Última estrofa",
+      "texto": "Vuelve a casa y espera a alguien, con cita incluida.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Coda",
+      "texto": "El piano de Wright se queda con el resto de la canción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El shuffle",
+      "texto": "Es el balanceo a saltos del swing. No hay nada parecido en el resto del disco.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Solo de slide",
+      "texto": "Breve y perezoso. Es la única intervención destacada de Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El piano",
+      "texto": "Wright suele flotar con el órgano. Aquí improvisa como un pianista de club.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Rita Pavone",
+      "texto": "En el penúltimo verso, la pronunciación arrastrada de Waters hizo creer a los oyentes italianos que nombraba a la cantante. Ella también lo sostiene.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, música, voz, guitarra acústica y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra slide.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Rob Black y Roger Quested",
+      "texto": "Ingeniería en Morgan.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Peter Bown y John Leckie",
+      "texto": "Ingeniería en AIR.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters la llevó al estudio ya terminada, mientras el resto del disco salía del trabajo en común.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se grabó en julio y agosto de 1971 en los estudios Morgan y AIR.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Es la única del disco que no firma Gilmour, y también la única en la que canta Waters como solista.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "A Pillow of Winds",
+      "artista": "Pink Floyd",
+      "texto": "Su título también viene de las vacaciones en el sur de Francia."
+     },
+     {
+      "titulo": "Seamus",
+      "artista": "Pink Floyd",
+      "texto": "La siguiente. El disco sigue de broma antes de Echoes."
+     },
+     {
+      "titulo": "Money",
+      "artista": "Pink Floyd",
+      "texto": "Waters vuelve a los sueños de rico, ya con mala intención."
+     },
+     {
+      "titulo": "Free Four",
+      "artista": "Pink Floyd",
+      "texto": "Otra melodía alegre de Waters, esta con la muerte dentro."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "San Tropez (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/San_Tropez_(song)"
+     },
+     {
+      "titulo": "Meddle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Meddle"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Seamus",
+   "artista": "Pink Floyd",
+   "album": "Meddle",
+   "url": "https://open.spotify.com/track/05lNdqc6FhcsxCfS8lJzyE",
+   "creado": 1798392397014,
+   "ficha": {
+    "titulo": "Seamus",
+    "artista": "Pink Floyd",
+    "album": "Meddle",
+    "anio": "1971",
+    "genero": "Blues acústico",
+    "resumen": "Un blues de dos minutos con un perro como segunda voz. El grupo se rio mucho al grabarlo; el público, bastante menos.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Gilmour admitió que a los demás no les hizo tanta gracia como a ellos.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Es una broma sobre el propio blues: si el género consiste en lamentarse, nadie lo hace mejor que un perro.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El biógrafo Nicholas Schaffner la consideró prescindible. Rolling Stone la elogió como parodia.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofa",
+      "texto": "Cae la tarde, el narrador está en la cocina y el viejo perro aúlla fuera. No pasa nada más.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Instrumental",
+      "texto": "Piano y guitarra siguen el blues mientras el perro toma el mando.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El aullido",
+      "texto": "No es un efecto. Fíjate en cómo el perro entra y sale durante toda la canción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Slide acústico",
+      "texto": "Gilmour toca con la guitarra afinada en re abierto, a la manera del blues rural.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Armónica",
+      "texto": "También es de Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Seamus",
+      "texto": "Aullidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Coautor, voz, guitarra acústica y armónica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Coautor y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Coautor y piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Coautor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Peter Bown y John Leckie",
+      "texto": "Ingeniería en AIR.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Seamus era un border collie de Steve Marriott, líder de Humble Pie. Gilmour se lo estaba cuidando.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Se grabó en los estudios AIR entre el 24 y el 28 de mayo de 1971.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En Live at Pompeii la rehicieron sin letra como Mademoiselle Nobs. Aullaba Nobs, una galga rusa de la familia circense Bouglione, y Gilmour tocaba la armónica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Esa versión filmada es la única vez que la interpretaron en directo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Suele aparecer entre las peores canciones del grupo en las votaciones de aficionados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Dogs",
+      "artista": "Pink Floyd",
+      "texto": "Seis años después, los perros de Waters ya no tienen gracia."
+     },
+     {
+      "titulo": "San Tropez",
+      "artista": "Pink Floyd",
+      "texto": "La otra broma ligera de esta cara del disco."
+     },
+     {
+      "titulo": "Echoes",
+      "artista": "Pink Floyd",
+      "texto": "La pieza más ambiciosa de Meddle empieza justo después del chiste, al dar la vuelta al vinilo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Seamus (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seamus_(song)"
+     },
+     {
+      "titulo": "Meddle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Meddle"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Echoes",
+   "artista": "Pink Floyd",
+   "album": "Meddle",
+   "url": "https://open.spotify.com/track/7kriFJLY2KOhw5en9iI2jb",
+   "creado": 1798392397013,
+   "ficha": {
+    "titulo": "Echoes",
+    "artista": "Pink Floyd",
+    "album": "Meddle",
+    "anio": "1971",
+    "genero": "Rock progresivo",
+    "resumen": "Una sola nota de piano se convierte en 23 minutos que ocupan una cara entera. En medio de criaturas marinas y ruidos, dos desconocidos se cruzan por la calle y se reconocen.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters partió de sus años de aislamiento en Londres, cuando veía pasar a la gente camino del trabajo desde su piso de Goldhawk Road. Buscaba cómo podían conectar las personas.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Los primeros borradores hablaban del encuentro de dos cuerpos celestes.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Wright dijo que la introducción de piano y los acordes principales eran suyos, y la letra, de Waters.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La letra va del fondo del mar a una acera. La vida sale del agua a ciegas y llega hasta dos personas que se miran.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Hay quien la reproduce sobre el tramo final de 2001: Una odisea del espacio, que dura casi lo mismo. La coincidencia es casual.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "Notas de piano sueltas, una guitarra slide y la banda que se incorpora poco a poco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primeras estrofas",
+      "texto": "Un paisaje submarino donde nadie sabe el porqué de nada, y después el cruce de dos extraños.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Solo y funk",
+      "texto": "Gilmour toca un solo y el grupo se instala en un ritmo funk.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El vacío",
+      "texto": "Desaparece el compás. Quedan viento, graznidos y chillidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Regreso",
+      "texto": "Vuelven las notas de piano, entra el órgano y la banda crece hasta la estrofa final.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Ascenso",
+      "texto": "Un coro que parece subir sin fin cierra el disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El sónar",
+      "texto": "Es el piano de Wright por un altavoz Leslie y un Binson Echorec. No lograron repetir ese sonido y usaron la maqueta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Dos voces en una",
+      "texto": "Gilmour y Wright cantan juntos en armonía. Intenta seguir solo una.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Los chillidos",
+      "texto": "Son la guitarra de Gilmour con el pedal wah-wah enchufado al revés, algo que descubrieron por error.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "La subida que no acaba",
+      "texto": "El final usa un tono de Shepard, una ilusión sonora que asciende sin llegar a ningún sitio.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Richard Wright",
+      "texto": "Coautor, voz, piano y órganos Hammond y Farfisa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Coautor, voz y guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Coautor, letra y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Coautor, batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Peter Bown y John Leckie",
+      "texto": "Ingeniería en Abbey Road y AIR.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Rob Black y Roger Quested",
+      "texto": "Ingeniería en Morgan.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Surgió de una serie de experimentos que llamaban Nothings. El título provisional fue Return of the Son of Nothing.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Pasaron el material de ocho pistas a las de dieciséis de AIR y Morgan para poder montarla por partes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "El final se hizo con dos magnetófonos en esquinas opuestas de una sala.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "La estrenaron en Norwich el 22 de abril de 1971, meses antes de publicarla.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Waters y Gilmour la han visto como un anticipo de The Dark Side of the Moon. Mason la encontraba algo larga.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Gilmour la recuperó con Wright en su gira de 2006 y dejó de tocarla tras la muerte de este, en 2008.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "La siguiente gran suite del grupo, también nacida de unas pocas notas."
+     },
+     {
+      "titulo": "Us and Them",
+      "artista": "Pink Floyd",
+      "texto": "Waters sigue preguntándose por qué cuesta tanto reconocerse en el otro."
+     },
+     {
+      "titulo": "Time",
+      "artista": "Pink Floyd",
+      "texto": "Vuelven a repartirse la voz Gilmour y Wright, esta vez por turnos."
+     },
+     {
+      "titulo": "Dogs",
+      "artista": "Pink Floyd",
+      "texto": "Otra pieza de más de un cuarto de hora, con un largo tramo central casi sin ritmo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Echoes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Echoes_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "Meddle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Meddle"
+     }
+    ]
+   }
   }
  ],
  "colores": {
