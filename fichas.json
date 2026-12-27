@@ -1,0 +1,848 @@
+{
+ "canciones": [
+  {
+   "titulo": "What Do You Want from Me",
+   "artista": "Pink Floyd",
+   "album": "The Division Bell",
+   "url": "https://open.spotify.com/track/3Tsh9pjiJ5cvmuiZALdgVz",
+   "portada": "https://i.scdn.co/image/ab67616d0000b273f508f0949710aa33a79cf6b2",
+   "creado": 1798386985810,
+   "ficha": {
+    "album": "The Division Bell",
+    "anio": "1994",
+    "artista": "Pink Floyd",
+    "banda": [
+     {
+      "fuentes": [
+       3
+      ],
+      "nivel": "confirmado",
+      "texto": "The Division Bell es el decimocuarto álbum de estudio y el segundo sin Roger Waters. Lo escribieron sobre todo Gilmour y Wright."
+     },
+     {
+      "fuentes": [
+       3
+      ],
+      "nivel": "confirmado",
+      "texto": "El grupo no publicó otro álbum de estudio hasta The Endless River (2014), hecho a partir de grabaciones de estas sesiones y aparecido después de la muerte de Wright, en 2008. Antes llegó el directo Pulse, de 1995."
+     },
+     {
+      "fuentes": [
+       6
+      ],
+      "nivel": "confirmado",
+      "texto": "Wright firmó tres canciones del disco, entre ellas el instrumental Marooned, que ganó el Grammy al mejor instrumental de rock de 1994."
+     }
+    ],
+    "creacion": [
+     {
+      "fuentes": [
+       2,
+       4
+      ],
+      "nivel": "confirmado",
+      "texto": "Se grabó en 1993 en los estudios Astoria de Londres, la casa flotante de Gilmour. Classic Rock Review sitúa las sesiones del álbum entre enero y septiembre de 1993."
+     },
+     {
+      "fuentes": [
+       3
+      ],
+      "nivel": "confirmado",
+      "nombre": "",
+      "texto": "El tema se inspira en el blues de Chicago."
+     }
+    ],
+    "creditos": [
+     {
+      "fuentes": [
+       2,
+       5
+      ],
+      "nivel": "confirmado",
+      "nombre": "David Gilmour",
+      "texto": "Voz principal y guitarras. Coescribe la música y la letra. Coproduce el álbum con Bob Ezrin."
+     },
+     {
+      "fuentes": [
+       2
+      ],
+      "nivel": "confirmado",
+      "nombre": "Richard Wright",
+      "texto": "Piano Wurlitzer con wah-wah, órgano Hammond y coros. Coescribe la música."
+     },
+     {
+      "fuentes": [
+       2
+      ],
+      "nivel": "confirmado",
+      "nombre": "Nick Mason",
+      "texto": "Batería."
+     },
+     {
+      "fuentes": [
+       4
+      ],
+      "nivel": "probable",
+      "nombre": "Guy Pratt",
+      "texto": "Bajo."
+     },
+     {
+      "fuentes": [
+       2,
+       5
+      ],
+      "nivel": "confirmado",
+      "nombre": "Polly Samson",
+      "texto": "Coautora de la letra."
+     },
+     {
+      "fuentes": [
+       2,
+       4
+      ],
+      "nivel": "confirmado",
+      "nombre": "Bob Ezrin",
+      "texto": "Productor del álbum junto a Gilmour."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "What Do You Want from Me (Pink Floyd song), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/What_Do_You_Want_from_Me_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "What Do You Want from Me (Pink Floyd song), Wikipedia (versión móvil)",
+      "url": "https://en.m.wikipedia.org/wiki/What_Do_You_Want_from_Me_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Division Bell, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Division_Bell"
+     },
+     {
+      "titulo": "The Division Bell by Pink Floyd, Classic Rock Review",
+      "url": "https://www.classicrockreview.com/2014/05/1994-pink-floyd-division-bell/"
+     },
+     {
+      "titulo": "Pink Floyd, The Division Bell, Discogs",
+      "url": "https://www.discogs.com/release/5840128-Pink-Floyd-The-Division-Bell"
+     },
+     {
+      "titulo": "The Division Bell, Floydian Slip",
+      "url": "https://www.floydianslip.com/pink-floyd/albums/the-division-bell"
+     },
+     {
+      "titulo": "Significado de WHAT DO YOU WANT FROM ME, Letras.com",
+      "url": "https://www.letras.com/pink-floyd/90466/significado.html"
+     }
+    ],
+    "genero": "Rock progresivo, blues rock",
+    "guia": [
+     {
+      "fuentes": [
+       4
+      ],
+      "nivel": "interpretacion",
+      "nombre": "Bajo y guitarra",
+      "texto": "Classic Rock Review describe un groove lento y bluesero. El bajo pausado de Guy Pratt se contrapone a los riffs nerviosos de Gilmour."
+     },
+     {
+      "fuentes": [
+       2
+      ],
+      "nivel": "confirmado",
+      "nombre": "Teclados de Wright",
+      "texto": "Wright toca un piano eléctrico Wurlitzer con pedal wah-wah y un órgano Hammond. Conviene prestar atención a cómo el wah da carácter al Wurlitzer."
+     },
+     {
+      "fuentes": [
+       2,
+       4
+      ],
+      "nivel": "confirmado",
+      "nombre": "Coros",
+      "texto": "Wright pone coros. En la tercera estrofa se acumulan las voces de acompañamiento alrededor de Gilmour."
+     },
+     {
+      "fuentes": [
+       2,
+       1
+      ],
+      "nivel": "confirmado",
+      "nombre": "Batería",
+      "texto": "Nick Mason toca la batería. El tempo es lento, pero la canción no baja de intensidad."
+     },
+     {
+      "fuentes": [
+       2
+      ],
+      "nivel": "confirmado",
+      "nombre": "Versión en directo",
+      "texto": "La versión de Pulse se grabó el 21 de septiembre de 1994 en Cinecittà, Roma. Salió como sencillo promocional en Canadá y llegó al puesto 28 de las listas de ese país."
+     }
+    ],
+    "resumen": "Es una balada lenta y con empuje rockero, de inspiración en el blues de Chicago, que formula una pregunta directa a un interlocutor sin nombre. Es la primera canción del álbum con letra coescrita por Polly Samson, entonces pareja de David Gilmour y después su esposa.",
+    "secciones": [
+     {
+      "fuentes": [
+       4
+      ],
+      "nivel": "interpretacion",
+      "nombre": "Tercera estrofa",
+      "texto": "Classic Rock Review la considera el mejor momento del tema. Gilmour canta aquí de forma más reflexiva, con un acompañamiento coral muy cargado."
+     },
+     {
+      "fuentes": [
+       2
+      ],
+      "nivel": "confirmado",
+      "nombre": "Voces",
+      "texto": "Gilmour es el cantante principal y Wright aporta los coros."
+     }
+    ],
+    "significado": {
+     "autores": [
+      {
+       "fuentes": [
+        2,
+        3
+       ],
+       "nivel": "confirmado",
+       "texto": "La letra es de Gilmour y Polly Samson. La música es de Gilmour y Richard Wright. Samson no quería figurar en los créditos de Pink Floyd, pero Gilmour insistió en que lo hiciera."
+      }
+     ],
+     "interpretaciones": [
+      {
+       "fuentes": [
+        7
+       ],
+       "nivel": "interpretacion",
+       "texto": "Letras.com la lee como un texto sobre la presión de cumplir expectativas y la dificultad de entender qué espera la otra persona en una relación. También apunta a una posible lectura sobre la relación entre artista y público, que presenta como hipótesis."
+      },
+      {
+       "fuentes": [
+        1
+       ],
+       "nivel": "interpretacion",
+       "texto": "Rolling Stone, en una reseña negativa del disco en 1994, la señaló como la única pista en la que Gilmour suena implicado. Es una valoración crítica, no un dato sobre el significado."
+      }
+     ]
+    },
+    "titulo": "What Do You Want from Me"
+   }
+  },
+  {
+   "titulo": "Childhood's End",
+   "artista": "Pink Floyd",
+   "album": "Obscured by Clouds",
+   "url": "https://open.spotify.com/track/4fnJmewCdmTfErfSYSysyM",
+   "portada": "https://i.scdn.co/image/ab67616d0000b2735d22ecdebe81f3f8dd3b2e05",
+   "creado": 1798386937470,
+   "ficha": {
+    "album": "Obscured by Clouds",
+    "anio": "1972",
+    "artista": "Pink Floyd",
+    "banda": [
+     {
+      "fuentes": [
+       2
+      ],
+      "nivel": "confirmado",
+      "texto": "En 1972 la formación era la clásica de cuatro: Gilmour (guitarras y voz), Waters (bajo), Wright (teclados) y Mason (batería). 'Obscured by Clouds' es su séptimo álbum de estudio y su segundo de banda sonora. Lo publicaron entre 'Meddle' (1971) y 'The Dark Side of the Moon' (1973)."
+     },
+     {
+      "fuentes": [
+       1,
+       7
+      ],
+      "nivel": "confirmado",
+      "texto": "Gilmour no volvió a firmar una letra propia en un disco de Pink Floyd hasta 'A Momentary Lapse of Reason' (1987), el primero sin Waters."
+     }
+    ],
+    "creacion": [
+     {
+      "fuentes": [
+       2,
+       6
+      ],
+      "nivel": "confirmado",
+      "texto": "El disco se grabó en dos sesiones en el estudio Strawberry del Château d'Hérouville (Francia), entre el 23 de febrero y el 6 de abril de 1972. Se hicieron en dos paradas de la gira japonesa y con el grupo ya trabajando en 'The Dark Side of the Moon'."
+     },
+     {
+      "fuentes": [
+       5,
+       2
+      ],
+      "nivel": "confirmado",
+      "texto": "La música era el encargo de la película 'La Vallée', de Barbet Schroeder, con quien el grupo ya había colaborado en 'More' (1969). El grupo se peleó con la productora y publicó el disco como 'Obscured by Clouds'. La película pasó a titularse 'La Vallée (Obscured by Clouds)'."
+     },
+     {
+      "fuentes": [
+       6,
+       7
+      ],
+      "nivel": "confirmado",
+      "texto": "El álbum salió el 2 de junio de 1972. La canción abre la cara B."
+     },
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "texto": "En directo se tocó en la gira europea de finales de 1972 y en unos pocos conciertos de marzo de 1973 en Norteamérica. Hay una versión en el disco en directo de 2020 'Live at the Roundhouse', de Nick Mason's Saucerful of Secrets."
+     }
+    ],
+    "creditos": [
+     {
+      "fuentes": [
+       1,
+       6
+      ],
+      "nivel": "confirmado",
+      "nombre": "David Gilmour",
+      "texto": "Letra y música, voz solista, guitarras acústicas y eléctricas."
+     },
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "nombre": "Roger Waters",
+      "texto": "Bajo."
+     },
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond y sintetizador EMS VCS 3."
+     },
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "nombre": "Nick Mason",
+      "texto": "Batería."
+     },
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "nombre": "Pink Floyd",
+      "texto": "Producción."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Childhood's End (Pink Floyd song), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Childhood's_End_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "Obscured by Clouds, Wikipedia (álbum)",
+      "url": "https://en.wikipedia.org/wiki/Obscured_by_Clouds"
+     },
+     {
+      "titulo": "Childhood's End by Pink Floyd, Songfacts",
+      "url": "https://www.songfacts.com/facts/pink-floyd/childhoods-end"
+     },
+     {
+      "titulo": "Obscured by Clouds by Pink Floyd, Classic Rock Review",
+      "url": "https://www.classicrockreview.com/2012/11/1972-pink-floyd-obc/"
+     },
+     {
+      "titulo": "'Obscured by Clouds' at 50, Far Out Magazine",
+      "url": "https://faroutmagazine.co.uk/obscured-by-clouds-pink-floyd-album-50-years/"
+     },
+     {
+      "titulo": "Obscured by Clouds, Wikipedia (listado de pistas)",
+      "url": "https://en.wikipedia.org/wiki/Obscured_by_Clouds_(song)"
+     },
+     {
+      "titulo": "What I've Been Listening to: Pink Floyd/Obscured by Clouds",
+      "url": "https://christiansmusicmusings.wordpress.com/2021/12/30/what-ive-been-listening-to-pink-floyd-obscured-by-clouds/"
+     },
+     {
+      "titulo": "Childhood's End Lyrics, Neptune Pink Floyd",
+      "url": "https://www.neptunepinkfloyd.co.uk/childhoods-end-lyrics-pink-floyd-obscured-by-clouds/"
+     }
+    ],
+    "genero": "Rock progresivo, hard rock",
+    "guia": [
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "nombre": "El órgano de la introducción",
+      "texto": "Casi 1 minuto y 30 segundos de órgano ambiental abren el tema antes de que entre el resto del grupo."
+     },
+     {
+      "fuentes": [
+       4
+      ],
+      "nivel": "interpretacion",
+      "nombre": "El arranque dramático",
+      "texto": "Classic Rock Review destaca un comienzo dramático que, según el crítico, U2 imitaría años después. Es una opinión del reseñista."
+     },
+     {
+      "fuentes": [
+       4
+      ],
+      "nivel": "interpretacion",
+      "nombre": "El pulso rítmico",
+      "texto": "El mismo reseñista oye un tictac rápido y rítmico que, en su opinión, Pink Floyd reciclaría y perfeccionaría en 'Time'. Compara ambas canciones y decide tú."
+     },
+     {
+      "fuentes": [
+       1,
+       8
+      ],
+      "nivel": "confirmado",
+      "nombre": "Guitarras de Gilmour",
+      "texto": "Gilmour toca guitarras acústicas y eléctricas, además de cantar. Aun así, la canción se acerca más al rock tradicional que a la vena psicodélica del grupo."
+     }
+    ],
+    "resumen": "La canción habla de la presión de hacerse adulto y de tener que tomar decisiones difíciles sin ayuda. Es la última letra firmada en solitario por David Gilmour en Pink Floyd hasta 'A Momentary Lapse of Reason' (1987).",
+    "secciones": [
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "nombre": "Intro",
+      "texto": "Dura casi minuto y medio y se apoya en un órgano ambiental. No lleva voz."
+     },
+     {
+      "fuentes": [
+       1,
+       6
+      ],
+      "nivel": "confirmado",
+      "nombre": "Parte cantada",
+      "texto": "Gilmour es el único cantante. La letra trata el paso a la vida adulta."
+     }
+    ],
+    "significado": {
+     "autores": [
+      {
+       "fuentes": [
+        1,
+        6
+       ],
+       "nivel": "confirmado",
+       "texto": "Gilmour firma letra y música. La canción trata del estrés y la presión de llegar a la edad adulta y afrontar solo decisiones difíciles."
+      },
+      {
+       "fuentes": [
+        1,
+        3
+       ],
+       "nivel": "confirmado",
+       "texto": "El título viene de la novela homónima de Arthur C. Clarke (1953). Gilmour conocía el libro, pero la letra tiene poco que ver con él."
+      }
+     ],
+     "interpretaciones": [
+      {
+       "fuentes": [
+        3,
+        1
+       ],
+       "nivel": "interpretacion",
+       "texto": "Una wiki de fans sostiene que la letra recoge los últimos días de Jan Rodricks, el último hombre de la Tierra en la novela. No cita ninguna declaración del autor."
+      },
+      {
+       "fuentes": [
+        8
+       ],
+       "nivel": "interpretacion",
+       "texto": "Algunas reseñas leen la pieza como una reflexión sobre la pérdida de la inocencia y la aceptación de responsabilidades. Son lecturas de comentaristas, no palabras de Gilmour."
+      }
+     ]
+    },
+    "titulo": "Childhood's End"
+   }
+  },
+  {
+   "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+   "artista": "Pink Floyd",
+   "album": "Wish You Were Here",
+   "url": "https://open.spotify.com/track/6pnwfWyaWjQiHCKTiZLItr",
+   "portada": "https://i.scdn.co/image/ab67616d0000b273828e52cfb7bf22869349799e",
+   "creado": 1798386071539,
+   "ficha": {
+    "album": "Wish You Were Here",
+    "anio": "1975",
+    "artista": "Pink Floyd",
+    "banda": [
+     {
+      "fuentes": [
+       12
+      ],
+      "nivel": "confirmado",
+      "texto": "En 1975 la formación era Waters (bajo y voz), Gilmour (guitarra y voz), Wright (teclados) y Mason (batería). En las giras de la época los acompañaban Dick Parry y las coristas Venetta Fields y Carlena Williams."
+     },
+     {
+      "fuentes": [
+       10,
+       11
+      ],
+      "nivel": "probable",
+      "texto": "El grupo llegaba tras el éxito de The Dark Side of the Moon, que según una fuente los dejó ricos y algo perdidos. Barrett había salido en 1968 y Gilmour ocupó su lugar."
+     },
+     {
+      "fuentes": [
+       8,
+       12
+      ],
+      "nivel": "confirmado",
+      "texto": "En directo en 1975, la suite se partía en dos y 'Have a Cigar' quedaba en medio. Después vino la gira In the Flesh de 1977. La relación entre Waters y Gilmour se deterioró con los años y sigue en disputa pública por la autoría de esta pieza."
+     }
+    ],
+    "creacion": [
+     {
+      "fuentes": [
+       2,
+       11
+      ],
+      "nivel": "confirmado",
+      "texto": "El motivo surgió en enero de 1974, en un local de ensayo de King's Cross que Gilmour recordaba como un agujero. Según una fuente, nació mientras Gilmour se equivocaba con un acorde. Al terminar ese bloque de ensayos, el grupo ya tenía versiones de trabajo de la pieza."
+     },
+     {
+      "fuentes": [
+       2
+      ],
+      "nivel": "confirmado",
+      "texto": "Pink Floyd estrenó una versión temprana en la gira francesa de junio de 1974 y la dedicó a 'Sydney Barrett'."
+     },
+     {
+      "fuentes": [
+       1
+      ],
+      "nivel": "confirmado",
+      "texto": "La grabaron en Abbey Road, en los estudios Uno, Dos y Tres, con producción del propio grupo. Una toma ya satisfactoria hubo que rehacerla porque la nueva mesa de mezclas dejaba filtrarse otros instrumentos en las pistas de batería."
+     },
+     {
+      "fuentes": [
+       1,
+       2,
+       9
+      ],
+      "nivel": "confirmado",
+      "texto": "Barrett apareció por el estudio durante las sesiones, mientras el grupo grababa las voces de esta pieza. Wright contó que llegó cuando grababan las voces. Mason dudó de que fuera esta la pieza que sonaba en ese momento. Según Louder, Waters y Wright se emocionaron hasta las lágrimas."
+     },
+     {
+      "fuentes": [
+       14
+      ],
+      "nivel": "confirmado",
+      "texto": "En 2025, la caja Wish You Were Here 50 incluyó una nueva mezcla estéreo que une las nueve partes en una sola pieza continua."
+     }
+    ],
+    "creditos": [
+     {
+      "fuentes": [
+       1,
+       16
+      ],
+      "nivel": "confirmado",
+      "nombre": "David Gilmour",
+      "texto": "Guitarra y armonías vocales. Compuso el motivo de cuatro notas."
+     },
+     {
+      "fuentes": [
+       1,
+       13,
+       16
+      ],
+      "nivel": "probable",
+      "nombre": "Roger Waters",
+      "texto": "Bajo, VCS3, letra y voz principal en la parte cantada."
+     },
+     {
+      "fuentes": [
+       11,
+       16
+      ],
+      "nivel": "probable",
+      "nombre": "Richard Wright",
+      "texto": "Teclados (Hammond, Minimoog, sintetizadores de cuerdas) y armonías vocales. Una fuente fan añade vibráfono."
+     },
+     {
+      "fuentes": [
+       1,
+       12
+      ],
+      "nivel": "confirmado",
+      "nombre": "Nick Mason",
+      "texto": "Batería. Mason y Gilmour contaron que una toma válida se regrabó por el 'bleed' en las pistas de batería con la nueva mesa de Abbey Road."
+     },
+     {
+      "fuentes": [
+       10,
+       12
+      ],
+      "nivel": "confirmado",
+      "nombre": "Dick Parry",
+      "texto": "Saxofones. Toca en la parte final de esta mitad."
+     },
+     {
+      "fuentes": [
+       9
+      ],
+      "nivel": "confirmado",
+      "nombre": "Venetta Fields y Carlena Williams",
+      "texto": "Voces de acompañamiento."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Shine On You Crazy Diamond (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shine_On_You_Crazy_Diamond"
+     },
+     {
+      "titulo": "Pink Floyd's tribute to Syd Barrett (Louder)",
+      "url": "https://www.loudersound.com/features/pink-floyds-tribute-to-syd-barrett-and-the-moment-that-moved-the-band-to-tears"
+     },
+     {
+      "titulo": "The Story Behind Pink Floyd's Bookending Opus to Syd Barrett (American Songwriter)",
+      "url": "https://americansongwriter.com/the-story-behind-pink-floyds-bookending-opus-to-syd-barrett-shine-on-you-crazy-diamond/"
+     },
+     {
+      "titulo": "Who is Pink Floyd's 'Shine on You Crazy Diamond' really about? (Far Out)",
+      "url": "https://faroutmagazine.co.uk/shine-on-about-syd-barrett-pink-floyd-crazy-diamond/"
+     },
+     {
+      "titulo": "David Gilmour recalls the exact moment the song was born (Yahoo)",
+      "url": "https://www.yahoo.com/entertainment/david-gilmour-recalls-exact-moment-162713295.html"
+     },
+     {
+      "titulo": "Wow In Music: Shine On You Crazy Diamond (Triz Journal)",
+      "url": "https://triz-journal.com/wow-in-music-shine-on-you-crazy-diamond/"
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (en-academic, copia de Wikipedia)",
+      "url": "https://en-academic.com/dic.nsf/enwiki/211976"
+     },
+     {
+      "titulo": "The Feud Between Roger Waters and David Gilmour (Rolling Stone AU)",
+      "url": "https://au.rollingstone.com/music/music-features/roger-waters-david-gilmour-feud-pink-floyd-104061"
+     },
+     {
+      "titulo": "Wish You Were Here (álbum, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_album)"
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Simple English Wikipedia)",
+      "url": "https://simple.wikipedia.org/wiki/Shine_On_You_Crazy_Diamond"
+     },
+     {
+      "titulo": "The Tale Behind The Tune (Real Rock News)",
+      "url": "https://realrocknews.com/the-tale-behind-the-tune-shine-on-you-crazy-diamond-by-pink-floyd/"
+     },
+     {
+      "titulo": "Wish You Were Here Tour (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_Tour"
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Culture Wiki)",
+      "url": "https://culture.fandom.com/wiki/Shine_On_You_Crazy_Diamond"
+     },
+     {
+      "titulo": "Wish You Were Here 50 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_50"
+     },
+     {
+      "titulo": "It only takes four notes: Shine on you crazy diamond (Moments musicales)",
+      "url": "https://momentsmusicales.wordpress.com/2011/06/05/it-only-takes-four-notes-shine-on-you-crazy-diamond/"
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Parts 1-5) (Pink Floyd Ilustrado)",
+      "url": "https://pinkfloydilustrado.blogspot.com/2018/06/shine-on-you-crazy-diamond-parts-1-5.html"
+     }
+    ],
+    "genero": "Rock progresivo",
+    "guia": [
+     {
+      "fuentes": [
+       7,
+       11
+      ],
+      "nivel": "confirmado",
+      "nombre": "Capas del arranque",
+      "texto": "El colchón inicial mezcla un EMS VCS3, un ARP Solina y un órgano Hammond. Encima suena un bucle de dedos mojados sobre copas de vino, procedente del proyecto abandonado Household Objects."
+     },
+     {
+      "fuentes": [
+       6,
+       7
+      ],
+      "nivel": "probable",
+      "nombre": "Minimoog de Wright",
+      "texto": "Wright usa un Minimoog para trazar líneas amplias sin pulso marcado durante la introducción. Las fuentes lo sitúan a la vez en la intro y como solo propio en una parte posterior."
+     },
+     {
+      "fuentes": [
+       6
+      ],
+      "nivel": "probable",
+      "nombre": "La entrada del motivo",
+      "texto": "Escucha el arpegio de Gilmour, de cuatro notas: si bemol, fa, sol grave y mi. Una fuente lo sitúa en 3:59."
+     },
+     {
+      "fuentes": [
+       7
+      ],
+      "nivel": "confirmado",
+      "nombre": "Cuándo entra la batería",
+      "texto": "Mason empieza a tocar tras la cuarta repetición del tema de cuatro notas. A partir de ahí los riffs adoptan un tempo fijo."
+     },
+     {
+      "fuentes": [
+       15
+      ],
+      "nivel": "interpretacion",
+      "nombre": "Armonía que no se resuelve",
+      "texto": "Fíjate en que las cuatro notas no confirman una tonalidad clara. Sugieren varias seguidas y dejan la sensación de pregunta abierta."
+     },
+     {
+      "fuentes": [
+       9,
+       13
+      ],
+      "nivel": "confirmado",
+      "nombre": "Coros de Fields y Williams",
+      "texto": "En la parte cantada, las dos coristas se suman a las armonías de Gilmour y Wright."
+     },
+     {
+      "fuentes": [
+       10
+      ],
+      "nivel": "confirmado",
+      "nombre": "Saxo final",
+      "texto": "El saxo de Dick Parry llena el último tramo, con las guitarras en arpegio debajo."
+     }
+    ],
+    "resumen": "Es la primera mitad de una suite de nueve partes que Pink Floyd dedicó a Syd Barrett, cofundador del grupo, que dejó la banda en 1968 por sus problemas de salud mental. Nació de un arpegio de cuatro notas que David Gilmour tocó en un local de ensayo de King's Cross en 1974.",
+    "secciones": [
+     {
+      "fuentes": [
+       7,
+       10
+      ],
+      "nivel": "confirmado",
+      "nombre": "Intro de sintetizadores",
+      "texto": "Es instrumental y no hay voz. Un colchón de sintetizadores en sol menor entra en fundido y deja paso a la guitarra."
+     },
+     {
+      "fuentes": [
+       6,
+       7,
+       10
+      ],
+      "nivel": "probable",
+      "nombre": "Tema de cuatro notas y solos de guitarra",
+      "texto": "Gilmour presenta el arpegio de cuatro notas (si bemol, fa, sol, mi) y lo alterna con solos. Wright responde con Minimoog. Una fuente sitúa la primera entrada del motivo en 3:59, pero otras reparten las partes con cortes distintos."
+     },
+     {
+      "fuentes": [
+       10,
+       13
+      ],
+      "nivel": "probable",
+      "nombre": "Parte IV (la parte cantada)",
+      "texto": "Es la única parte con letra en esta mitad de la suite y arranca hacia el minuto 8:42. Waters canta la voz principal, con armonías de Gilmour, Wright y las coristas Venetta Fields y Carlena Williams. Las fuentes no coinciden del todo en el reparto exacto entre Waters y Gilmour."
+     },
+     {
+      "fuentes": [
+       10,
+       13
+      ],
+      "nivel": "confirmado",
+      "nombre": "Parte V (cierre con saxo)",
+      "texto": "Empieza hacia 11:10. Dos guitarras tocan una versión arpegiada del tema y después Dick Parry toca el saxo hasta el final."
+     }
+    ],
+    "significado": {
+     "autores": [
+      {
+       "fuentes": [
+        1,
+        14
+       ],
+       "nivel": "confirmado",
+       "texto": "La música figura a nombre de Gilmour, Wright y Waters. Waters escribió la letra, y Gilmour y Wright aportaron buena parte de la música."
+      },
+      {
+       "fuentes": [
+        3
+       ],
+       "nivel": "confirmado",
+       "texto": "Waters dijo en una entrevista de 2022 que la canción trata por completo de Syd. Recordó que lo perdieron de vista hacia 1969 y que lo quería."
+      },
+      {
+       "fuentes": [
+        4
+       ],
+       "nivel": "confirmado",
+       "texto": "Waters ha cambiado de versión con los años. En 2001 la describió como una reflexión general sobre quienes se apartan de la vida y dijo que Syd era solo un ejemplo. Una década después la llamó su homenaje a Syd."
+      },
+      {
+       "fuentes": [
+        8
+       ],
+       "nivel": "confirmado",
+       "texto": "En entrevistas recientes con The Times, Waters reivindicó la canción como suya. Dijo que la compuso para su amigo del colegio y rechazó que fuera un homenaje escrito por todo el grupo."
+      }
+     ],
+     "interpretaciones": [
+      {
+       "fuentes": [
+        4
+       ],
+       "nivel": "interpretacion",
+       "texto": "Muchos oyentes ven en el título las iniciales de Syd: quitando dos palabras, quedan las letras S, Y y D. Es una lectura de aficionados y no consta que el grupo la haya confirmado."
+      },
+      {
+       "fuentes": [
+        5,
+        11
+       ],
+       "nivel": "interpretacion",
+       "texto": "Una lectura habitual oye en las cuatro notas iniciales a alguien que ha desaparecido. Gilmour dijo que a él le sonaban como una llamada de criatura nocturna desde la oscuridad."
+      },
+      {
+       "fuentes": [
+        15
+       ],
+       "nivel": "interpretacion",
+       "texto": "Un análisis musical señala que esas cuatro notas sugieren tres tonalidades a la vez (si bemol, sol menor y do mayor), así que el oído no sabe dónde situarse. Eso encaja con la sensación de algo que no termina de asentarse."
+      }
+     ]
+    },
+    "titulo": "Shine On You Crazy Diamond (Pts. 1-5)"
+   }
+  }
+ ],
+ "colores": {
+  "c16bnv1g1t18jhu": [
+   "#a89677",
+   "#3b3430",
+   "#7d8a93",
+   "#e8721c"
+  ],
+  "c1nbq22263i81m": [
+   "#5f7f9f",
+   "#6d7f3f",
+   "#4a4139",
+   "#e3913f"
+  ],
+  "czao0bj1bu23wr": [
+   "#5f6e4a",
+   "#8d967c",
+   "#463a2b",
+   "#d8d6c0"
+  ]
+ }
+}
