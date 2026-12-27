@@ -21,7 +21,7 @@
 @supports(transition-timing-function:linear(0,1)){:root{--sp:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1)}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.band{padding:clamp(36px,6vw,80px) var(--de) clamp(36px,6vw,80px) var(--iz)}.in{max-width:1080px;margin:auto}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--field)}
+.band{padding:clamp(36px,6vw,80px) var(--de) clamp(36px,6vw,80px) var(--iz)}.in{max-width:1080px;margin:auto}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--field);scrollbar-width:thin;scrollbar-color:#6f8578 transparent}
 h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.015em}h2{font-size:clamp(28px,4vw,40px);line-height:1.1}h3{font-size:16px;font-weight:600}
 a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}[hidden]{display:none!important}::selection{background:var(--brass);color:#1c2620}
 button,.btn{font-family:inherit;font-size:16px;font-weight:500;line-height:1.2;min-height:46px;padding:12px 4px;border:0;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:transform .5s var(--sp),opacity .25s,background-color .25s;-webkit-tap-highlight-color:transparent}
@@ -121,6 +121,6 @@ input{font-family:inherit;font-size:16px;min-height:46px;width:100%;padding:10px
 <section class="band" style="padding-block:36px"><div class="in"><p class="vacio" style="max-width:62ch;font-size:15px"><strong id="nombre"></strong>. Las fichas las redacta Claude, una IA, a partir de fuentes públicas, y pueden contener errores. Los datos de reproducción y las portadas proceden de Spotify, que no participa en este proyecto ni lo respalda.</p></div></section>
 <div id="brindis" role="status"><span id="brT"></span></div>
 
-<script src="config.js"></script><script src="app.js"></script>
+<script src="config.js?v=3"></script><script src="app.js?v=3"></script>
 </body>
 </html>

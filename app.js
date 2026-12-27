@@ -205,5 +205,5 @@ document.title=$('nombre').textContent=APP.nombre;
   libLista=true;lista();const g=biblio.get(location.hash.slice(1));if(g){siguiendo=false;ver(g)}
   await vuelve();acceso();mirar()})();
 addEventListener('hashchange',()=>{const g=biblio.get(location.hash.slice(1));if(g&&g!==vista)elige(g)});
-if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 }
