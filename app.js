@@ -28,7 +28,7 @@ function error(t,d){$('error').classList.toggle('on',!!t);if(!t)return;$('errorT
 function brindis(t){clearTimeout(brTimer);$('brT').textContent=t;$('brindis').classList.add('on');brTimer=setTimeout(()=>$('brindis').classList.remove('on'),2600)}
 
 /* ---------- Spotify: acceso con PKCE, sin servidor ni clave secreta ---------- */
-const CID=APP.clientId,VUELTA=location.origin+location.pathname.replace(/index\.html$/,''),mem={lee:k=>{try{return JSON.parse(localStorage.getItem('cm-'+k))}catch{return null}},pon:(k,v)=>{try{v===null?localStorage.removeItem('cm-'+k):localStorage.setItem('cm-'+k,JSON.stringify(v))}catch{}}};
+const CID=APP.clientId,VUELTA=/github\.io$/.test(location.hostname)?APP.direccion:location.origin+location.pathname.replace(/index\.html$/,''),mem={lee:k=>{try{return JSON.parse(localStorage.getItem('cm-'+k))}catch{return null}},pon:(k,v)=>{try{v===null?localStorage.removeItem('cm-'+k):localStorage.setItem('cm-'+k,JSON.stringify(v))}catch{}}};
 const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),azar=n=>b64(crypto.getRandomValues(new Uint8Array(n)));
 let ficha=mem.lee('spotify'),renueva=null;
 async function entra(){const v=azar(64),state=azar(16);mem.pon('paso',{v,state});
@@ -53,7 +53,7 @@ const estado=t=>{$('estado').textContent=t},mmss=x=>{const s=Math.max(0,Math.flo
 function situa(t,d){situ={t,d};estado(t);panel()}
 function panel(){$('cxT').textContent=situ.t||'Conexión con Spotify';$('cxD').textContent=situ.d||'';$('cxH').textContent=ficha&&vistoA?'Última comprobación: '+new Date(vistoA).toLocaleTimeString('es-ES'):'';$('cxS').hidden=!ficha;$('cxM').hidden=!ficha}
 const abreCx=on=>{$('conex').classList.toggle('on',on);$('estado').setAttribute('aria-expanded',on);panel()};
-function acceso(){$('entrar').hidden=!!ficha||!CID;if(!ficha)situa(CID?'Spotify sin conectar':'Fichas para escuchar con atención',CID?'Conéctalo para que la página reconozca sola lo que estás escuchando. Solo pide permiso para ver la canción que suena. La biblioteca funciona igual sin conectarlo.':'La conexión con Spotify todavía no está activada en esta página.')}
+function acceso(){$('entrar').hidden=$('legal').hidden=!!ficha||!CID;if(!ficha)situa(CID?'Spotify sin conectar':'Fichas para escuchar con atención',CID?'Conéctalo para que la página reconozca sola lo que estás escuchando. Solo pide permiso para ver la canción que suena. Al conectarlo aceptas las condiciones de uso y privacidad.':'La conexión con Spotify todavía no está activada en esta página.')}
 function sinPista(){suena=null;reloj=null;$('hero').style.removeProperty('--aguja');gira();avisar()}
 const donde=()=>Math.min(reloj.dur,reloj.pos+(suena?.sonando?Date.now()-reloj.t:0));
 /* La aguja recorre el disco según avanza la canción. */
@@ -121,7 +121,7 @@ function sugiere(){const q=norm($('pide').value);if(!q){cierra();return}
 function elige(c){if(!c)return;cierra();$('pide').value='';$('pide').blur();siguiendo=false;suave(()=>{ver(c);scrollTo(0,0)})}
 function ver(c){
   const k=clave(c),g=biblio.get(k);vista=c;$('hero').classList.add('con');$('titulo').textContent=c.titulo;$('artista').textContent=[c.artista,albumDe(c)].filter(Boolean).join(', ');
-  const u=url(c.url),im=url(c.portada||g?.portada);$('abrir').hidden=!u;if(u)$('abrir').href=u;$('cubierta').hidden=!im;if(im){$('portada').src=im;$('portada').alt='Portada de '+(albumDe(c)||c.titulo);if(u)$('cubierta').href=u}
+  const u=url(c.url),im=url(c.portada);$('abrir').hidden=!u;if(u)$('abrir').href=u;$('cubierta').hidden=!im;if(im){$('portada').src=im;$('portada').alt='Portada de '+(albumDe(c)||c.titulo);if(u)$('cubierta').href=u}
   $('falta').hidden=!!g;$('ficha').hidden=!g;if(g)pintar(g);history.replaceState(null,'',g&&!siguiendo?'#'+k:location.pathname);avisar();prensa();tonos(c);gira()}
 
 const CAPS=[['significa','Significado','Qué significa'],['letra','Letra','La letra, parte por parte'],['guia','Escucha','Para escuchar con atención'],['creditos','Créditos','Quién hace qué'],['creacion','Grabación','Cómo se hizo'],['banda','La banda','La banda en ese momento'],['conexiones','Conexiones','Sigue el hilo']];
@@ -169,7 +169,7 @@ async function copiar(g){const f=g.ficha||{},s=f.significado||{},P=l=>arr(l).map
 /* Funda dibujada para cada álbum: el motivo sale de su nombre y los colores, de su portada. */
 function funda(g){const n=parseInt(claveV(g).slice(1,7),36),co=coloresDe(g),a=co[0],b=[...co.slice(1),'#f5f0e6'].reduce((x,y)=>contra(y,a)>contra(x,a)?y:x),m=Math.floor(n/6)%4;
   const d=[`<circle cx="50" cy="50" r="30" fill="${b}"/><path d="M50 20a30 30 0 0 1 0 60Z" fill="${a}" opacity=".35"/>`,`<g fill="none" stroke="${b}" stroke-width="5"><circle cx="0" cy="100" r="30"/><circle cx="0" cy="100" r="48"/><circle cx="0" cy="100" r="66"/><circle cx="0" cy="100" r="84"/></g>`,`<path d="M0 62Q25 40 50 62T100 62V100H0Z" fill="${b}"/><circle cx="72" cy="28" r="9" fill="${b}"/>`,`<path d="M18 0h12v100H18zM38 0h7v100h-7zM53 0h4v100h-4z" fill="${b}"/>`][m];
-  return`<span class="funda"><svg class="vin" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#0d1511"/><g fill="none" stroke="#2b3a32" stroke-width=".6"><circle cx="50" cy="50" r="42"/><circle cx="50" cy="50" r="35"/><circle cx="50" cy="50" r="28"/></g><circle cx="50" cy="50" r="22" fill="${co[3]||a}"/><circle cx="50" cy="50" r="1.5" fill="#f5f0e6"/></svg>${url(g.portada)?`<img class="port" src="${esc(url(g.portada))}" alt="" loading="lazy">`:`<svg class="port" viewBox="0 0 100 100"><path d="M0 0h100v100H0z" fill="${a}"/>${d}</svg>`}</span>`}
+  return`<span class="funda"><svg class="vin" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#0d1511"/><g fill="none" stroke="#2b3a32" stroke-width=".6"><circle cx="50" cy="50" r="42"/><circle cx="50" cy="50" r="35"/><circle cx="50" cy="50" r="28"/></g><circle cx="50" cy="50" r="22" fill="${co[3]||a}"/><circle cx="50" cy="50" r="1.5" fill="#f5f0e6"/></svg>${`<svg class="port" viewBox="0 0 100 100"><path d="M0 0h100v100H0z" fill="${a}"/>${d}</svg>`}</span>`}
 /* La biblioteca muestra álbumes; al abrir uno salen sus canciones. */
 let abierto='';
 const grupoDe=g=>norm(albumDe(g)||g.titulo)+'|'+norm(String(g.artista).split(', ')[0]);

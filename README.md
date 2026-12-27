@@ -21,7 +21,7 @@ El acceso a Spotify usa Authorization Code con PKCE: no hay clave secreta y el p
 
 ## Activar Spotify
 1. Crea una app en https://developer.spotify.com/dashboard con **Web API** marcada.
-2. En *Redirect URIs* pon la dirección exacta de la página, con la barra final.
+2. En *Redirect URIs* pon la misma dirección que `direccion` en `config.js`, con la barra final.
 3. Copia el *Client ID* en `config.js`.
 4. Añade en *User Management* a las personas que vayan a conectarse (cinco como máximo).
 

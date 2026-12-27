@@ -33,7 +33,7 @@ input{font-family:inherit;font-size:16px;min-height:46px;width:100%;padding:10px
 <body>
 <style>
 .hero{background:var(--field);color:var(--cream);position:relative;z-index:6}
-.disco{display:flex;gap:18px;align-items:center}#cubierta{flex:none;line-height:0}#cubierta img{width:84px;height:84px;border-radius:4px;background:#152a21}#falta{margin-top:20px;color:#dfe6da;max-width:40ch}
+.disco{display:flex;gap:18px;align-items:center}#cubierta{flex:none;line-height:0}#cubierta img{width:84px;height:84px;border-radius:4px;background:#152a21}#legal{margin-top:12px;font-size:14px;color:#c3d0c4}#legal a{color:inherit}#falta{margin-top:20px;color:#dfe6da;max-width:40ch}
 .combo{position:relative;margin-top:26px;max-width:430px}.combo input{color:var(--cream);border-color:#dfe6da80}.combo input:focus{border-color:var(--brass);box-shadow:0 1px 0 var(--brass)}.combo input::placeholder{color:#c3d0c4}
 #ops{position:absolute;top:calc(100% + 10px);left:0;right:0;margin:0;padding:8px;list-style:none;background:var(--bg);color:var(--ink);border-radius:14px;box-shadow:0 18px 50px #0007;max-height:min(420px,60vh);overflow-y:auto;transform-origin:50% 0;animation:baja .4s var(--out)}@keyframes baja{from{opacity:0;transform:translateY(-10px) scale(.98)}}
 #ops li{padding:10px 12px;border-radius:9px;cursor:pointer;line-height:1.3}#ops li[role=presentation]{cursor:default;font-size:14px;color:var(--soft)}#ops small{display:block;font-size:14px;color:var(--soft);margin-top:2px}#ops li[aria-selected=true]{background:var(--pale)}@media(hover:hover){#ops li[role=option]:hover{background:var(--pale)}}
@@ -68,6 +68,7 @@ input{font-family:inherit;font-size:16px;min-height:46px;width:100%;padding:10px
       <button class="main" id="entrar" hidden>Conectar Spotify</button>
       <a class="btn link" id="abrir" target="_blank" rel="noopener" hidden>Escuchar en Spotify</a>
     </div>
+    <p id="legal" hidden>Al conectar aceptas las <a href="privacidad.html">condiciones y la privacidad</a>.</p>
     <div class="combo"><input id="pide" role="combobox" aria-expanded="false" aria-controls="ops" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Busca en las fichas" aria-label="Busca canción, artista o disco"><ul id="ops" role="listbox" aria-label="Canciones" hidden></ul></div>
   </div>
   <div class="plato"><div class="toca" id="disco">
@@ -118,9 +119,9 @@ input{font-family:inherit;font-size:16px;min-height:46px;width:100%;padding:10px
   <div class="top"><h2 id="libT">Biblioteca</h2><button id="volver" hidden>Todos los discos</button></div>
   <ul id="lista"></ul><p class="vacio" id="libVacia">Abriendo la estantería…</p>
 </div></section>
-<section class="band" style="padding-block:36px"><div class="in"><p class="vacio" style="max-width:62ch;font-size:15px"><strong id="nombre"></strong>. Las fichas las redacta Claude, una IA, a partir de fuentes públicas, y pueden contener errores. Los datos de reproducción y las portadas proceden de Spotify, que no participa en este proyecto ni lo respalda.</p></div></section>
+<section class="band" style="padding-block:36px"><div class="in"><p class="vacio" style="max-width:62ch;font-size:15px"><strong id="nombre"></strong>. Las fichas las redacta Claude, una IA, a partir de fuentes públicas, y pueden contener errores. Los datos de reproducción y las portadas proceden de Spotify, que no participa en este proyecto ni lo respalda. <a href="privacidad.html">Privacidad y condiciones</a>.</p></div></section>
 <div id="brindis" role="status"><span id="brT"></span></div>
 
-<script src="config.js?v=3"></script><script src="app.js?v=3"></script>
+<script src="config.js?v=4"></script><script src="app.js?v=4"></script>
 </body>
 </html>
