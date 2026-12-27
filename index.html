@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1f3a2e">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self';img-src 'self' data: https://i.scdn.co https://*.spotifycdn.com;connect-src 'self' https://api.spotify.com https://accounts.spotify.com;style-src 'self' 'unsafe-inline';base-uri 'none';form-action 'none'">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Surco"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="format-detection" content="telephone=no">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" sizes="180x180" href="icono-180.png">
 <style>
 @font-face{font-family:'Newsreader';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/newsreader-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Newsreader';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/newsreader-latin-500-normal.woff2) format('woff2')}
@@ -113,28 +113,17 @@ input{font-family:inherit;font-size:16px;min-height:46px;width:100%;padding:10px
 .ver strong{display:block;font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.2}.ver small{display:block;font-size:14px;color:var(--soft);margin-top:3px}
 #volver{color:var(--acc);font-weight:600;gap:10px}#volver::before{content:'';width:8px;height:8px;border:solid;border-width:0 0 2px 2px;transform:rotate(45deg)}
 #lista.uno{grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:28px clamp(28px,6vw,72px);align-items:start}.temas{list-style:none;margin:20px 0 0;padding:0}.temas li{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line)}.tema{flex:1;text-align:left;font-size:18px;padding:14px 0}@media(hover:hover){.tema:hover{color:var(--acc)}}@media(max-width:520px){#lista.uno{grid-template-columns:minmax(0,1fr)}.caja{max-width:170px}}
-#brindis{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));z-index:9;background:#0d1511;color:var(--cream);border-radius:14px;padding:4px 20px;display:flex;gap:20px;align-items:center;min-height:52px;max-width:calc(100vw - 32px);width:max-content;transform:translate(-50%,calc(140% + env(safe-area-inset-bottom)));visibility:hidden;transition:transform .7s var(--sp),visibility .7s}#brindis.on{transform:translate(-50%,0);visibility:visible}#brindis button{color:var(--brass);flex:none}
+#brindis{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));z-index:10000;background:#0d1511;color:var(--cream);border-radius:14px;padding:4px 20px;display:flex;gap:20px;align-items:center;min-height:52px;max-width:calc(100vw - 32px);width:max-content;transform:translate(-50%,calc(140% + env(safe-area-inset-bottom)));visibility:hidden;transition:transform .7s var(--sp),visibility .7s}#brindis.on{transform:translate(-50%,0);visibility:visible}#brindis button{color:var(--brass);flex:none}
+/* Tarjeta de instalar.js: anula el estilo general de los botones de Surco. */
+#inst button{padding:0;min-height:0}#inst .go{justify-content:center}
 </style>
 <section class="lib band" id="biblio"><div class="in">
   <div class="top"><h2 id="libT">Biblioteca</h2><button id="volver" hidden>Todos los discos</button></div>
   <ul id="lista"></ul><p class="vacio" id="libVacia">Abriendo la estantería…</p>
 </div></section>
-<section class="guia band" id="iphone"><div class="in">
-  <div class="cap">
-    <h2>Instalar en iPhone</h2>
-    <div>
-      <div class="row"><b>1</b><p>Abre esta página en Safari. En el iPhone, la opción de añadirla a la pantalla de inicio solo aparece desde Safari.</p></div>
-      <div class="row"><b>2</b><p>Toca el botón Compartir, el cuadrado con una flecha hacia arriba, en la barra inferior de Safari.</p></div>
-      <div class="row"><b>3</b><p>Baja en la lista y toca «Añadir a pantalla de inicio».</p></div>
-      <div class="row"><b>4</b><p>Confirma con «Añadir», arriba a la derecha. Surco aparecerá en la pantalla de inicio con su icono.</p></div>
-      <div class="row"><b>5</b><p>Ábrela desde ese icono: se abre a pantalla completa, sin la barra de Safari. Las fichas se pueden leer sin conexión; reconocer la canción que suena necesita conexión.</p></div>
-      <div class="row"><b>·</b><p>Para conectar Spotify, tu cuenta tiene que estar en la lista de usuarios de la app de Spotify (cinco como máximo).</p></div>
-    </div>
-  </div>
-</div></section>
-<section class="band" style="padding-block:36px"><div class="in"><p class="vacio" style="max-width:62ch;font-size:15px"><strong id="nombre"></strong>. Las fichas las redacta Claude, una IA, a partir de fuentes públicas, y pueden contener errores. Los datos de reproducción y las portadas proceden de Spotify, que no participa en este proyecto ni lo respalda. <a href="privacidad.html">Privacidad y condiciones</a>. <a href="#iphone">Instalar en iPhone</a>.</p></div></section>
+<section class="band" style="padding-block:36px"><div class="in"><p class="vacio" style="max-width:62ch;font-size:15px"><strong id="nombre"></strong>. Las fichas las redacta Claude, una IA, a partir de fuentes públicas, y pueden contener errores. Los datos de reproducción y las portadas proceden de Spotify, que no participa en este proyecto ni lo respalda. <a href="privacidad.html">Privacidad y condiciones</a>.</p><button type="button" data-instalar hidden style="font-size:15px;color:var(--acc);padding:12px 0">Instalar en este dispositivo</button></div></section>
 <div id="brindis" role="status"><span id="brT"></span></div>
 
-<script src="config.js?v=5"></script><script src="app.js?v=4"></script>
+<script src="config.js?v=5"></script><script src="app.js?v=4"></script><script src="instalar.js?v=1"></script>
 </body>
 </html>

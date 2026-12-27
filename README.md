@@ -15,6 +15,7 @@ HTML, CSS y JavaScript sin dependencias ni servidor, en GitHub Pages.
 | `index.html`, `app.js` | La página |
 | `config.js` | Nombre y Client ID de Spotify |
 | `fichas.json` | Las fichas |
+| `instalar.js` | Tarjeta para instalar la app |
 | `sw.js`, `manifest.webmanifest` | Instalación y lectura sin conexión |
 
 El acceso a Spotify usa Authorization Code con PKCE: no hay clave secreta y el permiso se limita a ver la canción que suena. La sesión se guarda solo en el navegador de cada persona.
