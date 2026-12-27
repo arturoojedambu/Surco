@@ -1032,6 +1032,1833 @@
     },
     "titulo": "Shine On You Crazy Diamond (Pts. 1-5)"
    }
+  },
+  {
+   "titulo": "Welcome to the Machine",
+   "artista": "Pink Floyd",
+   "album": "Wish You Were Here",
+   "url": "https://open.spotify.com/track/5VWC7v2dC2K0SIIjT9WTLN",
+   "creado": 1798391918349,
+   "ficha": {
+    "titulo": "Welcome to the Machine",
+    "artista": "Pink Floyd",
+    "album": "Wish You Were Here",
+    "anio": "1975",
+    "genero": "Rock progresivo",
+    "resumen": "Una voz recibe a un músico joven y le demuestra que ya lo sabe todo de él, hasta lo que ha soñado. Waters la construyó sobre el latido de un sintetizador, sin una batería al uso.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó en 1977 que las risas de fiesta del final representan el vacío de esas reuniones, donde se bebe y se habla sin que haya contacto real entre la gente.",
+       "nivel": "confirmado",
+       "fuentes": [
+        3
+       ]
+      },
+      {
+       "texto": "Para Waters, la puerta que se abre al principio simboliza el descubrimiento musical, traicionado después por la industria.",
+       "nivel": "probable",
+       "fuentes": [
+        2
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Quien habla sería un directivo de la industria que da la bienvenida, con ironía, a un músico impresionable.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        3
+       ]
+      },
+      {
+       "texto": "La máquina no amenaza en ningún momento. Lo inquietante es que se muestra amable y que la rebeldía del chico ya estaba prevista.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "Una puerta, un zumbido industrial y el pulso del sintetizador. La voz tarda en aparecer.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2,
+       4
+      ]
+     },
+     {
+      "nombre": "Primera estrofa",
+      "texto": "El anfitrión pregunta al recién llegado dónde ha estado y se contesta solo. Conoce su infancia, su aburrimiento y su primera guitarra.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte instrumental",
+      "texto": "Los sintetizadores toman el mando y el compás cambia a 3/4 durante un tramo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Le describe el sueño de ser una estrella. También ese deseo se lo habían fabricado.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Cierre",
+      "texto": "Vuelven las máquinas y desembocan en el ruido de una fiesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2,
+       3
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El latido",
+      "texto": "Es un EMS VCS 3 pasado por un eco de una sola repetición. Hace el trabajo que en otra canción haría la batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Compases que tropiezan",
+      "texto": "Casi todo va en 4/4, pero se cuela algún compás de 7/4 cuando la voz intenta tranquilizar al chico.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Acústica contra máquina",
+      "texto": "La guitarra acústica de Gilmour es lo único que suena a madera y cuerda entre tanto circuito.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Timbales y platos",
+      "texto": "Mason no toca una batería completa: refuerza los momentos tensos con timbales de orquesta y platos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, bajo y VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz principal y guitarras acústicas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Sintetizadores, entre ellos el Minimoog y el ARP String Ensemble, y órgano Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Timbales y platos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Brian Humphries",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Nació en el propio estudio, en Abbey Road, en 1975. Gilmour la describió como una especie de collage de cinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Gilmour no llegaba a una de las líneas. Bajaron la cinta medio semitono, la cantó y devolvieron la grabación a su velocidad.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se estrenó en directo en la gira In the Flesh de 1977, con una película animada de Gerald Scarfe proyectada detrás del grupo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Waters propuso partir Shine On You Crazy Diamond en dos y colocar entre ambas mitades canciones nuevas, como esta. Gilmour se opuso y perdió la votación frente a los otros tres.",
+      "nivel": "confirmado",
+      "fuentes": [
+       4
+      ]
+     },
+     {
+      "texto": "Wish You Were Here fue su primer disco para Columbia en Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Have a Cigar",
+      "artista": "Pink Floyd",
+      "texto": "La canción siguiente del disco. El directivo deja la cortesía y habla de dinero."
+     },
+     {
+      "titulo": "On the Run",
+      "artista": "Pink Floyd",
+      "texto": "De 1973, también levantada sobre una secuencia de sintetizador en lugar de una banda tocando."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 2",
+      "artista": "Pink Floyd",
+      "texto": "Cuatro años después, Waters vuelve a la institución que fabrica personas iguales. Esta vez es la escuela."
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "La precede en el disco. Trata de Syd Barrett, un músico que se quedó por el camino."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Welcome to the Machine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Welcome_to_the_Machine"
+     },
+     {
+      "titulo": "Wish You Were Here (álbum, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_album)"
+     },
+     {
+      "titulo": "The Meaning Behind Welcome to the Machine (American Songwriter)",
+      "url": "https://americansongwriter.com/the-meaning-behind-welcome-to-the-machine-by-pink-floyd"
+     },
+     {
+      "titulo": "Classic Tracks: Shine On You Crazy Diamond (Sound on Sound)",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-pink-floyd-shine-you-crazy-diamond"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Have a Cigar",
+   "artista": "Pink Floyd",
+   "album": "Wish You Were Here",
+   "url": "https://open.spotify.com/track/3CmHvyZQQAGkKkTjTBFWN6",
+   "creado": 1798391918350,
+   "ficha": {
+    "titulo": "Have a Cigar",
+    "artista": "Pink Floyd",
+    "album": "Wish You Were Here",
+    "anio": "1975",
+    "genero": "Blues rock",
+    "resumen": "Un ejecutivo discográfico adula al grupo sin saber siquiera quién es quién. La canta Roy Harper, que grababa su propio disco en el mismo edificio.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la escribió contra la codicia y la hipocresía del negocio musical. La ha descrito como una continuación de Money: habla un directivo que exige más después del éxito de The Dark Side of the Moon.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Cada halago esconde una petición. El ejecutivo elogia la sinceridad del grupo mientras piensa en el próximo disco y en las listas.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Que la cante alguien ajeno al grupo refuerza la idea: se oye a la industria hablándole a la banda desde fuera.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "Un riff de guitarra y bajo arranca de golpe y se le suman piano eléctrico y sintetizador.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Bienvenida efusiva: puro, promesas y admiración. La pregunta que la remata delata que el directivo cree que Pink es uno de los músicos.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Llegan las ventas y con ellas la prisa. Hay que sacar otro disco, por el bien de todos.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Solo y corte",
+      "texto": "Gilmour cierra con un solo de guitarra que de pronto queda reducido al sonido de una radio pequeña.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El arranque",
+      "texto": "Es la única del disco que empieza en seco. Las demás entran poco a poco o enlazadas con la anterior.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El riff",
+      "texto": "Guitarra y bajo tocan la misma figura. Fíjate en cómo el piano eléctrico la rellena por detrás.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Los teclados de Wright",
+      "texto": "Hay Wurlitzer, clavinet, Minimoog y cuerdas de sintetizador. Prueba a seguir solo una de esas capas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La radio del final",
+      "texto": "Un barrido de filtro encoge toda la banda y alguien cambia de emisora. Así empieza Wish You Were Here.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Roy Harper",
+      "texto": "Voz principal.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarras eléctricas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Wurlitzer, clavinet, Minimoog, ARP String Ensemble y piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Brian Humphries",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters y Gilmour la intentaron cantar por separado y a dúo, sin quedar satisfechos. Una versión con sus voces apareció en las reediciones de 2011.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Harper grababa HQ en Abbey Road, y Gilmour había tocado la guitarra en ese disco. Aceptó cantar, en parte, para devolverle el favor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Waters se arrepintió después: prefería una voz más vulnerable y encontraba la de Harper demasiado paródica. A Gilmour le parecía perfecta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Harper contó en 2011 que pasó más de una década sin aparecer en los créditos y que tuvo que recurrir a un abogado.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El grupo la tocó en la gira norteamericana de 1975, antes de publicar el disco, entre las dos mitades de Shine On You Crazy Diamond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Harper la cantó con ellos en directo una vez, en el festival de Knebworth de 1975.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Money",
+      "artista": "Pink Floyd",
+      "texto": "El precedente directo, según Waters: la misma sátira del dinero, dos años antes."
+     },
+     {
+      "titulo": "Welcome to the Machine",
+      "artista": "Pink Floyd",
+      "texto": "La otra canción del disco sobre la industria, contada con voz amable y sintetizadores."
+     },
+     {
+      "titulo": "The Game (Parts 1-5)",
+      "artista": "Roy Harper",
+      "texto": "De HQ, el disco que Harper grababa entonces, con Gilmour a la guitarra."
+     },
+     {
+      "titulo": "Have a Cigar",
+      "artista": "Foo Fighters",
+      "texto": "La grabaron dos veces, con Taylor Hawkins a la voz. En una de ellas toca Brian May."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Have a Cigar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Have_a_Cigar"
+     },
+     {
+      "titulo": "Wish You Were Here (álbum, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Wish You Were Here",
+   "artista": "Pink Floyd",
+   "album": "Wish You Were Here",
+   "url": "https://open.spotify.com/track/6mFkJmJqdDVQ1REhVfGgd1",
+   "creado": 1798391918351,
+   "ficha": {
+    "titulo": "Wish You Were Here",
+    "artista": "Pink Floyd",
+    "album": "Wish You Were Here",
+    "anio": "1975",
+    "genero": "Folk rock",
+    "resumen": "Empieza como una radio mal sintonizada a la que alguien se pone a acompañar con la guitarra. Muchos la escuchan como una carta a Syd Barrett, aunque Waters dice que se hablaba a sí mismo.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters ha dicho que la letra va dirigida a él mismo: trata de estar presente en la propia vida y tener la libertad de vivirla. También la deja abierta a otras lecturas.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Gilmour asegura que nunca la canta sin acordarse de Syd Barrett.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Se suele entender como un homenaje a Barrett, a quien el mismo disco dedica Shine On You Crazy Diamond.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Las dos lecturas caben a la vez. La ausencia puede ser la de un amigo o la de uno mismo, presente en la sala y con la cabeza en otro sitio.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción de radio",
+      "texto": "Alguien recorre emisoras, se detiene en una guitarra lejana y otra más cercana empieza a tocar encima.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Una serie de preguntas pone a prueba a quien cree distinguir lo bueno de lo malo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Las preguntas pasan a los cambios que uno acepta: qué entregó y qué le dieron por ello.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estrofa final",
+      "texto": "Desaparecen las preguntas y queda la añoranza. Dos personas comparten el mismo encierro y los mismos miedos.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Salida",
+      "texto": "La voz de Gilmour dobla a la guitarra sin palabras y el viento tapa la música.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Dos guitarras, dos distancias",
+      "texto": "La de doce cuerdas está tratada para que parezca salir de una radio AM. La que responde suena en la habitación.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Chaikovski en el dial",
+      "texto": "Antes de la guitarra pasa un instante del final de su Cuarta sinfonía. El barrido se grabó con la radio del coche de Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "La tos",
+      "texto": "En la introducción se oye a Gilmour toser y respirar antes de tocar.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El violín escondido",
+      "texto": "Stéphane Grappelli toca al final, pero quedó casi inaudible. Búscalo hacia 5:21, bajo el viento.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, música junto a Gilmour y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, voz, guitarras acústicas de seis y doce cuerdas y pedal steel.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano Steinway y Minimoog.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Stéphane Grappelli",
+      "texto": "Violín.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Brian Humphries",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Partió de un riff de Gilmour. Él y Waters desarrollaron la música juntos, y Waters escribió casi toda la letra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Grappelli grababa en otra sala de Abbey Road y Gilmour lo invitó a tocar. Cobró 300 libras. Su toma apareció en los archivos de EMI y se publicó en 2011.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Se estrenó en directo en la gira de 1977. Una versión de Pulse salió como sencillo en 1995.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Barrett se presentó en Abbey Road durante las sesiones, con la cabeza y las cejas afeitadas. Al principio no lo reconocieron. Suele fecharse el 5 de junio de 1975, aunque hay dudas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "En 2005, Waters volvió a tocar con Pink Floyd en el Live 8 de Londres. En esta canción, Gilmour y él se repartieron la voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "El homenaje explícito a Barrett, en el mismo disco."
+     },
+     {
+      "titulo": "Brain Damage",
+      "artista": "Pink Floyd",
+      "texto": "Waters ya había escrito sobre la locura con Barrett en mente en The Dark Side of the Moon."
+     },
+     {
+      "titulo": "Hey You",
+      "artista": "Pink Floyd",
+      "texto": "Otra llamada a alguien que no está al alcance, también abierta por una guitarra acústica."
+     },
+     {
+      "titulo": "Wot's... Uh the Deal",
+      "artista": "Pink Floyd",
+      "texto": "Gilmour en su registro más acústico, tres años antes."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wish You Were Here (canción, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "Wish You Were Here (álbum, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_album)"
+     },
+     {
+      "titulo": "Classic Tracks: Shine On You Crazy Diamond (Sound on Sound)",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-pink-floyd-shine-you-crazy-diamond"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Shine On You Crazy Diamond (Pts. 6-9)",
+   "artista": "Pink Floyd",
+   "album": "Wish You Were Here",
+   "url": "https://open.spotify.com/track/21j1PsCiTaO8ZW88UZrh3A",
+   "creado": 1798391918352,
+   "ficha": {
+    "titulo": "Shine On You Crazy Diamond (Pts. 6-9)",
+    "artista": "Pink Floyd",
+    "album": "Wish You Were Here",
+    "anio": "1975",
+    "genero": "Rock progresivo",
+    "resumen": "La segunda mitad de la suite dedicada a Syd Barrett cierra el disco. Va del viento a un solo de lap steel, vuelve a cantar durante minuto y medio y se despide con los teclados de Wright.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Gilmour describió la parte IX como una marcha fúnebre lenta, la despedida musical a Syd.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La letra ya no recuerda al Barrett joven. Acepta no saber dónde está y habla de reunirse con él algún día.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El último guiño a See Emily Play funciona como una firma: el disco termina con la música que Barrett escribió para el grupo.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        4,
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Parte VI (0:00)",
+      "texto": "El viento que cierra Wish You Were Here da paso a dos bajos, sintetizadores y un largo solo de lap steel.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     },
+     {
+      "nombre": "Parte VII (4:36)",
+      "texto": "La única cantada de esta mitad. Repite la melodía de la parte IV, con la mitad de duración.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Parte VIII (6:05)",
+      "texto": "Un arpegio de guitarra lleva a un tramo de aire funk dominado por los teclados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     },
+     {
+      "nombre": "Parte IX (9:03)",
+      "texto": "Tempo lento, casi sin guitarra. La batería se retira y los teclados se quedan solos hasta apagarse.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Dos bajos",
+      "texto": "Gilmour empieza el riff y Waters entra con un segundo bajo. Con auriculares se distinguen mejor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     },
+     {
+      "nombre": "El lap steel sube",
+      "texto": "Cada tramo del solo de Gilmour salta una octava por encima del anterior.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     },
+     {
+      "nombre": "Clavinet y Minimoog",
+      "texto": "En la parte VIII manda Wright. Waters toca allí una segunda guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "See Emily Play",
+      "texto": "En 12:07, con la música ya apagándose, el teclado cita la melodía del sencillo de 1967.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       4
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Richard Wright",
+      "texto": "Música, Minimoog, ARP String Ensemble, clavinet, piano eléctrico, piano Steinway y coros. Firma en solitario la parte IX.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música de las partes VI a VIII, guitarras, lap steel, bajo en la parte VI y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, música en parte de la suite, voz principal, bajo y guitarra en la parte VIII.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Venetta Fields y Carlena Williams",
+      "texto": "Coros en la parte VII.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Brian Humphries",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2,
+       3
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Una versión temprana de la suite se estrenó en la gira francesa de junio de 1974. Dividirla para abrir y cerrar el disco fue idea de Waters, y Gilmour votó en contra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     },
+     {
+      "texto": "La parte VIII duraba unos ocho minutos y se quedó en tres. La versión larga circula en una grabación no oficial.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En la gira de 1977, la parte VIII volvió a crecer, con solos de Gilmour y Snowy White.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Wright calificó aquellas sesiones de periodo difícil y Waters, de tortura.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Tanto Wright como Gilmour señalaron Wish You Were Here como su disco favorito de Pink Floyd.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "La primera mitad, que abre el disco."
+     },
+     {
+      "titulo": "See Emily Play",
+      "artista": "Pink Floyd",
+      "texto": "El sencillo de Barrett de 1967 que se cita en los últimos segundos."
+     },
+     {
+      "titulo": "One of These Days",
+      "artista": "Pink Floyd",
+      "texto": "El mismo punto de partida, viento y dos bajos, cuatro años antes."
+     },
+     {
+      "titulo": "Wish You Were Here",
+      "artista": "Pink Floyd",
+      "texto": "Termina en el viento con el que empieza esta pieza."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Shine On You Crazy Diamond (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shine_On_You_Crazy_Diamond"
+     },
+     {
+      "titulo": "Wish You Were Here (álbum, Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wish_You_Were_Here_(Pink_Floyd_album)"
+     },
+     {
+      "titulo": "Classic Tracks: Shine On You Crazy Diamond (Sound on Sound)",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-pink-floyd-shine-you-crazy-diamond"
+     },
+     {
+      "titulo": "Pink Floyd's tribute to Syd Barrett (Louder)",
+      "url": "https://www.loudersound.com/features/pink-floyds-tribute-to-syd-barrett-and-the-moment-that-moved-the-band-to-tears"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Dogs",
+   "artista": "Pink Floyd",
+   "album": "Animals",
+   "url": "https://open.spotify.com/track/2jvuMDqBK04WvCYYz5qjvG",
+   "creado": 1798391918353,
+   "ficha": {
+    "titulo": "Dogs",
+    "artista": "Pink Floyd",
+    "album": "Animals",
+    "anio": "1977",
+    "genero": "Rock progresivo",
+    "resumen": "Diecisiete minutos sobre un hombre de negocios que aprende a morder y acaba solo. Es la única canción de Animals que Gilmour firma con Waters y la única en la que lleva la voz principal.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La letra es una sátira del mundo empresarial más despiadado. En Animals, los perros son los depredadores.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1,
+        2
+       ]
+      },
+      {
+       "texto": "Se ha comparado la enumeración final con Howl, el poema de Allen Ginsberg. Waters negó que hubiera influencia.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La primera mitad explica cómo ganar y la segunda, cuánto cuesta. La desconfianza que lo hizo fuerte es la que lo deja sin nadie.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El cambio de cantante separa dos miradas: Gilmour da los consejos del depredador y Waters canta la duda y el balance.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primeras estrofas",
+      "texto": "Gilmour enumera las reglas del oficio: elegir a la presa, ganarse su confianza y golpear cuando se gira.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tramo lento",
+      "texto": "El tempo cae a la mitad y dos guitarras armonizan antes de que regrese la voz.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Última estrofa de Gilmour",
+      "texto": "La desconfianza se vuelve contra el protagonista, que envejece solo, enferma y se hunde con su propio peso.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Centro instrumental",
+      "texto": "Una palabra de Gilmour se repite hasta deshacerse. Quedan sintetizadores y ladridos tratados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Estrofa de Waters",
+      "texto": "Regresan la acústica y el tempo inicial. El narrador admite que está confundido y sospecha que lo han utilizado.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Enumeración final",
+      "texto": "Una lista de frases con el mismo comienzo recorre la vida del perro, desde la casa donde nació hasta su caída.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La acústica del principio",
+      "texto": "Las guitarras están afinadas en re y casi todos los acordes conservan esa nota. De ahí la sensación de no moverse del sitio.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Cuatro solos",
+      "texto": "Entran hacia 1:50, 3:40, 5:32 y 13:26. Gilmour los tocó con una Telecaster.",
+      "nivel": "probable",
+      "fuentes": [
+       4,
+       1
+      ]
+     },
+     {
+      "nombre": "Ladridos",
+      "texto": "En la parte central, los perros pasan por un vocoder y suenan como un instrumento más.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El relevo de voces",
+      "texto": "Compara la primera estrofa con la que sigue al centro instrumental: ahí deja de cantar Gilmour y entra Waters.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música junto a Waters, voz principal en la primera mitad y guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz principal en la segunda mitad y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órganos Hammond y Farfisa, piano Fender Rhodes, sintetizadores y armonías vocales.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Brian Humphries",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se llamaba You've Got to Be Crazy y se estrenó en la gira británica de noviembre de 1974. Era más rápida y estaba en mi menor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       5
+      ]
+     },
+     {
+      "texto": "Waters recortó unos dos tercios de la letra original porque no había forma de cantar tantas palabras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Waters y Mason borraron sin querer el segundo solo. Gilmour lo rehízo nota por nota a partir de una mezcla que tenía en casa y siempre prefirió el original.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Animals se grabó en Britannia Row, el estudio que el grupo se había montado en Islington, al norte de Londres.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Gilmour acababa de ser padre y se implicó menos que en discos anteriores.",
+      "nivel": "probable",
+      "fuentes": [
+       6
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Sheep",
+      "artista": "Pink Floyd",
+      "texto": "Su pareja desde 1974: las dos quedaron fuera de Wish You Were Here y se reescribieron para Animals."
+     },
+     {
+      "titulo": "Pigs (Three Different Ones)",
+      "artista": "Pink Floyd",
+      "texto": "Sube un peldaño: de quienes muerden a quienes mandan."
+     },
+     {
+      "titulo": "Seamus",
+      "artista": "Pink Floyd",
+      "texto": "De Meddle (1971). Uno de los gemidos de perro que se oyen en Dogs procede de ahí."
+     },
+     {
+      "titulo": "Welcome to the Machine",
+      "artista": "Pink Floyd",
+      "texto": "La entrada en el sistema. Dogs cuenta cómo se sale de él."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Dogs (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dogs_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "Animals (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Animals_(Pink_Floyd_album)"
+     },
+     {
+      "titulo": "El solo borrado de Dogs (Guitar World)",
+      "url": "https://www.guitarworld.com/artists/guitarists/david-gilmour-on-the-pink-floyd-solo-that-accidentally-got-erased"
+     },
+     {
+      "titulo": "El solo favorito de Gilmour (Guitar Player)",
+      "url": "https://www.guitarplayer.com/guitarists/how-the-hell-did-i-actually-do-that-david-gilmour-revealed-his-favorite-solo-and-the-guitar-behind-pink-floyds-biggest-songs-its-not-the-black-strat"
+     },
+     {
+      "titulo": "Giras de Pink Floyd en 1974 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pink_Floyd_1974_tours"
+     },
+     {
+      "titulo": "El solo borrado de Animals (Guitar Player)",
+      "url": "https://www.guitarplayer.com/guitarists/david-gilmour-on-the-guitar-solo-erased-from-animals"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Pigs (Three Different Ones)",
+   "artista": "Pink Floyd",
+   "album": "Animals",
+   "url": "https://open.spotify.com/track/0gEaeqVRHPzRc7HMXtOKc7",
+   "creado": 1798391918354,
+   "ficha": {
+    "titulo": "Pigs (Three Different Ones)",
+    "artista": "Pink Floyd",
+    "album": "Animals",
+    "anio": "1977",
+    "genero": "Rock progresivo",
+    "resumen": "Tres estrofas, tres cerdos y una sola persona con nombre: Mary Whitehouse, activista británica de la moral pública. Gilmour toca el bajo y hace gruñir a la guitarra.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Los cerdos son los ricos y poderosos, que empujan a los demás a competir para conservar su sitio.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1,
+        2
+       ]
+      },
+      {
+       "texto": "La última estrofa se dirige a Mary Whitehouse. Waters aclaró en 1992 que no aludía a la Casa Blanca.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1,
+        2
+       ]
+      },
+      {
+       "texto": "El primer cerdo representa a los empresarios en general.",
+       "nivel": "probable",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La segunda estrofa se suele leer como un retrato de Margaret Thatcher, que entonces dirigía la oposición.",
+       "nivel": "probable",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Waters se burla, pero cada estrofa termina cerca de la lástima. Los tres cerdos le parecen ridículos y también tristes.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "Un órgano y unos gruñidos preceden al bajo, que presenta una breve frase en solitario.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Primer cerdo",
+      "texto": "Un hombre bien situado, satisfecho y glotón. La voz le ríe las gracias con desprecio.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Segundo cerdo",
+      "texto": "Una mujer fría y armada, que reparte golpes y disfruta con ello.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "La guitarra pasa por un talk box e imita a los cerdos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tercer cerdo",
+      "texto": "Whitehouse aparece por su apellido, empeñada en contener lo que otros sienten y dicen.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Final",
+      "texto": "El bajo se lanza a corcheas en octavas y Gilmour cierra con un solo.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El bajo es de Gilmour",
+      "texto": "Lo toca con púa. Tiene dos solos cortos, uno antes de la primera estrofa y otro antes de la tercera.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Talk box",
+      "texto": "Es un tubo que lleva el sonido de la guitarra a la boca, y el músico le da forma como si hablara. Aquí, como si gruñera.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Cencerro",
+      "texto": "Mason lo usa para marcar el paso durante las estrofas.",
+      "nivel": "probable",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "El cambio del final",
+      "texto": "Tras la última estrofa, el bajo pasa de responder a la voz a empujar sin pausa.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y guitarra rítmica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra solista, bajo y talk box.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond, ARP Solina, piano y clavinet.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y cencerro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Brian Humphries",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó entre abril y mayo de 1976 en Britannia Row, el estudio del grupo en Londres.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En directo solía llegar a los 17 minutos. En 1977 la tocaban con Snowy White al bajo y Waters a la guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Durante aquella gira, Waters gritaba un número distinto en cada concierto. Al parecer servía para identificar las grabaciones pirata.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Waters la recuperó en 2016 y 2017 con imágenes contra Donald Trump. Parte del público abucheó o se marchó.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Animals fue el primer disco de Pink Floyd sin ninguna composición firmada por Wright.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "La gira terminó en Montreal en julio de 1977, cuando Waters escupió a un espectador. De su malestar en aquellos conciertos salió The Wall.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Dogs",
+      "artista": "Pink Floyd",
+      "texto": "Los que muerden por encargo, en la cara A del mismo disco."
+     },
+     {
+      "titulo": "Sheep",
+      "artista": "Pink Floyd",
+      "texto": "La respuesta de los de abajo, justo después."
+     },
+     {
+      "titulo": "Have a Cigar",
+      "artista": "Pink Floyd",
+      "texto": "Comparten el bajo trabajado, los fraseos de blues y el retrato burlón de quien manda."
+     },
+     {
+      "titulo": "The Fletcher Memorial Home",
+      "artista": "Pink Floyd",
+      "texto": "En 1983, Waters volvió a señalar a políticos concretos, entre ellos Thatcher."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Pigs (Three Different Ones) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pigs_(Three_Different_Ones)"
+     },
+     {
+      "titulo": "Animals (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Animals_(Pink_Floyd_album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Sheep",
+   "artista": "Pink Floyd",
+   "album": "Animals",
+   "url": "https://open.spotify.com/track/55e99bv2wlgTYtNEYHWtN1",
+   "creado": 1798391918355,
+   "ficha": {
+    "titulo": "Sheep",
+    "artista": "Pink Floyd",
+    "album": "Animals",
+    "anio": "1977",
+    "genero": "Rock progresivo",
+    "resumen": "Un rebaño obediente reza su propia versión del salmo 23 y acaba con los perros. Pink Floyd la tocaba desde 1974 con otro título y otra letra.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Las ovejas son la clase trabajadora: siguen a perros y cerdos sin preguntarse nada hasta que se rebelan.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1,
+        5
+       ]
+      },
+      {
+       "texto": "Animals parte de Rebelión en la granja, de Orwell, pero apunta al capitalismo y no al estalinismo. Además, aquí las ovejas vencen a los perros.",
+       "nivel": "confirmado",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Influyeron los disturbios de Notting Hill de 1976 y el conflicto de Irlanda del Norte.",
+       "nivel": "probable",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La victoria es dudosa. Muertos los perros, el consejo que reciben las ovejas es volver a casa y no meterse en líos.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El salmo muestra cómo se domestica al rebaño: el mismo tono que consuela lo conduce al matadero.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "Wright toca solo el piano eléctrico, con ovejas de fondo, hasta que llega el bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Primeras estrofas",
+      "texto": "Una voz avisa a quien pasta tranquilo de que el peligro está cerca, aunque prefiera no mirar.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "La música se vacía y una voz robótica recita el salmo reescrito.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "La revuelta",
+      "texto": "Vuelve la banda y el rebaño se lanza contra los perros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Final",
+      "texto": "Las guitarras toman el mando y la canción se va apagando, como si el campo recuperase la calma.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La voz que se vuelve máquina",
+      "texto": "Waters sostiene la última nota de algunas frases y esta se funde con la misma nota en un sintetizador. Intenta localizar el momento del cambio.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El salmo",
+      "texto": "Está recitado a través de un vocoder. Hacia 6:30 cuesta entenderlo a la primera.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El bajo",
+      "texto": "Lo grabó Gilmour, al estilo de Waters, que en el estudio se pasó a la guitarra rítmica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Acordes del final",
+      "texto": "Tras la tensión de las estrofas, las guitarras suenan casi triunfales.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y guitarra rítmica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra solista y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano Fender Rhodes, órgano Hammond y sintetizadores.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y efectos de cinta. Recitaba el salmo en directo. Sobre quién lo grabó en el disco, las fuentes se contradicen.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Brian Humphries",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Nació como Raving and Drooling y se estrenó en la gira francesa de junio de 1974.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3,
+       4
+      ]
+     },
+     {
+      "texto": "Iba a entrar en Wish You Were Here, pero Waters creía que no encajaba con la idea de ausencia. Una toma de Wembley de 1974 se publicó en 2011.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La versión definitiva se grabó en abril, mayo y julio de 1976 en Britannia Row.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Mason y Wright aportaron menos que en discos anteriores. Waters firma en solitario todo Animals menos Dogs.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "La gira de presentación empezó en Dortmund en enero de 1977, con Snowy White como músico de apoyo. En esta canción tocaba el bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2,
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Dogs",
+      "artista": "Pink Floyd",
+      "texto": "Los perros a los que se enfrentan las ovejas. También viene de los conciertos de 1974."
+     },
+     {
+      "titulo": "Pigs (Three Different Ones)",
+      "artista": "Pink Floyd",
+      "texto": "Quienes mandan sobre unos y otros."
+     },
+     {
+      "titulo": "One of These Days",
+      "artista": "Pink Floyd",
+      "texto": "Otro bajo insistente y otra voz deformada en mitad de la canción, en 1971."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 2",
+      "artista": "Pink Floyd",
+      "texto": "Dos años después, otra multitud que deja de obedecer."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Sheep (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sheep_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "Animals (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Animals_(Pink_Floyd_album)"
+     },
+     {
+      "titulo": "Giras de Pink Floyd en 1974 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pink_Floyd_1974_tours"
+     },
+     {
+      "titulo": "Cronología de 1974 (archivo de pinkfloyd.com)",
+      "url": "https://archive.pinkfloyd.com/history/timeline_1974"
+     },
+     {
+      "titulo": "Raving and drooling: how Pink Floyd made Animals (Louder)",
+      "url": "https://loudersound.com/features/raving-and-drooling-how-pink-floyd-made-animals"
+     }
+    ]
+   }
   }
  ],
  "colores": {
