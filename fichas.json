@@ -1,6 +1,218 @@
 {
  "canciones": [
   {
+   "titulo": "Wot's... Uh the Deal",
+   "artista": "Pink Floyd",
+   "album": "Obscured by Clouds",
+   "url": "https://open.spotify.com/track/6zGFOp6rJZbYSp9DQO5AHY",
+   "creado": 1798391106377,
+   "ficha": {
+    "titulo": "Wot's... Uh the Deal?",
+    "artista": "Pink Floyd",
+    "album": "Obscured by Clouds",
+    "anio": "1972",
+    "genero": "Folk rock",
+    "resumen": "Un hombre pide paso, lo consigue y descubre que por el camino ha envejecido. Pink Floyd la grabó en 1972 y nunca la llevó al directo: se estrenó sobre un escenario 34 años después, con Gilmour y Wright.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La frase del título se atribuye a Chris Adamson, uno de los técnicos de gira del grupo. Es jerga de quien va directo al dinero: enseña los billetes y dime de qué va esto.",
+       "nivel": "probable",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La letra de Waters trata de aprovechar las oportunidades que da la vida y de cómo esas decisiones pesan después.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "El narrador empieza fuera, mirando hacia dentro, y termina justo al revés. Lo que cambia no es solo su sitio: al principio teme hacerse viejo y al final ya lo es.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Alguien ve cerca lo que siempre ha querido, pero todavía está fuera. Busca la llave y a quien le indique el camino.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Pide que lo dejen entrar y resguardarse del frío. Recurre a la alquimia, el plomo convertido en oro, y admite que empieza a sentirse mayor.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Aquí aparece la frase del título. Habla de ganarse la próxima comida, de no perder el ritmo y de girarse a hablar con alguien que ya no está.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estrofa final",
+      "texto": "Por fin está dentro, con fuego, velas y compañía. Ahora es él quien mira hacia fuera e invita a pasar, sin frío y también sin juventud.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Guitarras acústicas",
+      "texto": "Sostienen la canción de principio a fin. Fíjate en lo desnuda que suena frente a los sintetizadores que abren el disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "La voz doblada",
+      "texto": "Gilmour se grabó varias veces y canta consigo mismo. Con auriculares se separan mejor las capas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El piano de Wright",
+      "texto": "Va creciendo bajo la voz y toma el protagonismo en la parte instrumental.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Lap steel",
+      "texto": "Es la guitarra que se toca apoyada sobre las piernas. Las notas se deslizan en lugar de saltar de una a otra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, voz principal y coros, guitarras acústicas y lap steel.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano y órgano Hammond. MusicBrainz le atribuye también parte de la voz.",
+      "nivel": "probable",
+      "fuentes": [
+       1,
+       3
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Pink Floyd",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó entre febrero y marzo de 1972 en el Château d'Hérouville, cerca de París, durante las sesiones para la película La Vallée, de Barbet Schroeder.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Gilmour la tocó por primera vez en directo el 10 de marzo de 2006 en Dortmund, en la gira de On an Island, con Wright al piano. Aparece en el DVD Remember That Night (2007).",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       4
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El grupo ya trabajaba en The Dark Side of the Moon cuando paró para hacer este disco. Tras discutir con la productora, lo publicó como Obscured by Clouds y no con el título de la película.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Childhood's End",
+      "artista": "Pink Floyd",
+      "texto": "Del mismo disco y con un tema vecino: el paso a la vida adulta, esta vez con letra de Gilmour."
+     },
+     {
+      "titulo": "Free Four",
+      "artista": "Pink Floyd",
+      "texto": "También de Obscured by Clouds. Waters vuelve a la vejez y a la muerte, pero sobre un ritmo casi festivo."
+     },
+     {
+      "titulo": "Time",
+      "artista": "Pink Floyd",
+      "texto": "Un año después, Waters lleva a The Dark Side of the Moon la misma inquietud por el tiempo que se escapa."
+     },
+     {
+      "titulo": "Fearless",
+      "artista": "Pink Floyd",
+      "texto": "Otra pieza de Gilmour y Waters apoyada en las guitarras, del disco anterior, Meddle (1971)."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wot's... Uh the Deal? (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wot%27s..._Uh_the_Deal%3F"
+     },
+     {
+      "titulo": "Obscured by Clouds (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Obscured_by_Clouds"
+     },
+     {
+      "titulo": "Obscured by Clouds (MusicBrainz)",
+      "url": "https://musicbrainz.org/release/09cfa4b6-dfc6-4152-bd17-265e214e217d"
+     },
+     {
+      "titulo": "On an Island Tour (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/On_an_Island_Tour"
+     }
+    ]
+   }
+  },
+  {
    "titulo": "What Do You Want from Me",
    "artista": "Pink Floyd",
    "album": "The Division Bell",
