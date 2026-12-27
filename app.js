@@ -18,7 +18,7 @@ function suave(fn,origen){
 /* El plato arranca y se detiene con inercia. */
 let vel=0,meta=0,ang=0,antesT=0,rueda=0;
 function paso(t){const dt=Math.min(50,t-antesT);antesT=t;vel+=(meta-vel)*(1-Math.exp(-dt/650));ang=(ang+vel*dt/1000)%360;
-  if(scrollY<innerHeight)$('giro').setAttribute('transform',`rotate(${ang.toFixed(2)} 200 200)`);
+  if(scrollY<innerHeight)$('gira').style.transform=`rotate(${ang.toFixed(2)}deg)`;
   if(meta||vel>.5)rueda=requestAnimationFrame(paso);else{rueda=0;vel=0}}
 /* Gira la canción elegida a mano; la que venía de Spotify se para cuando Spotify para. */
 let ultima='';const gira=()=>plato(!!vista&&(suena&&clave(suena)===clave(vista)?suena.sonando:clave(vista)!==ultima));
@@ -41,7 +41,7 @@ async function vuelve(){const q=new URLSearchParams(location.search);if(!q.has('
   if(q.has('error')){error('No se ha conectado Spotify','Has cancelado el permiso. Puedes volver a intentarlo cuando quieras.');return}
   if(!p||p.state!==q.get('state')){error('No se ha podido completar la conexión','Vuelve a pulsar «Conectar Spotify».');return}
   try{await pideFicha({grant_type:'authorization_code',code:q.get('code'),redirect_uri:VUELTA,code_verifier:p.v})}catch{error('No se ha podido completar la conexión','Vuelve a pulsar «Conectar Spotify».')}}
-const alDia=()=>ficha.x-Date.now()>60000?null:renueva??=pideFicha({grant_type:'refresh_token',refresh_token:ficha.r}).finally(()=>renueva=null);
+const alDia=()=>ficha.x-Date.now()>60000?null:renueva||(renueva=pideFicha({grant_type:'refresh_token',refresh_token:ficha.r}).finally(()=>{renueva=null}));
 async function pregunta(otra){await alDia();const r=await fetch('https://api.spotify.com/v1/me/player/currently-playing',{headers:{Authorization:'Bearer '+ficha.a}});
   if(r.status===204)return null;if(r.status===401&&!otra){ficha.x=0;return pregunta(true)}
   if(!r.ok)throw{code:r.status===403?'sinAcceso':r.status===429?'cuota':'red',espera:+r.headers.get('Retry-After')||0};return r.json()}
@@ -120,7 +120,7 @@ function sugiere(){const q=norm($('pide').value);if(!q){cierra();return}
   $('ops').innerHTML=ops.length?ops.map((p,i)=>`<li role="option" id="op${i}" data-i="${i}" aria-selected="false">${esc(p.titulo)}<small>${esc([p.artista,albumDe(p)].filter(Boolean).join(', '))}</small></li>`).join(''):'<li role="presentation">No hay ninguna ficha con ese nombre</li>';$('ops').hidden=false;$('pide').setAttribute('aria-expanded','true')}
 function elige(c){if(!c)return;cierra();$('pide').value='';$('pide').blur();siguiendo=false;suave(()=>{ver(c);scrollTo(0,0)})}
 function ver(c){
-  const k=clave(c),g=biblio.get(k);vista=c;$('titulo').textContent=c.titulo;$('artista').textContent=[c.artista,albumDe(c)].filter(Boolean).join(', ');
+  const k=clave(c),g=biblio.get(k);vista=c;$('hero').classList.add('con');$('titulo').textContent=c.titulo;$('artista').textContent=[c.artista,albumDe(c)].filter(Boolean).join(', ');
   const u=url(c.url),im=url(c.portada||g?.portada);$('abrir').hidden=!u;if(u)$('abrir').href=u;$('cubierta').hidden=!im;if(im){$('portada').src=im;$('portada').alt='Portada de '+(albumDe(c)||c.titulo);if(u)$('cubierta').href=u}
   $('falta').hidden=!!g;$('ficha').hidden=!g;if(g)pintar(g);history.replaceState(null,'',g&&!siguiendo?'#'+k:location.pathname);avisar();prensa();tonos(c);gira()}
 

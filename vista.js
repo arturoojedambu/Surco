@@ -1,0 +1,4 @@
+/* Vista previa: la propia web dentro de ventanas de distintos tamaños. */
+const f=(w,h,e,x='')=>`<iframe src="./${x}" title="Surco a ${w} por ${h}" style="width:${w}px;height:${h}px;transform:scale(${e})"></iframe>`,v=(c,w,h,e,x)=>`<div class="v ${c}" style="width:${w*e+(c==='tel'?18:0)}px;height:${h*e+(c==='tel'?54:24)}px">${f(w,h,e,x)}</div>`;
+const A='#cngcbotxfr46v',B='#cdrlhl3pqfndx',C='#c2qga1uysa5mg';
+document.getElementById('m').innerHTML=[['PC, ventana grande',v('pc',1440,860,.56,A)],['PC, columna estrecha junto a Spotify',`<div class="duo"><div class="otra" style="width:330px;height:506px">Aquí, la app<br>de Spotify</div>${v('pc',380,753,.64,C)}</div>`],['PC, ventana pequeña',v('pc',700,500,.6,B)],['iPhone, biblioteca',v('tel',390,760,.6)],['iPhone, con una canción',v('tel',390,760,.6,A)]].map(([t,h])=>`<figure><figcaption>${t}</figcaption>${h}</figure>`).join('');
