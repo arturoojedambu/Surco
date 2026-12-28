@@ -2,7 +2,7 @@
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),arr=x=>Array.isArray(x)?x:[];
 const url=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catch{return''}};
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-const sinRem=t=>String(t).replace(/\s+[-(\[][^-(\[]*\bremaster(ed|izad[oa])?\b.*$/i,'');
+const sinRem=t=>String(t).replace(/\s+[-(\[][^-(\[]*\b(remaster(ed|izad[oa])?|\d{4} mix)\b.*$/i,'');
 const sinEd=t=>sinRem(t).replace(/\s+[([][^)\]]*\b(edition|edici[oó]n|anniversary|aniversario|deluxe|expanded|version|versi[oó]n)\b[^)\]]*[)\]]\s*$/i,'');
 const clave=c=>{let h=5381,g=52711;for(const x of norm(sinRem(c.titulo))+'|'+norm(c.artista)){h=(h*33^x.codePointAt(0))>>>0;g=(g*31^x.codePointAt(0))>>>0}return 'c'+h.toString(36)+g.toString(36)};
 const quieto=matchMedia('(prefers-reduced-motion:reduce)');
