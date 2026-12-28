@@ -24130,6 +24130,3743 @@
      }
     ]
    }
+  },
+  {
+   "titulo": "Maybe I'm Amazed",
+   "artista": "Paul McCartney",
+   "album": "McCartney",
+   "url": "https://open.spotify.com/search/Maybe%20I%27m%20Amazed%20Paul%20McCartney",
+   "creado": 1798454000000,
+   "ficha": {
+    "titulo": "Maybe I'm Amazed",
+    "artista": "Paul McCartney",
+    "album": "McCartney",
+    "anio": "1970",
+    "genero": "Balada soul rock",
+    "resumen": "McCartney le da las gracias a Linda y a la vez reconoce que tanto amor lo asusta. Toca él todos los instrumentos, en Abbey Road y con los Beatles deshaciéndose.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La escribió para Linda, que lo sostuvo durante la separación de los Beatles.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "La compuso al piano en Londres, entre 1968 y 1969.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "No es una declaración segura de sí misma. Está agradecido y desconcertado, y el «quizá» del título deja ver las dos cosas.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Enumera lo que ella hace por él y admite que le da miedo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "Se ve solo, metido en algo que no entiende, y cree que solo ella puede ayudarlo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Sin más que contar, la voz deja paso a la guitarra.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El piano",
+      "texto": "Lleva la canción. Es el instrumento con el que la compuso.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La voz",
+      "texto": "Sube hasta el grito en la parte central. Compárala con la calma del arranque.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "La batería",
+      "texto": "También es McCartney, igual que el bajo, el órgano y las guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarras, bajo, piano, órgano, batería y producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Phil McDonald",
+      "texto": "Ingeniero de sonido, con Alan Parsons de ayudante.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó el 15 de febrero de 1970 en el estudio 2 de Abbey Road. Casi todo el resto del disco lo hizo en su casa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "No salió como single, aunque sonaba en la radio. En abril de 1970 se emitió una película promocional.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "El single llegó en febrero de 1977 con una versión en directo de Wings, más lenta. Fue número 10 en Estados Unidos y 28 en el Reino Unido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "McCartney, su primer disco en solitario, salió el 17 de abril de 1970, en plena ruptura de los Beatles.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "My Love",
+      "artista": "Paul McCartney, Wings",
+      "texto": "Otra balada para Linda, ya con orquesta."
+     },
+     {
+      "titulo": "Dear Boy",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "La misma historia de amor, contada al hombre que la tuvo antes."
+     },
+     {
+      "titulo": "Let It Be",
+      "artista": "The Beatles",
+      "texto": "Otra balada suya al piano de la misma época."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Maybe I'm Amazed (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maybe_I%27m_Amazed"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Another Day",
+   "artista": "Paul McCartney, Linda McCartney",
+   "album": "RAM",
+   "url": "https://open.spotify.com/search/Another%20Day%20Paul%20McCartney",
+   "creado": 1798453999999,
+   "ficha": {
+    "titulo": "Another Day",
+    "artista": "Paul McCartney, Linda McCartney",
+    "album": "RAM",
+    "anio": "1971",
+    "genero": "Pop",
+    "resumen": "Una mujer se arregla, va a la oficina y vuelve a un piso vacío. Con esta historia mínima estrenó McCartney su carrera de singles en solitario.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La letra sigue la rutina de una mujer sin nombre, en casa y en el trabajo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "El batería Denny Seiwell la describía como una «Eleanor Rigby» en Nueva York.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La música es ligera y la vida que cuenta no lo es. Nadie alrededor de ella parece darse cuenta.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Gestos de cada día: el baño, la ropa, los papeles, el café. Todo se repite.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte lenta",
+      "texto": "De noche espera al hombre que imagina. A veces llega alguien, pero no se queda.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Vuelta al estribillo",
+      "texto": "Empieza otro día igual, como si nada hubiera pasado.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El cambio de compás",
+      "texto": "La parte triste pasa a un vaivén de vals y luego vuelve al paso normal.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "La voz de Linda",
+      "texto": "Va pegada a la de Paul en las armonías.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las guitarras",
+      "texto": "Acústicas y eléctricas, repartidas entre McCartney y David Spinozza.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarras y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Armonías vocales.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "David Spinozza",
+      "texto": "Guitarras eléctrica y acústica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Seiwell",
+      "texto": "Batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Ya la había enseñado a los Beatles en enero de 1969, en las sesiones de Let It Be.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se empezó el 12 de octubre de 1970 en los estudios Columbia de Nueva York. Según Seiwell, fue lo primero que grabaron para Ram.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se quedó fuera del disco y salió como single el 19 de febrero de 1971. Llegó al 2 en el Reino Unido y al 5 en Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La edición de Ram de 2012 la incluye entre los extras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Se publicó el mismo día en que el Tribunal Superior de Londres veía la disolución de la sociedad de los Beatles.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La editorial Northern Songs denunció a los McCartney por firmarla a medias. Lo arreglaron en 1972.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Eleanor Rigby",
+      "artista": "The Beatles",
+      "texto": "Su otra historia de soledad."
+     },
+     {
+      "titulo": "How Do You Sleep?",
+      "artista": "John Lennon",
+      "texto": "Lennon usa este título para burlarse de él."
+     },
+     {
+      "titulo": "Uncle Albert / Admiral Halsey",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "De las mismas sesiones, y número uno."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Another Day (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Another_Day_(Paul_McCartney_song)"
+     },
+     {
+      "titulo": "Ram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ram_(album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Uncle Albert / Admiral Halsey",
+   "artista": "Paul McCartney, Linda McCartney",
+   "album": "RAM",
+   "url": "https://open.spotify.com/search/Uncle%20Albert%20%2F%20Admiral%20Halsey%20Paul%20McCartney",
+   "creado": 1798453999998,
+   "ficha": {
+    "titulo": "Uncle Albert / Admiral Halsey",
+    "artista": "Paul McCartney, Linda McCartney",
+    "album": "RAM",
+    "anio": "1971",
+    "genero": "Pop",
+    "resumen": "Empieza pidiendo perdón a un tío y acaba en alta mar con un almirante. Son retazos cosidos en menos de cinco minutos, y fue el primer número uno de McCartney sin los Beatles en Estados Unidos.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La planteó como una disculpa a la generación de sus tíos, a partir de su tío Albert Kendall.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Del almirante dio dos explicaciones: primero, un símbolo de la autoridad; más tarde, William Halsey, de la marina estadounidense.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El sobrino se disculpa, pero con desgana: llueve, no ha pasado nada y ya llamará. En la segunda mitad deja la culpa atrás.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Tío Albert",
+      "texto": "Pide perdón por no haber hecho nada en todo el día. Suena a tarde lluviosa.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "La llamada",
+      "texto": "Una voz de teléfono se excusa: la tetera está hirviendo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Almirante Halsey",
+      "texto": "El almirante necesita algo para zarpar y el narrador prefiere una taza de té.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo final",
+      "texto": "Manos que se tienden de un lado a otro del mar.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La tormenta",
+      "texto": "El ingeniero Eirik Wangberg sacó los truenos de la banda sonora de una película.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El fliscorno",
+      "texto": "Lo toca Marvin Stamm y abre la parte del almirante.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La orquesta",
+      "texto": "El arreglo es de George Martin. McCartney la dirigió.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las costuras",
+      "texto": "Está planteada en cinco movimientos. Cuenta los cambios de ritmo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, varios instrumentos y dirección de la orquesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Voces.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Hugh McCracken",
+      "texto": "Guitarra, en parte improvisada.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Seiwell",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Marvin Stamm",
+      "texto": "Fliscorno.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Paul Beaver",
+      "texto": "Sintetizador.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "George Martin",
+      "texto": "Arreglo de orquesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "La base se grabó en Nueva York a principios de noviembre de 1970. La orquesta se añadió entre enero y febrero de 1971.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Salió como single en Estados Unidos el 2 de agosto de 1971.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Ganó el Grammy de 1972 al mejor arreglo para acompañar a vocalistas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Ram es el único disco firmado por Paul y Linda McCartney. Wings nació ese mismo verano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Band On The Run",
+      "artista": "Paul McCartney, Wings",
+      "texto": "Otra canción hecha de trozos, dos años después."
+     },
+     {
+      "titulo": "Golden Slumbers",
+      "artista": "The Beatles",
+      "texto": "Del popurrí de Abbey Road, el modelo con el que la comparan."
+     },
+     {
+      "titulo": "Another Day",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "El single anterior, de las mismas sesiones."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Ram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ram_(album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Dear Boy",
+   "artista": "Paul McCartney, Linda McCartney",
+   "album": "RAM",
+   "url": "https://open.spotify.com/search/Dear%20Boy%20Paul%20McCartney",
+   "creado": 1798453999997,
+   "ficha": {
+    "titulo": "Dear Boy",
+    "artista": "Paul McCartney, Linda McCartney",
+    "album": "RAM",
+    "anio": "1971",
+    "genero": "Pop",
+    "resumen": "Un mensaje al primer marido de Linda: no supiste lo que tenías. Lennon creyó que iba por él.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "McCartney explicó que se dirigía al exmarido de Linda.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Habla también de lo que ella hizo por él tras la ruptura de los Beatles.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Lennon se dio por aludido. McCartney lo negó.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El tono es amable y eso la hace más hiriente. No le guarda rencor: le da pena.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Le dice al otro que se le escapó un amor enorme y que quizá nunca lo sepa.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "Cuenta que él estaba hundido cuando ella apareció.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Las voces",
+      "texto": "Se cruzan y se contestan en varias capas. A menudo se comparan con las de los Beach Boys.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El piano",
+      "texto": "Marca un pulso insistente debajo de los coros.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "La percusión",
+      "texto": "La toca el propio McCartney.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, percusión y otros instrumentos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Voces.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Seiwell",
+      "texto": "Batería, añadida después.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Paul Beaver y Philip Davis",
+      "texto": "Sintetizadores.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Jim Guercio",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Es de la última fase del disco. La escribió y grabó en Los Ángeles, en Sound Recorders, entre finales de febrero y principios de marzo de 1971.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Seiwell voló a Los Ángeles la semana siguiente para poner la batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En Ram, Lennon buscaba ataques por todas partes. Su respuesta fue «How Do You Sleep?», ese mismo año.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Maybe I'm Amazed",
+      "artista": "Paul McCartney",
+      "texto": "La gratitud a Linda, dicha directamente a ella."
+     },
+     {
+      "titulo": "Monkberry Moon Delight",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "Del mismo disco, y todo lo contrario en la voz."
+     },
+     {
+      "titulo": "How Do You Sleep?",
+      "artista": "John Lennon",
+      "texto": "La réplica de Lennon a Ram."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Ram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ram_(album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Heart Of The Country",
+   "artista": "Paul McCartney, Linda McCartney",
+   "album": "RAM",
+   "url": "https://open.spotify.com/search/Heart%20Of%20The%20Country%20Paul%20McCartney",
+   "creado": 1798453999996,
+   "ficha": {
+    "titulo": "Heart Of The Country",
+    "artista": "Paul McCartney, Linda McCartney",
+    "album": "RAM",
+    "anio": "1971",
+    "genero": "Folk country",
+    "resumen": "McCartney quiere una casa en el campo y dormir tranquilo. No era una fantasía: ya tenía la granja en Escocia.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Trata de la vida de los McCartney en su granja escocesa.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Después de los pleitos y los abogados de los Beatles, pedir un sitio donde oler la hierba suena a plan de huida.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Busca un hogar entre animales y gente buena.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "El corazón del campo es el lugar y también el estado de ánimo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Tarareo",
+      "texto": "Cambia las palabras por sílabas sueltas, a la manera del jazz.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La voz y la guitarra",
+      "texto": "En el tarareo, la voz va casi nota a nota con la guitarra.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "El scat",
+      "texto": "Es cantar con sílabas sin significado. Aquí le da un aire de improvisación casera.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarra y otros instrumentos.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coautora.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Seiwell",
+      "texto": "Batería.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó en Columbia, Nueva York, en la última semana de noviembre de 1970.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Abre la segunda cara de Ram. En agosto de 1971 fue la cara B de «The Back Seat of My Car» en el Reino Unido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En junio de 1971 rodaron un corto promocional en la granja de High Park, en Campbeltown. Se vio en Top of the Pops.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El campo de la canción se grabó en pleno Manhattan. Los McCartney habían ido a Nueva York a buscar músicos.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Mother Nature's Son",
+      "artista": "The Beatles",
+      "texto": "Su canto al campo en el Álbum Blanco."
+     },
+     {
+      "titulo": "Bluebird",
+      "artista": "Paul McCartney, Wings",
+      "texto": "Otra acústica en busca de un lugar apartado."
+     },
+     {
+      "titulo": "Dear Boy",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "La otra cara doméstica del disco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Ram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ram_(album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Monkberry Moon Delight",
+   "artista": "Paul McCartney, Linda McCartney",
+   "album": "RAM",
+   "url": "https://open.spotify.com/search/Monkberry%20Moon%20Delight%20Paul%20McCartney",
+   "creado": 1798453999995,
+   "ficha": {
+    "titulo": "Monkberry Moon Delight",
+    "artista": "Paul McCartney, Linda McCartney",
+    "album": "RAM",
+    "anio": "1971",
+    "genero": "Rock",
+    "resumen": "Un batido imaginario y una voz destrozada a propósito. McCartney ruge disparates como si le fuera la vida en ello.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "«Monk» era como los niños de la casa llamaban a la leche. De ahí salió un batido de fantasía.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La gracia está en el choque: la letra es un juego y la voz suena a desesperación.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Imágenes sin lógica, con un piano donde no debería estar.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Bebe el batido del título y lo celebra a gritos.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Se queda repitiendo e improvisando hasta agotarse.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La voz",
+      "texto": "Se cuenta que la cantó 90 veces hasta dejarla así de rota.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El piano",
+      "texto": "Golpea el mismo dibujo y sostiene todo el tema.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Los coros",
+      "texto": "Entre las voces está Heather, la hija mayor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz y varios instrumentos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Heather McCartney",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Hugh McCracken",
+      "texto": "Guitarra.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Seiwell",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "La base se grabó en Columbia, Nueva York, en la primera semana de noviembre de 1970. Las voces son de diciembre.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La crítica la compara con «I Put a Spell on You», de Screamin' Jay Hawkins.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Ram fue número uno en el Reino Unido y dos en Estados Unidos, detrás de Tapestry, de Carole King.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Oh! Darling",
+      "artista": "The Beatles",
+      "texto": "Otra voz que se trabajó hasta romperla."
+     },
+     {
+      "titulo": "I Put a Spell on You",
+      "artista": "Screamin' Jay Hawkins",
+      "texto": "El antepasado de estos gritos."
+     },
+     {
+      "titulo": "Heart Of The Country",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "La cara tranquila del mismo disco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Ram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ram_(album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "When The Wind Is Blowing",
+   "artista": "Paul McCartney",
+   "album": "Wild Life",
+   "url": "https://open.spotify.com/search/When%20The%20Wind%20Is%20Blowing%20Paul%20McCartney",
+   "creado": 1798453999994,
+   "ficha": {
+    "titulo": "When The Wind Is Blowing",
+    "artista": "Paul McCartney",
+    "album": "Wild Life",
+    "anio": "2018",
+    "genero": "",
+    "resumen": "La pensó para una película de dibujos del oso Rupert que tardó años en salir adelante. La grabación es de 1970 y no se publicó hasta 2018.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Era para una película sobre Rupert, un oso muy popular de los tebeos británicos. McCartney negociaba los derechos cuando hizo la primera versión.",
+       "nivel": "confirmado",
+       "fuentes": [
+        2,
+        3
+       ]
+      }
+     ],
+     "interpretaciones": []
+    },
+    "secciones": [],
+    "guia": [],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Interpretación y producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Paul y Linda McCartney",
+      "texto": "Autores.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "La primera versión es casera, de diciembre de 1969, y se llamaba «Rupert». Sigue inédita.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     },
+     {
+      "texto": "Esta se grabó el 20 de octubre de 1970, en las sesiones de Ram en Nueva York, y se mezcló el 8 de julio de 1971.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Volvió a grabarla en Escocia en julio de 1978, con otras piezas para la película.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Se publicó en diciembre de 2018, entre los extras de Wild Life.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2,
+       4
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Está en la reedición del primer disco de Wings, pero es anterior al grupo, que se formó en el verano de 1971.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       4
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "We All Stand Together",
+      "artista": "Paul McCartney",
+      "texto": "La canción que acabó saliendo del proyecto de Rupert, en 1984."
+     },
+     {
+      "titulo": "Heart Of The Country",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "De las mismas sesiones."
+     },
+     {
+      "titulo": "Bluebird",
+      "artista": "Paul McCartney, Wings",
+      "texto": "Otra pieza acústica y aérea."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "When The Wind Is Blowing (The Paul McCartney Project)",
+      "url": "https://www.the-paulmccartney-project.com/song/when-the-wind-is-blowing/"
+     },
+     {
+      "titulo": "Ram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ram_(album)"
+     },
+     {
+      "titulo": "Grabaciones caseras de McCartney, 1969 (The Paul McCartney Project)",
+      "url": "https://www.the-paulmccartney-project.com/session/home-recordings-december-1969-january-1970-mccartney-session/"
+     },
+     {
+      "titulo": "Wild Life (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wild_Life_(Wings_album)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "My Love",
+   "artista": "Paul McCartney, Wings",
+   "album": "All The Best",
+   "url": "https://open.spotify.com/search/My%20Love%20Paul%20McCartney",
+   "creado": 1798453999993,
+   "ficha": {
+    "titulo": "My Love",
+    "artista": "Paul McCartney, Wings",
+    "album": "All The Best",
+    "anio": "1973",
+    "genero": "Balada",
+    "resumen": "Una balada para Linda con 50 músicos tocando en la misma sala. El solo de guitarra, que muchos consideran lo mejor, fue una ocurrencia de Henry McCullough.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "McCartney la escribió para Linda y la empezó al piano. Se fecha en 1969 o 1970.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Apenas da detalles de ella. Lo que repite es que ese amor basta, también cuando falta todo lo demás.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Aunque él se vaya o la despensa esté vacía, ella siempre tiene algo que darle.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Una sola idea, sostenida en notas largas.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "La voz se queda casi sola y alarga la despedida.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El solo",
+      "texto": "McCartney tenía uno esbozado. McCullough pidió probar otra cosa y esa toma se quedó.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El piano eléctrico",
+      "texto": "Un Fender Rhodes, de sonido redondo. Lo toca McCartney.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El bajo",
+      "texto": "Es de Denny Laine, porque McCartney estaba al piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La orquesta",
+      "texto": "Tocó en directo con el grupo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz y piano eléctrico Fender Rhodes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Bajo y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Henry McCullough",
+      "texto": "Guitarra solista.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Seiwell",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Hewson",
+      "texto": "Arreglo y dirección de orquesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó en directo en Abbey Road en enero de 1973. Hewson recordaba unas 20 tomas en tres horas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Salió como single el 23 de marzo de 1973 y abrió camino al disco Red Rose Speedway. Fue número uno en Estados Unidos durante cuatro semanas y nueve en el Reino Unido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Fue el primer disco firmado como «Paul McCartney & Wings».",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "McCullough y Seiwell dejaron el grupo ese mismo verano, justo antes de Band on the Run.",
+      "nivel": "probable",
+      "fuentes": []
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Maybe I'm Amazed",
+      "artista": "Paul McCartney",
+      "texto": "La primera gran balada para Linda."
+     },
+     {
+      "titulo": "Silly Love Songs",
+      "artista": "Wings",
+      "texto": "Su defensa de escribir canciones como esta."
+     },
+     {
+      "titulo": "Something",
+      "artista": "The Beatles",
+      "texto": "La balada de amor de Harrison, también con orquesta."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "My Love (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/My_Love_(Paul_McCartney_and_Wings_song)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Band On The Run",
+   "artista": "Paul McCartney, Wings",
+   "album": "Band On The Run",
+   "url": "https://open.spotify.com/search/Band%20On%20The%20Run%20Paul%20McCartney",
+   "creado": 1798453999992,
+   "ficha": {
+    "titulo": "Band On The Run",
+    "artista": "Paul McCartney, Wings",
+    "album": "Band On The Run",
+    "anio": "1973",
+    "genero": "Rock",
+    "resumen": "Tres canciones en una: encierro, plan y fuga. Wings la rehízo de memoria después de que les robaran las maquetas en Lagos.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Un comentario de Harrison en una reunión de Apple, sobre que todos eran prisioneros de la empresa, inspiró parte de la letra. McCartney llegó a dudar después de que fuera suyo.",
+       "nivel": "probable",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "También pensaba en las detenciones de músicos por drogas, la suya incluida, y en la imagen de forajidos de algunos grupos.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Es fácil leerla como la salida de los Beatles: primero las paredes, luego el aire libre.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entre muros",
+      "texto": "Lento y resignado. Está encerrado y echa de menos a alguien.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "El plan",
+      "texto": "Se tensa. Imagina qué haría si lograra salir.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "La fuga",
+      "texto": "Estalla la orquesta y el grupo ya corre. Los buscan y no los encuentran.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El salto a la fuga",
+      "texto": "La orquesta corta la parte tensa y entran las guitarras acústicas. Es el cambio de la cárcel al campo abierto.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "La batería",
+      "texto": "La toca McCartney, porque el batería se había marchado antes del viaje.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "nombre": "Dos continentes",
+      "texto": "Las dos primeras partes son de Lagos. La tercera se grabó en Londres.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, bajo, guitarras, pianos, sintetizador y batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros y sintetizador.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Coros y guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tony Visconti",
+      "texto": "Orquestación, con 60 músicos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Geoff Emerick",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se empezó en septiembre de 1973 en el estudio de EMI en Lagos, con una sola grabadora de ocho pistas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "A los McCartney los atracaron a punta de cuchillo y se llevaron letras y maquetas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Fue número uno en Estados Unidos y tres en el Reino Unido en 1974. Ganó un Grammy.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El guitarrista Henry McCullough y el batería Denny Seiwell se fueron antes del viaje a Nigeria. Wings quedó en trío.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Uncle Albert / Admiral Halsey",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "El ensayo anterior de unir piezas sueltas."
+     },
+     {
+      "titulo": "Nineteen Hundred And Eighty-Five",
+      "artista": "Paul McCartney, Wings",
+      "texto": "Cierra el disco y termina recordando esta canción."
+     },
+     {
+      "titulo": "You Never Give Me Your Money",
+      "artista": "The Beatles",
+      "texto": "Otra fuga por partes, con el dinero de Apple de fondo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Band on the Run, la canción (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Band_on_the_Run_(song)"
+     },
+     {
+      "titulo": "Band on the Run, el disco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Band_on_the_Run"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Jet",
+   "artista": "Paul McCartney, Wings",
+   "album": "Band On The Run",
+   "url": "https://open.spotify.com/search/Jet%20Paul%20McCartney",
+   "creado": 1798453999991,
+   "ficha": {
+    "titulo": "Jet",
+    "artista": "Paul McCartney, Wings",
+    "album": "Band On The Run",
+    "anio": "1973",
+    "genero": "Rock",
+    "resumen": "Un grito, unas guitarras enormes y una letra que ni él sabe explicar del todo. El nombre es de un animal de la casa.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "En 1978 confirmó que Jet era un perro suyo, un labrador. En 2010 dijo que era un poni.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "En 2017 contó que la letra viene de cuando conoció al padre de Linda.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Si se lee como el pretendiente frente al suegro, el sargento que aparece en la letra cobra sentido.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estribillo",
+      "texto": "El nombre a gritos, con respuesta de los coros.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estrofas",
+      "texto": "Le habla a Jet de su padre, de una boda y de un rato a solas.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte instrumental",
+      "texto": "Los sintetizadores se quedan con la melodía.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El Moog",
+      "texto": "Linda sostiene con él el bajo de la estrofa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Los saxofones",
+      "texto": "Son cuatro y engordan el riff.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La batería",
+      "texto": "Vuelve a ser McCartney.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarra, bajo, batería, piano y producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros y Moog.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Coros y guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Howie Casey, Phil Kenzie, Dave Coxhill y Jeff Daly",
+      "texto": "Saxofones.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Geoff Emerick",
+      "texto": "Ingeniero de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Es una excepción en el disco: se grabó entera en Londres, después del viaje a Lagos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "McCartney no quería sacarla como single. Lo convenció Al Coury, de Capitol, porque el disco se había estancado.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Llegó al 7 en el Reino Unido y en Estados Unidos en marzo de 1974.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El tirón de los singles llevó el disco al número uno en Estados Unidos en abril de 1974, cuatro meses después de salir.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Let Me Roll It",
+      "artista": "Paul McCartney, Wings",
+      "texto": "La cara B del single."
+     },
+     {
+      "titulo": "Martha My Dear",
+      "artista": "The Beatles",
+      "texto": "Otra canción con nombre de perro de McCartney."
+     },
+     {
+      "titulo": "Band On The Run",
+      "artista": "Paul McCartney, Wings",
+      "texto": "El single siguiente."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Jet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jet_(song)"
+     },
+     {
+      "titulo": "Band on the Run, el disco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Band_on_the_Run"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Bluebird",
+   "artista": "Paul McCartney, Wings",
+   "album": "Band On The Run",
+   "url": "https://open.spotify.com/search/Bluebird%20Paul%20McCartney",
+   "creado": 1798453999990,
+   "ficha": {
+    "titulo": "Bluebird",
+    "artista": "Paul McCartney, Wings",
+    "album": "Band On The Run",
+    "anio": "1973",
+    "genero": "Folk pop",
+    "resumen": "Acústica, voces juntas y un saxo cálido. Dos amantes se convierten en pájaros y dejan atrás todo lo demás.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "McCartney la escribió en Jamaica en 1971.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El biógrafo John Blaney la une al tema del disco: el amor como forma de liberarse.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "En un disco lleno de fugas, esta es la única que se hace sin prisa.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Él llega de noche, volando, y con un beso ella también puede volar.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Repite el nombre del pájaro, casi como una nana.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Última estrofa",
+      "texto": "Acaban los dos solos en una isla.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El saxofón",
+      "texto": "El solo es de Howie Casey, que después fue fijo en los directos de Wings.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La percusión",
+      "texto": "La añadió Remi Kabaka, un músico nigeriano que estaba en Londres.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las tres voces",
+      "texto": "Paul, Linda y Denny Laine cantan muy pegados.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarra acústica y bajo.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Armonías vocales.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Armonías vocales y guitarra acústica.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Howie Casey",
+      "texto": "Saxofón.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Remi Kabaka",
+      "texto": "Percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se trabajó el 3 de octubre de 1973 en AIR, el estudio de George Martin en Londres. La percusión se puso el día 8.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Fela Kuti los había acusado en Lagos de aprovecharse de la música africana. McCartney le puso las grabaciones para demostrarle que no.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Blackbird",
+      "artista": "The Beatles",
+      "texto": "Su otro pájaro, también con guitarra acústica."
+     },
+     {
+      "titulo": "Heart Of The Country",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "El mismo deseo de irse lejos."
+     },
+     {
+      "titulo": "Let Me Roll It",
+      "artista": "Paul McCartney, Wings",
+      "texto": "La canción de amor áspera del disco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Band on the Run, el disco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Band_on_the_Run"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Let Me Roll It",
+   "artista": "Paul McCartney, Wings",
+   "album": "Band On The Run",
+   "url": "https://open.spotify.com/search/Let%20Me%20Roll%20It%20Paul%20McCartney",
+   "creado": 1798453999989,
+   "ficha": {
+    "titulo": "Let Me Roll It",
+    "artista": "Paul McCartney, Wings",
+    "album": "Band On The Run",
+    "anio": "1973",
+    "genero": "Blues rock",
+    "resumen": "Un riff que arranca y se frena, como quien quiere confesar algo y no se atreve. Todos oyeron a Lennon en ella, y McCartney tardó décadas en darles la razón.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Para McCartney es una canción de amor sobre lo expuesto que uno queda al abrirse. El riff, con sus parones, imita esa duda.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "El título sale de un verso de «I'd Have You Anytime», de George Harrison.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Negó durante años que imitara a Lennon. En su libro de 2021 reconoció el guiño al eco de cinta, tan de Lennon.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Hay quien la toma como respuesta a «How Do You Sleep?». Si lo es, llega sin veneno y cuando ya habían hecho las paces.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Ella le ha dado algo y él quiere corresponder. Le cuesta decirlo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Ofrece el corazón, que rueda hacia ella como una rueda.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El riff",
+      "texto": "Fíjate en el silencio que deja al final de cada frase.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La voz",
+      "texto": "Lleva eco de cinta: la voz se repite con un retraso mínimo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El órgano",
+      "texto": "Lo toca Linda y rellena los huecos de la guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarra, bajo y batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros y órgano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Coros y guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "La escribió en Escocia y se grabó en Lagos, en la semana del 10 al 14 de septiembre de 1973.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Fue la cara B de «Jet» a principios de 1974.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La toca en todas sus giras desde 1993.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Lennon dijo que Band on the Run era un gran disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "I'd Have You Anytime",
+      "artista": "George Harrison",
+      "texto": "De ahí sale el título."
+     },
+     {
+      "titulo": "How Do You Sleep?",
+      "artista": "John Lennon",
+      "texto": "El ataque de 1971 que muchos creen que contesta."
+     },
+     {
+      "titulo": "Jet",
+      "artista": "Paul McCartney, Wings",
+      "texto": "La cara A del single."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Let Me Roll It (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Let_Me_Roll_It"
+     },
+     {
+      "titulo": "Band on the Run, el disco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Band_on_the_Run"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Nineteen Hundred And Eighty-Five",
+   "artista": "Paul McCartney, Wings",
+   "album": "Band On The Run",
+   "url": "https://open.spotify.com/search/Nineteen%20Hundred%20And%20Eighty-Five%20Paul%20McCartney",
+   "creado": 1798453999988,
+   "ficha": {
+    "titulo": "Nineteen Hundred And Eighty-Five",
+    "artista": "Paul McCartney, Wings",
+    "album": "Band On The Run",
+    "anio": "1973",
+    "genero": "Rock",
+    "resumen": "Un piano que no afloja y una orquesta que crece hasta reventar. Se llama como un año que entonces quedaba a doce de distancia.",
+    "significado": {
+     "autores": [],
+     "interpretaciones": [
+      {
+       "texto": "Se ha dicho que la letra es casi de relleno y que lo importante es la música, muy cinematográfica.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "También se lee como el final del tema del disco: la libertad se consigue con el amor.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        1
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "En ese futuro nadie le interesa. Ya la tiene a ella.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Partes lentas",
+      "texto": "El ritmo se para y quedan las voces y el órgano, como en una iglesia.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "La orquesta sube, corta en seco y vuelve un momento el estribillo de «Band on the Run».",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El piano",
+      "texto": "Es el motor. Repite la misma figura casi todo el tiempo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El melotrón",
+      "texto": "Un teclado que reproduce cintas grabadas. Aquí se suma a los vientos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La orquesta",
+      "texto": "Tony Visconti dirigió todos los arreglos del disco en un solo día.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, piano, bajo y batería.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros y teclados.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Coros y guitarra.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tony Visconti",
+      "texto": "Orquestación.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó en AIR, en Londres, el 5 de octubre de 1973. La orquesta es del día 17.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Fue la cara B del single «Band on the Run» en Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El disco se hizo en unas ocho semanas. El anterior, Red Rose Speedway, había llevado casi un año.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Band On The Run",
+      "artista": "Paul McCartney, Wings",
+      "texto": "El principio del disco, que reaparece al final."
+     },
+     {
+      "titulo": "Jet",
+      "artista": "Paul McCartney, Wings",
+      "texto": "La otra descarga de rock del álbum."
+     },
+     {
+      "titulo": "A Day In The Life",
+      "artista": "The Beatles",
+      "texto": "Otra orquesta que sube hasta el límite."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Band on the Run, el disco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Band_on_the_Run"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Treat Her Gently – Lonely Old People",
+   "artista": "Wings",
+   "album": "Venus And Mars",
+   "url": "https://open.spotify.com/search/Treat%20Her%20Gently%20%E2%80%93%20Lonely%20Old%20People%20Wings",
+   "creado": 1798453999987,
+   "ficha": {
+    "titulo": "Treat Her Gently – Lonely Old People",
+    "artista": "Wings",
+    "album": "Venus And Mars",
+    "anio": "1975",
+    "genero": "Balada",
+    "resumen": "Dos canciones unidas por un piano. La primera pide paciencia con alguien que se pierde; la segunda se sienta junto a dos ancianos a los que nadie invita.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "McCartney escribió primero «Treat Her Gently» y después la otra mitad. Pensaba sobre todo en la gente mayor.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Los imaginaba en un parque, quejándose de que nadie les pide que jueguen.",
+       "nivel": "confirmado",
+       "fuentes": [
+        4
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Las dos mitades pueden ser la misma pareja: él la cuida a ella y luego los vemos juntos, olvidados.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Treat Her Gently",
+      "texto": "Pide que la traten con cariño, porque ya no se vale sola.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Lonely Old People",
+      "texto": "Habla la pareja: pasan el rato y esperan a que alguien los llame.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "El vaivén",
+      "texto": "Las dos partes se alternan, como si una escena llevara a la otra.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El piano",
+      "texto": "McCartney lo toca y une las dos canciones.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La celesta",
+      "texto": "Un teclado que suena a campanillas. También es McCartney.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Arpa y cuerda",
+      "texto": "Gayle Levant y el conjunto de Sid Sharp ensanchan la segunda parte.",
+      "nivel": "probable",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, piano, bajo y celesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Linda McCartney y Denny Laine",
+      "texto": "Voces.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Jimmy McCulloch",
+      "texto": "Guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Joe English",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Gayle Levant",
+      "texto": "Arpa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Sid Sharp Strings",
+      "texto": "Cuerda.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "La base se grabó el 25 de enero de 1975 en Sea-Saint, el estudio de Allen Toussaint en Nueva Orleans. Los añadidos son de marzo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "En el disco va justo antes del cierre, la sintonía de la serie británica Crossroads. Es el chiste: lo que verían esos ancianos en la tele.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3,
+       4
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Joe English acababa de llegar. Sustituyó a Geoff Britton, que chocaba con McCulloch y se fue tras unos nueve meses.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     },
+     {
+      "texto": "Venus and Mars fue número uno en el Reino Unido y en Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Eleanor Rigby",
+      "artista": "The Beatles",
+      "texto": "La soledad vista desde fuera."
+     },
+     {
+      "titulo": "When I'm Sixty-Four",
+      "artista": "The Beatles",
+      "texto": "La vejez en broma."
+     },
+     {
+      "titulo": "Another Day",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "Otra vida corriente a la que nadie atiende."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Treat Her Gently/Lonely Old People (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treat_Her_Gently/Lonely_Old_People"
+     },
+     {
+      "titulo": "Treat Her Gently – Lonely Old People (The Beatles Bible)",
+      "url": "https://www.beatlesbible.com/people/paul-mccartney/songs/treat-her-gently-lonely-old-people/"
+     },
+     {
+      "titulo": "Venus and Mars (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Venus_and_Mars_(Wings_album)"
+     },
+     {
+      "titulo": "Venus And Mars (The Beatles Bible)",
+      "url": "https://www.beatlesbible.com/people/paul-mccartney/albums/venus-and-mars/"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Silly Love Songs",
+   "artista": "Wings",
+   "album": "At the Speed of Sound",
+   "url": "https://open.spotify.com/search/Silly%20Love%20Songs%20Wings",
+   "creado": 1798453999986,
+   "ficha": {
+    "titulo": "Silly Love Songs",
+    "artista": "Wings",
+    "album": "At the Speed of Sound",
+    "anio": "1976",
+    "genero": "Disco pop",
+    "resumen": "Le reprochaban que solo escribía cancioncillas de amor, así que contestó con una. Fue la canción del año en Estados Unidos.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Es su respuesta a los críticos, Lennon entre ellos, que lo llamaban ligero y sentimental.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Quería preguntar si de verdad es tan malo ser tonto cuando se habla de amor.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Gana la discusión con los hechos: mientras defiende las canciones pegadizas, hace una que no te quitas de la cabeza.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Recoge la queja de los demás y pregunta qué hay de malo en ello.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Una declaración de amor de tres palabras, sin adornos.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "Cada voz lleva su propia frase y al final suenan todas a la vez.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El bajo",
+      "texto": "Va por delante de todo y canta su propia melodía. McCartney estaba muy contento con esa línea.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las voces cruzadas",
+      "texto": "Entran una a una y se superponen, como en «God Only Knows», su canción favorita.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Los vientos",
+      "texto": "Los propios músicos escribieron sus partes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La versión en directo",
+      "texto": "La de Wings Over America es de la gira de 1976 y dura algo más de seis minutos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, bajo y piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros y teclados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Guitarra y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Jimmy McCulloch",
+      "texto": "Guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Joe English",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Howie Casey y Thaddeus Richard",
+      "texto": "Saxofones.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Steve Howard",
+      "texto": "Trompeta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Tony Dorsey",
+      "texto": "Trombón.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó el 16 de enero de 1976 en Abbey Road.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Pasó cinco semanas en el número uno de Estados Unidos y llegó al 2 en el Reino Unido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El disco salió en marzo de 1976, en plena gira mundial de Wings. Fue su cuarto número uno seguido en Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "My Love",
+      "artista": "Paul McCartney, Wings",
+      "texto": "Una de esas canciones de amor que le criticaban."
+     },
+     {
+      "titulo": "Beware My Love",
+      "artista": "Wings",
+      "texto": "El reverso rockero del disco."
+     },
+     {
+      "titulo": "God Only Knows",
+      "artista": "The Beach Boys",
+      "texto": "El modelo de las voces del final."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Silly Love Songs (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Silly_Love_Songs"
+     },
+     {
+      "titulo": "Wings at the Speed of Sound (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wings_at_the_Speed_of_Sound"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Beware My Love",
+   "artista": "Wings",
+   "album": "At the Speed of Sound",
+   "url": "https://open.spotify.com/search/Beware%20My%20Love%20Wings",
+   "creado": 1798453999985,
+   "ficha": {
+    "titulo": "Beware My Love",
+    "artista": "Wings",
+    "album": "At the Speed of Sound",
+    "anio": "1976",
+    "genero": "Rock",
+    "resumen": "Empieza como un aviso en voz baja y acaba a gritos. Es la parte dura de un disco recordado por «Silly Love Songs».",
+    "significado": {
+     "autores": [],
+     "interpretaciones": [
+      {
+       "texto": "Avisa a una mujer sobre otro hombre, pero no sabemos si la protege o si está celoso.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "Voces suaves que repiten la advertencia.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estrofas",
+      "texto": "Él se marcha, insiste en que se equivoca con el otro y va perdiendo la calma.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "La voz se rompe y el grupo empuja hasta el corte.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La subida",
+      "texto": "Compara el primer minuto con el último. Casi no parece la misma canción.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "La voz",
+      "texto": "Es de las más ásperas de McCartney con Wings.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "La batería",
+      "texto": "Aquí es Joe English. En la edición de 2014 hay otra versión con John Bonham, de Led Zeppelin.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz principal.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Voces.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine y Jimmy McCulloch",
+      "texto": "Guitarras.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Joe English",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "El disco se grabó en Abbey Road entre agosto de 1975 y febrero de 1976, en huecos de la gira.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La tocaron en la gira de 1976. Está en Wings Over America.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En este disco cantan todos los miembros del grupo. McCartney quería que Wings no fuera solo él.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Silly Love Songs",
+      "artista": "Wings",
+      "texto": "La otra cara del mismo disco."
+     },
+     {
+      "titulo": "Monkberry Moon Delight",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "Otra voz llevada al límite."
+     },
+     {
+      "titulo": "Arrow Through Me",
+      "artista": "Wings",
+      "texto": "Los celos, en versión elegante."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Wings at the Speed of Sound (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wings_at_the_Speed_of_Sound"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Arrow Through Me",
+   "artista": "Wings",
+   "album": "Back To The Egg",
+   "url": "https://open.spotify.com/search/Arrow%20Through%20Me%20Wings",
+   "creado": 1798453999984,
+   "ficha": {
+    "titulo": "Arrow Through Me",
+    "artista": "Wings",
+    "album": "Back To The Egg",
+    "anio": "1979",
+    "genero": "Pop soul",
+    "resumen": "Una canción de desamor sin una sola guitarra. Todo es teclado, viento y ritmo, más cerca de Stevie Wonder que del rock del resto del disco.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La cuenta un amante rechazado.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Está herido, pero la música no se queja. Lo dice con una sonrisa y mucho ritmo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Le reprocha cómo lo ha dejado y que podrían haberse entendido.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "La flecha de Cupido, pero de las que duelen.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte instrumental",
+      "texto": "Los vientos responden por él.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El bajo",
+      "texto": "Suena a sintetizador, no a bajo eléctrico.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El Fender Rhodes",
+      "texto": "Piano eléctrico de sonido blando. Pone los acordes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La batería",
+      "texto": "Steve Holley añadió percusiones aparte y el ritmo parece tener dos capas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Los vientos",
+      "texto": "Entran donde otro grupo habría puesto la guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz y teclados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Steve Holley",
+      "texto": "Batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "La base la grabaron solo McCartney y Holley, y se completó en Escocia en el verano de 1978.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Fue single en Estados Unidos en agosto de 1979 y llegó al 29.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Back to the Egg fue el séptimo y último disco de estudio de Wings. Estrenaba guitarrista, Laurence Juber, y batería, Steve Holley.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Las críticas fueron malas y se vendió menos que los anteriores.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Goodnight Tonight",
+      "artista": "Wings",
+      "texto": "De la misma época, también para bailar."
+     },
+     {
+      "titulo": "Coming Up",
+      "artista": "Paul McCartney",
+      "texto": "El siguiente paso con los sintetizadores."
+     },
+     {
+      "titulo": "Daytime Nighttime Suffering",
+      "artista": "Wings",
+      "texto": "La cara B que se quedó fuera del disco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Back to the Egg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Back_to_the_Egg"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Goodnight Tonight",
+   "artista": "Wings",
+   "album": "Pure McCartney",
+   "url": "https://open.spotify.com/search/Goodnight%20Tonight%20Wings",
+   "creado": 1798453999983,
+   "ficha": {
+    "titulo": "Goodnight Tonight",
+    "artista": "Wings",
+    "album": "Pure McCartney",
+    "anio": "1979",
+    "genero": "Disco",
+    "resumen": "Wings se pasa a la música disco y en mitad de la pista aparece una guitarra flamenca. Salió como single y se quedó fuera del álbum.",
+    "significado": {
+     "autores": [],
+     "interpretaciones": [
+      {
+       "texto": "Pide que la noche no acabe todavía. El título es una despedida que él no quiere oír.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estribillo",
+      "texto": "No le digas buenas noches: puede ser un momento que no se repita.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estrofas",
+      "texto": "Cuatro ideas sobre dejarse llevar. La letra es mínima.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "Las palabras ceden el sitio a la guitarra.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El bajo",
+      "texto": "Es el protagonista. A Lennon no le gustaba la canción, pero sí cómo tocaba el bajo.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La guitarra flamenca",
+      "texto": "Un solo acústico que nadie espera en una canción disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El vocoder",
+      "texto": "Un aparato que da a la voz un timbre robótico.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarras, vocoder, bajo, batería, percusión y teclados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Denny Laine",
+      "texto": "Coros y guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Laurence Juber",
+      "texto": "Coros y guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Steve Holley",
+      "texto": "Coros y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Nació como una base instrumental que McCartney grabó solo en 1978. El grupo la terminó a principios de 1979.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       2
+      ]
+     },
+     {
+      "texto": "Dura unos siete minutos. El single la recorta a algo más de cuatro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Salió el 23 de marzo de 1979 y fue número 5 en el Reino Unido y en Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "La discográfica quería meterla en Back to the Egg. McCartney se negó.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En el vídeo, Wings actúa con ropa de los años treinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Daytime Nighttime Suffering",
+      "artista": "Wings",
+      "texto": "La cara B del single."
+     },
+     {
+      "titulo": "Silly Love Songs",
+      "artista": "Wings",
+      "texto": "Su primer gran éxito de baile."
+     },
+     {
+      "titulo": "Coming Up",
+      "artista": "Paul McCartney",
+      "texto": "Lo que hizo después, ya sin el grupo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Goodnight Tonight (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Goodnight_Tonight"
+     },
+     {
+      "titulo": "Back to the Egg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Back_to_the_Egg"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Daytime Nighttime Suffering",
+   "artista": "Wings",
+   "album": "Wingspan",
+   "url": "https://open.spotify.com/search/Daytime%20Nighttime%20Suffering%20Wings",
+   "creado": 1798453999982,
+   "ficha": {
+    "titulo": "Daytime Nighttime Suffering",
+    "artista": "Wings",
+    "album": "Wingspan",
+    "anio": "1979",
+    "genero": "Pop rock",
+    "resumen": "Fue la cara B de «Goodnight Tonight» y nunca entró en el disco. Habla de lo que aguantan las mujeres y de lo poco que reciben a cambio.",
+    "significado": {
+     "autores": [],
+     "interpretaciones": [
+      {
+       "texto": "Se pone del lado de ella: da amor de día y de noche y nadie se lo devuelve.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "La compara con un río. No se queja de su fuerza, la admira.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Pregunta qué recibe una mujer por todo lo que da.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "El sufrimiento no descansa, ni de día ni de noche.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Imagen del río",
+      "texto": "Una corriente poderosa que sigue su camino.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Las voces",
+      "texto": "Los coros abren la canción y van tirando de ella.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "El contraste con la cara A",
+      "texto": "Donde «Goodnight Tonight» se apoya en el ritmo, esta se apoya en la melodía.",
+      "nivel": "probable",
+      "fuentes": []
+     }
+    ],
+    "creditos": [],
+    "creacion": [
+     {
+      "texto": "Salió el 23 de marzo de 1979 como cara B.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Apareció como extra en las reediciones de Back to the Egg de 1989 y 1993.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Era la última formación de Wings: Paul y Linda McCartney, Denny Laine, Laurence Juber y Steve Holley.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Goodnight Tonight",
+      "artista": "Wings",
+      "texto": "La cara A."
+     },
+     {
+      "titulo": "Arrow Through Me",
+      "artista": "Wings",
+      "texto": "De la misma formación."
+     },
+     {
+      "titulo": "Another Day",
+      "artista": "Paul McCartney, Linda McCartney",
+      "texto": "La vida de otra mujer a la que nadie mira."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Back to the Egg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Back_to_the_Egg"
+     },
+     {
+      "titulo": "Goodnight Tonight (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Goodnight_Tonight"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Coming Up",
+   "artista": "Paul McCartney",
+   "album": "McCartney II",
+   "url": "https://open.spotify.com/search/Coming%20Up%20Paul%20McCartney",
+   "creado": 1798453999981,
+   "ficha": {
+    "titulo": "Coming Up",
+    "artista": "Paul McCartney",
+    "album": "McCartney II",
+    "anio": "1980",
+    "genero": "New wave",
+    "resumen": "McCartney solo en su granja, con la voz acelerada y una grabadora. Promete que lo bueno está al caer, y en Estados Unidos triunfó con otra versión, tocada en directo por Wings.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "En su libro de 2021 la define como una canción positiva.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Suena a promesa de amor y también a promesa general: paz, amistad, algo mejor que está creciendo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Ofrece a quien escucha un amor que dure y un amigo en quien confiar.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Todo eso viene de camino. Lo compara con una flor.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La voz",
+      "texto": "Está grabada a otra velocidad y suena más aguda, casi de dibujos animados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La guitarra",
+      "texto": "Seca y a golpes, pegada a la batería.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "Los vientos",
+      "texto": "No hay trompetas: lo hizo él todo con sus máquinas.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Todos los instrumentos, voz, grabación y producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Linda McCartney",
+      "texto": "Voces añadidas.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Es de las sesiones caseras del verano de 1979, entre su granja de Sussex y Escocia. Empezaba por la batería y encima ponía lo demás.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Salió el 11 de abril de 1980 y fue número 2 en el Reino Unido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En Estados Unidos fue número uno con una toma en directo de Wings, de Glasgow, en diciembre de 1979. La discográfica creía que ahí se le reconocía mejor la voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En el vídeo hace de diez músicos, entre ellos él mismo en su época de los Beatles.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Cuando se publicó, Wings estaba parado. El grupo se disolvió en 1981.",
+      "nivel": "probable",
+      "fuentes": []
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Goodnight Tonight",
+      "artista": "Wings",
+      "texto": "El antecedente bailable, todavía con Wings."
+     },
+     {
+      "titulo": "On The Way",
+      "artista": "Paul McCartney",
+      "texto": "La cara blues del mismo disco."
+     },
+     {
+      "titulo": "Maybe I'm Amazed",
+      "artista": "Paul McCartney",
+      "texto": "Del otro disco que hizo solo, diez años antes."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "McCartney II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/McCartney_II"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "On The Way",
+   "artista": "Paul McCartney",
+   "album": "McCartney II",
+   "url": "https://open.spotify.com/search/On%20The%20Way%20Paul%20McCartney",
+   "creado": 1798453999980,
+   "ficha": {
+    "titulo": "On The Way",
+    "artista": "Paul McCartney",
+    "album": "McCartney II",
+    "anio": "1980",
+    "genero": "Blues",
+    "resumen": "Un blues lento entre sintetizadores. Le vino después de ver en la BBC un programa sobre el blues estadounidense.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Era una base instrumental sin destino. Tras ver The Devil's Music, una serie de la BBC de 1979, la convirtió en un blues.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El camino del título puede ser el que lo lleva hasta ella o el de un amor que cuesta trabajo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Habla del amor y de lo que cuesta mantenerlo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Entre estrofas",
+      "texto": "La guitarra contesta a cada frase, como en el blues clásico.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La forma",
+      "texto": "Es un blues de 12 compases: la misma rueda de acordes, una y otra vez.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El eco de la voz",
+      "texto": "McCartney usaba la cocina o el baño como cámara de eco en estas sesiones.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La guitarra",
+      "texto": "Frases lentas, con mucho espacio entre ellas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarra, bajo, batería y producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó en el verano de 1979 con una grabadora de 16 pistas que le proporcionó el técnico Eddie Klein.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Es la tercera canción del disco, publicado en mayo de 1980. Fue número uno en el Reino Unido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Wings seguía existiendo cuando la grabó, pero este disco lo hizo por su cuenta, como el primero.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Coming Up",
+      "artista": "Paul McCartney",
+      "texto": "Abre el disco y es su cara más loca."
+     },
+     {
+      "titulo": "Let Me Roll It",
+      "artista": "Paul McCartney, Wings",
+      "texto": "Su blues rock más conocido."
+     },
+     {
+      "titulo": "Yer Blues",
+      "artista": "The Beatles",
+      "texto": "El blues según Lennon, en el Álbum Blanco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "McCartney II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/McCartney_II"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Too Much Rain",
+   "artista": "Paul McCartney",
+   "album": "Chaos And Creation In The Backyard",
+   "url": "https://open.spotify.com/search/Too%20Much%20Rain%20Paul%20McCartney",
+   "creado": 1798453999979,
+   "ficha": {
+    "titulo": "Too Much Rain",
+    "artista": "Paul McCartney",
+    "album": "Chaos And Creation In The Backyard",
+    "anio": "2005",
+    "genero": "Balada pop",
+    "resumen": "Una canción para cuando la vida se ensaña con alguien. McCartney partió de «Smile», la melodía de Charlie Chaplin, y la toca él entera.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La inspiró «Smile», que Chaplin compuso para Tiempos modernos, de 1936.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1,
+        2
+       ]
+      },
+      {
+       "texto": "Pensaba también en Heather Mills, su mujer entonces, que lo había pasado mal muchas veces.",
+       "nivel": "confirmado",
+       "fuentes": [
+        2
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "No promete que todo vaya a ir bien. Dice que nadie merece tanta lluvia, y que aun así se puede sonreír.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Anima a reír y a sonreír cuando menos apetece.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Que a una sola persona le llueva tanto no es justo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Vuelve al consejo del principio, más sereno.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El piano",
+      "texto": "Guía la melodía desde el principio.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El autoarpa",
+      "texto": "Una cítara con teclas para los acordes. Busca su brillo detrás de las guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las maracas",
+      "texto": "Mantienen el pulso sin hacer ruido.",
+      "nivel": "probable",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Paul McCartney",
+      "texto": "Voz, guitarras, bajo, piano, batería, maracas y autoarpa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nigel Godrich",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1,
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó en septiembre de 2004.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Godrich, productor de Radiohead, llegó por consejo de George Martin.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     },
+     {
+      "texto": "Es la séptima canción del disco, publicado en septiembre de 2005.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2,
+       3
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "McCartney toca casi todo el disco, como en McCartney y McCartney II.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     },
+     {
+      "texto": "Fue candidato al Grammy al mejor álbum del año.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Smile",
+      "artista": "Nat King Cole",
+      "texto": "La versión cantada más célebre de la melodía de Chaplin."
+     },
+     {
+      "titulo": "Maybe I'm Amazed",
+      "artista": "Paul McCartney",
+      "texto": "También la toca él solo, 35 años antes."
+     },
+     {
+      "titulo": "Hey Jude",
+      "artista": "The Beatles",
+      "texto": "Su otra gran canción para dar ánimos."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Too Much Rain (The Beatles Bible)",
+      "url": "https://www.beatlesbible.com/people/paul-mccartney/songs/too-much-rain/"
+     },
+     {
+      "titulo": "Too Much Rain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Too_Much_Rain"
+     },
+     {
+      "titulo": "Chaos and Creation in the Backyard (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chaos_and_Creation_in_the_Backyard"
+     }
+    ]
+   }
   }
  ],
  "colores": {
@@ -24240,6 +27977,78 @@
    "#338eb7",
    "#50554b",
    "#b2c8cb"
+  ],
+  "ci0l4zdwwoedl": [
+   "#918b72",
+   "#6f6b53",
+   "#d6caaa",
+   "#e9e6d8"
+  ],
+  "c1mqjpyt31v5ob": [
+   "#18110f",
+   "#8b7374",
+   "#b2aaaa",
+   "#574d4c"
+  ],
+  "c7rzsol8jcwy5": [
+   "#060503",
+   "#333028",
+   "#af9070",
+   "#6f5a48"
+  ],
+  "cuhm1b5srwwt9": [
+   "#32302e",
+   "#908f8b",
+   "#b1afaa",
+   "#ecb06a"
+  ],
+  "cyoyr4h1sw5xr1": [
+   "#8e552f",
+   "#b08a48",
+   "#171a15",
+   "#e9eae7"
+  ],
+  "c6w3x9tmd2oll": [
+   "#0a1018",
+   "#d3d5ca",
+   "#abada8",
+   "#70726e"
+  ],
+  "cyd8lh817yaubi": [
+   "#f8d7ae",
+   "#d9b189",
+   "#b66e4e",
+   "#f5f1e4"
+  ],
+  "czgwe5izwkpgs": [
+   "#313131",
+   "#6f6f6f",
+   "#8f8f8f",
+   "#afafaf"
+  ],
+  "cedbfdy15bvvye": [
+   "#050977",
+   "#d08e10",
+   "#909215",
+   "#4d2d53"
+  ],
+  "c7ih92p1r4ysx3": [
+   "#0f1c14",
+   "#4d4d4d",
+   "#716f6f",
+   "#d3d0d1"
+  ],
+  "c191afzrv10r4n": [
+   "#080809",
+   "#4d2819",
+   "#af6e51",
+   "#774733"
+  ],
+  "c1qflaowsfxedg": [
+   "#060709",
+   "#534f52",
+   "#1a1141",
+   "#f9f7f5"
   ]
  }
 }
