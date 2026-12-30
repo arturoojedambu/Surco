@@ -4,7 +4,8 @@ const url=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catc
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const sinRem=t=>String(t).replace(/\s+[-(\[][^-(\[]*\b(remaster(ed|izad[oa])?|\d{4} mix)\b.*$/i,'');
 const sinEd=t=>sinRem(t).replace(/\s+[([][^)\]]*\b(edition|edici[oó]n|anniversary|aniversario|deluxe|expanded|version|versi[oó]n)\b[^)\]]*[)\]]\s*$/i,'');
-const clave=c=>{let h=5381,g=52711;for(const x of norm(sinRem(c.titulo))+'|'+norm(c.artista)){h=(h*33^x.codePointAt(0))>>>0;g=(g*31^x.codePointAt(0))>>>0}return 'c'+h.toString(36)+g.toString(36)};
+/* La interrogación final cuenta: «In the Flesh?» e «In the Flesh» son canciones distintas. */
+const clave=c=>{let h=5381,g=52711;for(const x of norm(sinRem(c.titulo))+(/\?\s*$/.test(sinRem(c.titulo))?'?':'')+'|'+norm(c.artista)){h=(h*33^x.codePointAt(0))>>>0;g=(g*31^x.codePointAt(0))>>>0}return 'c'+h.toString(36)+g.toString(36)};
 const quieto=matchMedia('(prefers-reduced-motion:reduce)');
 let suena=null,vista=null,biblio=new Map(),libLista=false,vinilos=new Map(),prensado='',timer,leyendo=false,espia,brTimer,siguiendo=true,caps=[];
 

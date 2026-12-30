@@ -27867,6 +27867,5182 @@
      }
     ]
    }
+  },
+  {
+   "titulo": "In the Flesh?",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/24YmWQgunJGAU8El3ndkyn",
+   "creado": 1798668598167,
+   "ficha": {
+    "titulo": "In the Flesh?",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, hard rock",
+    "resumen": "Un concierto que empieza por el final de la historia. Pink, la estrella de rock que protagoniza el disco, sale a escena convertido en alguien hostil, y el resto del álbum explica cómo llegó ahí.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó que el título remite a la gira de 1977, llamada In the Flesh, y que la canción muestra aquello en lo que se ha convertido el personaje.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Los efectos del final introducen los bombarderos y la guerra, el punto del que arranca la biografía de Pink.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El cantante trata al público como a alguien que ha venido a por una emoción fácil. Le ofrece otra cosa: averiguar qué hay detrás de su mirada, si se atreve.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El signo de interrogación separa esta canción de su gemela de la cuarta cara. Aquí la identidad del personaje es una pregunta; allí ya no queda duda.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Arranque",
+      "texto": "Una melodía tenue, casi de salón, que el grupo aplasta de golpe con guitarra, órgano y batería.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Parte cantada",
+      "texto": "Un saludo que se vuelve advertencia. El artista avisa de que la persona que esperaban ver es un disfraz.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Órdenes a gritos, como las de un director de escena, y el ruido de un avión que cae en picado.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El volumen",
+      "texto": "Los primeros segundos suenan muy bajos. No subas el mando: el golpe de entrada está calculado para pillarte así.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "El órgano",
+      "texto": "No lo toca Wright, sino Fred Mandel, un músico invitado que vuelve en la segunda In the Flesh.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El contraste",
+      "texto": "El riff es enorme y la voz de Waters, casi amable. La amenaza está en esa distancia.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz, bajo y sintetizador EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Sintetizador Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Fred Mandel",
+      "texto": "Órgano Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bruce Johnston, Toni Tennille, Joe Chemay, Jon Joyce, Stan Farber y Jim Haas",
+      "texto": "Coros.",
+      "nivel": "probable",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "El disco se grabó entre diciembre de 1978 y noviembre de 1979 en Londres, el sur de Francia, Nueva York y Los Ángeles.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Waters y Vance repasaron el álbum canción a canción en BBC Radio 1 el mes en que se publicó. De ahí salen muchas de las explicaciones de estas fichas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "La idea de The Wall nació en la gira de 1977. Waters escupió a un espectador y comprendió lo lejos que se sentía del público.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "In the Flesh",
+      "artista": "Pink Floyd",
+      "texto": "La misma música en la cuarta cara, con Pink ya transformado en un líder fascista."
+     },
+     {
+      "titulo": "Outside the Wall",
+      "artista": "Pink Floyd",
+      "texto": "La melodía que cierra el disco es la que lo abre: el álbum forma un círculo."
+     },
+     {
+      "titulo": "Have a Cigar",
+      "artista": "Pink Floyd",
+      "texto": "Cuatro años antes, Waters ya retrataba el negocio de la música desde dentro y con sarcasmo."
+     },
+     {
+      "titulo": "The Thin Ice",
+      "artista": "Pink Floyd",
+      "texto": "La canción siguiente, que salta al nacimiento del personaje."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "The Thin Ice",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/62zuXt6X5B6YQOBNFV2eXG",
+   "creado": 1798668598166,
+   "ficha": {
+    "titulo": "The Thin Ice",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo",
+    "resumen": "Una nana que acaba en advertencia. Gilmour canta el cariño de los padres; Waters, lo poco que protege ese cariño cuando el suelo es de hielo.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "En la entrevista de 1979 con Tommy Vance se sitúa aquí el comienzo de la vida de Pink, después del concierto que abre el disco.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Las dos voces funcionan como dos edades. La primera consuela a un recién nacido y la segunda le habla de lo que vendrá, sin suavizarlo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El hielo es la vida adulta: parece firme, arrastra las culpas de otros y se rompe sin avisar.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Ternura, mar templado y cielo azul, con una reserva que asoma al final.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "El tono cambia. Quien patina sobre ese hielo oye la grieta cuando ya es tarde.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Cierre instrumental",
+      "texto": "La nana desaparece y entra el grupo entero, con la guitarra al frente.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El llanto",
+      "texto": "La canción empieza con un bebé que llora justo después del estruendo del avión. Muerte y nacimiento quedan pegados.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "El relevo de voces",
+      "texto": "Gilmour primero y Waters después. Compara la dulzura de uno con la sequedad del otro sobre casi la misma melodía.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El piano",
+      "texto": "Lo toca Wright, y sostiene la parte cantada antes de que irrumpa la guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz, guitarra eléctrica y sintetizador Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano y órgano Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters firma en solitario casi todo el álbum. Aquí reparte la interpretación con Gilmour, un recurso que se repite en Mother, Hey You y Comfortably Numb.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Pink mezcla rasgos del propio Waters y de Syd Barrett, el primer líder del grupo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Bob Ezrin ayudó a dar forma a la historia y medió entre Waters y Gilmour durante la grabación.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Mother",
+      "artista": "Pink Floyd",
+      "texto": "Otro reparto de voces entre Waters y Gilmour, con la protección materna ya convertida en encierro."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 1",
+      "artista": "Pink Floyd",
+      "texto": "La primera grieta en el hielo: el padre que no vuelve."
+     },
+     {
+      "titulo": "Breathe (In the Air)",
+      "artista": "Pink Floyd",
+      "texto": "También se dirige a un recién llegado al mundo y también le avisa de lo que le espera."
+     },
+     {
+      "titulo": "Mother",
+      "artista": "John Lennon",
+      "texto": "De 1970. Otra canción sobre padres ausentes, contada sin personaje de por medio."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Another Brick in the Wall, Pt. 1",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/7K6xMPtAjTuLPNlJMLf5bS",
+   "creado": 1798668598165,
+   "ficha": {
+    "titulo": "Another Brick in the Wall, Pt. 1",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo",
+    "resumen": "El primer ladrillo es el padre. Pink solo conserva de él un recuerdo y una foto, y empieza a levantar el muro por esa ausencia.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters contó que trata de un padre que se ha ido. En el caso de Pink murió en la guerra, como el suyo, pero quería que valiera también para quienes dejan a la familia por trabajo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "En la historia, la muerte del padre es el motivo por el que Pink empieza a construir su muro.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Hay reproche en el duelo. El hijo pregunta qué le ha dejado, como quien revisa una herencia y la encuentra vacía.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofa",
+      "texto": "Un viaje al otro lado del mar, un álbum familiar y una pregunta directa al que falta.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "La conclusión es fría: todo aquello no fue más que una pieza del muro.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Cola instrumental",
+      "texto": "La guitarra se queda sola con el eco durante más tiempo del que ha durado la voz.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Sin batería",
+      "texto": "Mason no toca en esta parte. El pulso lo marca la guitarra apagada con eco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     },
+     {
+      "nombre": "Los sintetizadores",
+      "texto": "Wright usa un Prophet-5 y un Minimoog para rellenar el fondo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El tema común",
+      "texto": "Memoriza la frase del estribillo. Regresa en las otras dos partes y asoma en Hey You y The Trial.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Compárala con la segunda parte",
+      "texto": "Es la misma idea sin ritmo de baile, y resulta mucho más sombría.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz principal y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra y armonías vocales.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Sintetizadores Prophet-5 y Minimoog.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Es la primera de tres canciones con la misma base. Cada una corresponde a un momento del muro: la pérdida del padre, la escuela y la ruptura con los demás.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Los músicos salieron del Reino Unido en abril de 1979 por motivos fiscales, así que buena parte del disco se hizo en Francia y Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Another Brick in the Wall, Pt. 2",
+      "artista": "Pink Floyd",
+      "texto": "La versión que todo el mundo conoce, con coro infantil y ritmo de discoteca."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 3",
+      "artista": "Pink Floyd",
+      "texto": "La más corta y la más agresiva, cuando a Pink ya no le importa nadie."
+     },
+     {
+      "titulo": "When the Tigers Broke Free",
+      "artista": "Pink Floyd",
+      "texto": "Waters cuenta en ella la muerte de su padre en la guerra. Se escucha en la película de The Wall."
+     },
+     {
+      "titulo": "Free Four",
+      "artista": "Pink Floyd",
+      "texto": "En 1972 Waters ya mencionaba a su padre muerto, sobre un ritmo casi festivo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Another Brick in the Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Another_Brick_in_the_Wall"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "The Happiest Days of Our Lives",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/2O3l4X1yTua8oMMCtazkyo",
+   "creado": 1798668598164,
+   "ficha": {
+    "titulo": "The Happiest Days of Our Lives",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo",
+    "resumen": "El título es irónico. Los días más felices son los del colegio, con maestros que humillan a los niños y que en su casa reciben el mismo trato.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters dijo que su instituto se parecía mucho a este. También aclaró que no condena a todos los profesores, solo a los malos.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La letra sigue la violencia hacia arriba. El maestro que ridiculiza al alumno es, al llegar a casa, el humillado.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "No lo justifica. Muestra que el daño pasa de una persona a otra, y Pink será el siguiente en transmitirlo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "Un helicóptero y una voz autoritaria que ordena quedarse quieto.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Primera mitad",
+      "texto": "Retrato de los maestros que buscaban el punto débil de cada niño para exponerlo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda mitad",
+      "texto": "La escena se traslada a la casa del maestro, donde mandan sobre él.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El helicóptero",
+      "texto": "Cruza de un altavoz a otro antes de que entre la música. Con auriculares se nota más.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "El bajo y el clavinet",
+      "texto": "Wright toca aquí un clavinet, teclado de sonido seco y percusivo, junto al bajo de Waters.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El empalme",
+      "texto": "Un grito enlaza sin pausa con Another Brick in the Wall, Pt. 2. Por eso muchas radios ponen las dos seguidas.",
+      "nivel": "probable",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Prophet-5, órgano Hammond y clavinet.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "James Guthrie",
+      "texto": "Percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "James Guthrie, coproductor e ingeniero, sustituyó a Brian Humphries, el técnico con el que había trabajado el grupo. En varias canciones del disco también figura como músico.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En la gira de 1980 y 1981 se proyectaban sobre el muro las animaciones de Gerald Scarfe, y el maestro es una de sus figuras principales.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Another Brick in the Wall, Pt. 2",
+      "artista": "Pink Floyd",
+      "texto": "La respuesta de los alumnos, pegada al último grito."
+     },
+     {
+      "titulo": "The Trial",
+      "artista": "Pink Floyd",
+      "texto": "El maestro vuelve como testigo de la acusación."
+     },
+     {
+      "titulo": "Waiting for the Worms",
+      "artista": "Pink Floyd",
+      "texto": "Su larga parte central recuerda a la música de esta canción."
+     },
+     {
+      "titulo": "The Hero's Return",
+      "artista": "Pink Floyd",
+      "texto": "En The Final Cut (1983), Waters da la palabra a un profesor que volvió de la guerra."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Another Brick in the Wall, Pt. 2",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/4gMgiXfqyzZLMhsksGmbQV",
+   "creado": 1798668598163,
+   "ficha": {
+    "titulo": "Another Brick in the Wall, Pt. 2",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, disco",
+    "resumen": "Una protesta contra la escuela autoritaria, a ritmo de discoteca y con un coro de alumnos de verdad. Fue número uno en el Reino Unido y en Estados Unidos.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Al hablar de este bloque del disco, Waters insistió en que su queja iba contra los malos profesores que tuvo, no contra la enseñanza en general.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La escuela se suma a la madre y al padre ausente: cada trauma es un ladrillo más.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "En Sudáfrica la adoptaron los estudiantes que boicoteaban la educación del apartheid. El Gobierno prohibió el sencillo y el álbum en 1980.",
+       "nivel": "confirmado",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "El rechazo a la educación está expresado con un error gramatical deliberado. Los alumnos se saltan la norma en la misma frase en que la rechazan.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Waters y Gilmour cantan a la vez, sin adornos, casi como quien recita una consigna.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "La misma letra en boca de los niños. Lo que era una opinión se convierte en motín.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "El solo se apaga y quedan los gritos del maestro en el patio.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El ritmo",
+      "texto": "Ezrin propuso acercarse a la música disco. A Gilmour no le gustaba lo que oía en las discotecas, pero el grupo rehízo la base.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El coro",
+      "texto": "Son 23 alumnos del Islington Green School de Londres, grabados por el ingeniero Nick Griffiths.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El solo",
+      "texto": "Gilmour lo tocó con una Gibson Les Paul Gold Top de 1955 con pastillas P-90.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El bajo y la guitarra rítmica",
+      "texto": "Muy secos y repetitivos. Dejan todo el espacio a las voces y al solo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, bajo y voz al unísono con Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra y voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond y Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Alumnos del Islington Green School",
+      "texto": "Coro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "El colegio concedió 40 minutos para grabar, tras una semana de ensayos con el profesor de música, Alun Renshaw. Él ocultó la letra a la directora.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "El colegio recibió 1.000 libras y los niños, entradas, un álbum y un sencillo. En 2004 se presentó una reclamación por los derechos de emisión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "El guitarrista Lee Ritenour grabó ideas para el solo a petición de Ezrin. No se usaron.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Era su primer sencillo en el Reino Unido desde Point Me at the Sky, de 1968. Fue número uno en la Navidad de 1979 y siguió arriba hasta mediados de enero.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "La autoridad educativa de Londres calificó la canción de escandalosa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "The Happiest Days of Our Lives",
+      "artista": "Pink Floyd",
+      "texto": "La introducción natural: presenta a los maestros contra los que protestan los niños."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 1",
+      "artista": "Pink Floyd",
+      "texto": "El mismo tema sin batería, dedicado al padre."
+     },
+     {
+      "titulo": "Money",
+      "artista": "Pink Floyd",
+      "texto": "Otro sencillo de éxito en Estados Unidos con una letra crítica y un gran solo de Gilmour."
+     },
+     {
+      "titulo": "Sheep",
+      "artista": "Pink Floyd",
+      "texto": "Dos años antes, Waters ya escribía sobre un rebaño que se rebela."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Another Brick in the Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Another_Brick_in_the_Wall"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Mother",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/1GEOSS415bZVHNuXWlCT6b",
+   "creado": 1798668598162,
+   "ficha": {
+    "titulo": "Mother",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Folk rock, rock progresivo",
+    "resumen": "Un hijo pregunta y su madre responde. Waters canta las dudas de Pink y Gilmour, las respuestas de una madre que lo protege tanto que lo encierra.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters habló de una madre sobreprotectora, rasgo que atribuía a la mayoría. Negó que fuera un retrato de la suya, aunque reconoció algunos detalles.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "En la revista Mojo explicó que trata de cómo la visión de los padres, sobre todo la de una madre sola, puede complicar el sexo más de lo necesario.",
+       "nivel": "confirmado",
+       "fuentes": [
+        2
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La madre de Pink, viuda de guerra, le ayuda a levantar el muro y ve como una amenaza a cualquier chica que se le acerque.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Las preguntas del hijo empiezan por la bomba y el Gobierno y terminan por su novia. Lo político y lo íntimo pasan por el mismo filtro.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "La última duda, sobre la altura del muro, llega cuando ya no tiene remedio.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera estrofa",
+      "texto": "Una lista de miedos infantiles y adultos mezclados, dirigida a la única persona de la que se fía.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "La madre promete cuidar de él y, a la vez, anuncia que le pasará todos sus temores.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda estrofa",
+      "texto": "Ahora pregunta por una chica. La respuesta será un examen.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Se quedan Waters y una guitarra acústica, y el tempo se va frenando.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El compás cambia sin avisar",
+      "texto": "Alterna 5/8, 8/8, 6/8 y 9/8. Intenta seguirlo con el pie. El solo de guitarra, en cambio, va en 4/4.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La batería",
+      "texto": "No es Mason. Le costaban los cambios de compás y, con poco tiempo, cedió el puesto a Jeff Porcaro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El armonio",
+      "texto": "Lo toca Ezrin, junto con el Hammond y el piano, y entra después de la guitarra acústica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El último acorde",
+      "texto": "Termina en do mayor y no en el sol en el que se mueve casi toda la canción. Por eso parece quedar sin cerrar.",
+      "nivel": "interpretacion",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz en las estrofas, guitarra acústica y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz en los estribillos, guitarras acústicas y eléctrica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Armonio, órgano Hammond y piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Jeff Porcaro",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters contó que muchas veces adaptaba la música a la letra. De ahí vienen los compases irregulares.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Para la película se volvió a grabar casi entera. Se conservó el solo de Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Mason no toca aquí y Wright tampoco figura en los créditos: solo intervienen dos de los cuatro miembros del grupo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "The Trial",
+      "artista": "Pink Floyd",
+      "texto": "La madre reaparece como testigo y quiere llevarse a Pink a casa."
+     },
+     {
+      "titulo": "The Thin Ice",
+      "artista": "Pink Floyd",
+      "texto": "La versión amable del mismo cariño, al principio del disco."
+     },
+     {
+      "titulo": "Mother",
+      "artista": "John Lennon",
+      "texto": "Mismo título, nueve años antes, y un dolor sin personajes ni ironía."
+     },
+     {
+      "titulo": "Pigs (Three Different Ones)",
+      "artista": "Pink Floyd",
+      "texto": "Waters vuelve a apuntar a quien vigila la moral ajena."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Mother (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mother_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Goodbye Blue Sky",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/0ESdtt9cjGZUkUbaubSrv2",
+   "creado": 1798668598161,
+   "ficha": {
+    "titulo": "Goodbye Blue Sky",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Folk rock, rock progresivo",
+    "resumen": "Un niño señala un avión en el cielo y la canción recuerda los bombardeos sobre Londres. Suena como una canción de cuna.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la describió como un resumen de la primera cara: Pink recuerda la infancia antes de salir a la vida adulta.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Evoca el Blitz, los bombardeos alemanes sobre Londres, y a quienes corrían a los refugios.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "El fuego se apagó, pero el dolor sigue. Es la herencia de una generación que nació con la guerra y creció con sus consecuencias.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "Canta una alondra y un niño avisa de que ve un avión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Parte central",
+      "texto": "Preguntas a quien escucha: si vio a los asustados, si oyó caer las bombas.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Despedida",
+      "texto": "El adiós al cielo azul es también un adiós a la niñez.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La voz infantil",
+      "texto": "Es Harry Waters, hijo de Roger.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Las armonías",
+      "texto": "Todas las voces son de Gilmour, grabado varias veces.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La amenaza de fondo",
+      "texto": "Los sintetizadores de Gilmour, Waters y Wright oscurecen los arpegios de guitarra acústica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Sin batería",
+      "texto": "Mason no toca. El tema se sostiene con guitarra, bajo y teclados.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y sintetizador EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz principal y armonías, guitarras acústicas, bajo y Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Sintetizador Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Harry Waters",
+      "texto": "Voz del niño.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "En la película cambia de sitio: aparece antes de The Happiest Days of Our Lives. Gerald Scarfe la animó con una paloma, un águila nazi y aviones que se convierten en cruces.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El padre de Waters murió en la guerra, como el de Pink.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En el concierto de Berlín de 1990 la cantó Joni Mitchell.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Vera",
+      "artista": "Pink Floyd",
+      "texto": "El otro recuerdo de la guerra en el disco, esta vez a través de una cantante."
+     },
+     {
+      "titulo": "When the Tigers Broke Free",
+      "artista": "Pink Floyd",
+      "texto": "En la película, la repetición de esta canción suena justo antes que Goodbye Blue Sky."
+     },
+     {
+      "titulo": "A Pillow of Winds",
+      "artista": "Pink Floyd",
+      "texto": "Guitarras acústicas y la voz más suave de Gilmour, sin guerra de por medio."
+     },
+     {
+      "titulo": "Us and Them",
+      "artista": "Pink Floyd",
+      "texto": "Otra mirada de Waters a la guerra, desde los soldados."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Goodbye Blue Sky (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Goodbye_Blue_Sky"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Empty Spaces",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/5yMyLZu4wPvWcbLFiRhYVM",
+   "creado": 1798668598160,
+   "ficha": {
+    "titulo": "Empty Spaces",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, art rock",
+    "resumen": "Dos minutos de tensión antes de Young Lust. Pink ya es adulto, su matrimonio se enfría y se pregunta cómo acabar el muro. Contiene un mensaje grabado al revés.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters contó que sustituyó a What Shall We Do Now?, más larga, porque la segunda cara se pasaba de duración.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "La idea de fondo de aquella pieza era protegerse con obsesiones materiales y con ideas de otros.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Pink ha puesto distancia con su mujer y busca con qué completar el muro que los separa.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "El mensaje oculto va dirigido a un tal Pink, internado en Chalfont. Hay quien ve ahí a Syd Barrett y quien lo entiende como un anticipo de la caída del protagonista.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Introducción",
+      "texto": "Guitarra, un golpe repetido y un aviso de megafonía de una estación o un aeropuerto.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Antes de la voz",
+      "texto": "En el canal izquierdo suena el mensaje invertido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Estrofa",
+      "texto": "Una sola, muy breve: con qué llenar los huecos que han quedado y cómo rematar la obra.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El mensaje al revés",
+      "texto": "Waters felicita a quien lo descubra y le pide que escriba al viejo Pink. Lo interrumpe Guthrie: Carolyne, la mujer de Waters, está al teléfono.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La subida",
+      "texto": "La música no llega a estallar. Acumula presión y la suelta en el primer golpe de Young Lust.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Los sintetizadores",
+      "texto": "Suman EMS VCS 3, Prophet-5 y ARP Quadra. Mason no toca la batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz, bajo y EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarras, Prophet-5 y ARP Quadra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "James Guthrie",
+      "texto": "ARP Quadra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Al principio estaba en re menor y situada entre Don't Leave Me Now y la tercera parte de Another Brick in the Wall. Al moverla pasó a mi menor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "La película usa What Shall We Do Now? en su lugar.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Los conciertos recuperaron la versión larga. En el directo Is There Anybody Out There? aparece dividida en dos títulos: Empty Spaces y What Shall We Do Now?",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Young Lust",
+      "artista": "Pink Floyd",
+      "texto": "Entra sin pausa: el vacío se llena con sexo."
+     },
+     {
+      "titulo": "What Shall We Do Now?",
+      "artista": "Pink Floyd",
+      "texto": "La canción original, con una segunda mitad rápida. Está en los directos y en la película."
+     },
+     {
+      "titulo": "Welcome to the Machine",
+      "artista": "Pink Floyd",
+      "texto": "Otra pieza de sintetizadores amenazantes y soledad en medio del éxito."
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "El homenaje abierto a Syd Barrett, si crees que el viejo Pink es él."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Empty Spaces (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Empty_Spaces"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Young Lust",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/3xGJuHvSxFJxxYlHj5BIoT",
+   "creado": 1798668598159,
+   "ficha": {
+    "titulo": "Young Lust",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Hard rock, blues rock",
+    "resumen": "Pink sale de gira y busca compañía. Es una imitación de los grupos de rock machistas, y acaba con una llamada en la que descubre que su mujer lo engaña.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "La primera letra de Waters hablaba del miedo al sexo. La versión final salió del trabajo con Gilmour y Ezrin, y Waters la definió como un pastiche de una joven banda de gira.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El protagonista busca sexo ocasional para combatir el aburrimiento de las giras.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Leída en serio parece una fanfarronada más. En su sitio dentro del disco, entre un matrimonio roto y una crisis nerviosa, suena a huida.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "Un recién llegado a la ciudad presume y pide que alguien lo entretenga.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "Una sola exigencia, repetida como un eslogan.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "La llamada",
+      "texto": "Pink intenta dos veces hablar con su mujer a cobro revertido. Contesta un hombre y cuelga.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El bajo",
+      "texto": "Lo toca Gilmour, además de cantar y encargarse de las guitarras.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La operadora",
+      "texto": "Es real y no sabía que la grababan. Guthrie se puso de acuerdo con un vecino de Londres, Chris Fitzmorris, que hizo de amante.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El segundo intento",
+      "texto": "La operadora que se oye es la segunda con la que probaron. La reacción de la primera no convenció.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Teclados",
+      "texto": "Wright combina el órgano Hammond con un piano eléctrico Wurlitzer.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, voz principal, guitarras y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond y Wurlitzer.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y pandereta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Chris Fitzmorris",
+      "texto": "Voz del hombre al teléfono.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "La llamada se grabó desde Los Ángeles durante las sesiones del disco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "En Italia, Sudáfrica y Rodesia salió un sencillo con introducción añadida y un final sin la conversación.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "En la película, la llamada suena antes. Pink ya sabe lo de su mujer cuando busca compañía, y eso lo hace parecer menos culpable.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Es una de las tres canciones de The Wall que Gilmour firma con Waters, junto a Comfortably Numb y Run Like Hell.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "The Nile Song",
+      "artista": "Pink Floyd",
+      "texto": "Waters la citó como pariente cercana: Pink Floyd haciendo rock duro en 1969."
+     },
+     {
+      "titulo": "One of My Turns",
+      "artista": "Pink Floyd",
+      "texto": "La siguiente escena, en la habitación del hotel."
+     },
+     {
+      "titulo": "Run Like Hell",
+      "artista": "Pink Floyd",
+      "texto": "Otra música de Gilmour con letra de Waters, igual de física y más siniestra."
+     },
+     {
+      "titulo": "Have a Cigar",
+      "artista": "Pink Floyd",
+      "texto": "Otra parodia del mundo del rock, en este caso de los ejecutivos."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Young Lust (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Young_Lust_(song)"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "One of My Turns",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/66YHxyGAUGjMBDdrDlWIMD",
+   "creado": 1798668598158,
+   "ficha": {
+    "titulo": "One of My Turns",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, hard rock",
+    "resumen": "Una chica admira la habitación del hotel mientras Pink mira la tele sin oírla. Después él canta en voz baja sobre un amor que se apaga y destroza el cuarto.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la explicó como la reacción de Pink al fracaso de su matrimonio. La chica acaba marchándose y él vuelve a encender la televisión.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Pink se compadece de sí mismo y apenas percibe el miedo de la persona que tiene delante.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Cuando estalla, ofrece cosas sin parar: comida, un arma, una salida. Parece un anfitrión que ha perdido el control del guion.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Monólogo",
+      "texto": "La chica recorre la habitación haciendo preguntas que nadie contesta, con la televisión de fondo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Parte lenta",
+      "texto": "El amor envejece y el cuerpo se enfría. La voz casi no se mueve.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estallido",
+      "texto": "Los ofrecimientos se atropellan y al final él pregunta, extrañado, por qué ella se va.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El cambio de compás y de tono",
+      "texto": "La parte tranquila va en 3/4 y do mayor. La violenta, en 4/4 y si bemol mayor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La voz de Waters",
+      "texto": "Sube hasta forzarse en la última nota, un la agudo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La guitarra rítmica",
+      "texto": "La toca Lee Ritenour, en parte con pedal wah-wah. La solista es de Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La chica",
+      "texto": "Es la actriz Trudy Young.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra solista.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano y Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería y percusión.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Lee Ritenour",
+      "texto": "Guitarra rítmica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Trudy Young",
+      "texto": "Voz de la chica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Fue la cara B de Another Brick in the Wall, Pt. 2, publicada el 23 de noviembre de 1979, una semana antes que el álbum.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "En el rodaje de la película, Bob Geldof se cortó la mano de verdad al destrozar el cuarto y Alan Parker siguió filmando.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Lee Ritenour, guitarrista de sesión, toca también la acústica en Comfortably Numb.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Don't Leave Me Now",
+      "artista": "Pink Floyd",
+      "texto": "La habitación ya está vacía y Pink se dirige a su mujer."
+     },
+     {
+      "titulo": "Young Lust",
+      "artista": "Pink Floyd",
+      "texto": "Lo que ha pasado justo antes: la gira, la llamada y la chica."
+     },
+     {
+      "titulo": "Nobody Home",
+      "artista": "Pink Floyd",
+      "texto": "Otra noche de hotel y televisión, ya sin rabia."
+     },
+     {
+      "titulo": "Brain Damage",
+      "artista": "Pink Floyd",
+      "texto": "La pérdida de la razón contada con calma, seis años antes."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "One of My Turns (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/One_of_My_Turns"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Don't Leave Me Now",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/3QEWEv1tvHmVgsT5THpGDn",
+   "creado": 1798668598157,
+   "ficha": {
+    "titulo": "Don't Leave Me Now",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Art rock, rock progresivo",
+    "resumen": "Una súplica que se delata sola. Pink pide a su mujer que no lo abandone y, mientras lo hace, deja ver cómo la ha tratado.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la llamó una canción cínica y deprimente sobre la violencia en las parejas que se rompen. Dijo que tenía algo de autobiográfico, pero sobre todo de observación.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Pink no dice que la quiera. Dice para qué la necesita, y en esa lista la violencia aparece como una costumbre más.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El título pide compasión y la letra la va retirando.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera parte",
+      "texto": "Ruegos entrecortados, casi sin melodía. Entre una frase y otra se oye la respiración.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Segunda parte",
+      "texto": "La necesidad se vuelve amenaza y humillación, con la misma voz débil.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Entra la batería y Gilmour toma la voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La respiración",
+      "texto": "Es casi un instrumento rítmico durante la primera mitad.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Los acordes",
+      "texto": "Se suceden sin llevar a un sitio claro. La canción flota y no ofrece descanso.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "El bajo",
+      "texto": "Lo toca Gilmour. Waters se ocupa de la voz y del sintetizador EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La entrada del grupo",
+      "texto": "Llega muy tarde. Después de tanta contención parece un derrumbe.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz principal y EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz en la parte final, guitarra eléctrica y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano, órgano Hammond y Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Fue la cara B del sencillo Run Like Hell, de 1980.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El matrimonio fallido es uno de los traumas que forman el muro, junto con el padre muerto, la madre dominante y los maestros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "One of My Turns",
+      "artista": "Pink Floyd",
+      "texto": "La escena anterior: el estallido en el hotel."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 3",
+      "artista": "Pink Floyd",
+      "texto": "De la súplica al desprecio, en la canción siguiente."
+     },
+     {
+      "titulo": "The Trial",
+      "artista": "Pink Floyd",
+      "texto": "La mujer tendrá su turno para acusarlo."
+     },
+     {
+      "titulo": "Dogs",
+      "artista": "Pink Floyd",
+      "texto": "Otro hombre que acaba solo por la forma en que trata a los demás."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     },
+     {
+      "titulo": "Run Like Hell (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Run_Like_Hell"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Another Brick in the Wall, Pt. 3",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/5A7eooPKJHtr0UJmatjH4a",
+   "creado": 1798668598156,
+   "ficha": {
+    "titulo": "Another Brick in the Wall, Pt. 3",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, hard rock",
+    "resumen": "La más corta de las tres partes y la más dura. Pink decide que no necesita a nadie y mete a todo el mundo en el muro.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó que aquí el personaje se convence a sí mismo de que aislarse es lo deseable. Parece seguridad, pero es autoengaño.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Tras el estallido violento, todas las personas de su vida quedan reducidas a ladrillos.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Rechaza el consuelo y las drogas en la misma frase. Poco después dependerá de una inyección para salir a escena.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "Ruido de cristales y de televisores rotos.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estrofa única",
+      "texto": "Una lista de cosas que ya no necesita.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Conclusión",
+      "texto": "El estribillo cambia de sentido: ya no hay víctima, hay sentencia.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Más guitarra",
+      "texto": "Waters añade aquí guitarra rítmica, además del bajo. El sonido es más áspero que en las otras dos partes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La misma base",
+      "texto": "El tema de la segunda parte vuelve sin coro, sin solo y sin ganas de bailar.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "El corte",
+      "texto": "Termina sin desarrollo y deja paso a la despedida de Goodbye Cruel World.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz, bajo y guitarra rítmica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "En la película acompaña a buena parte de las imágenes rodadas para Hey You, que se quedó fuera del montaje.",
+      "nivel": "confirmado",
+      "fuentes": [
+       4
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Durante la gira de The Wall, un muro de ladrillos de cartón iba creciendo entre el grupo y el público. A esta altura del concierto estaba casi terminado.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3,
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Another Brick in the Wall, Pt. 1",
+      "artista": "Pink Floyd",
+      "texto": "El punto de partida: un niño que echa de menos a su padre."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 2",
+      "artista": "Pink Floyd",
+      "texto": "La parte colectiva, cuando todavía había otros al lado."
+     },
+     {
+      "titulo": "Goodbye Cruel World",
+      "artista": "Pink Floyd",
+      "texto": "El último ladrillo, un minuto después."
+     },
+     {
+      "titulo": "Hey You",
+      "artista": "Pink Floyd",
+      "texto": "El arrepentimiento, nada más cambiar de disco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Another Brick in the Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Another_Brick_in_the_Wall"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     },
+     {
+      "titulo": "Hey You (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hey_You_(Pink_Floyd_song)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Goodbye Cruel World",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/0ZXkKRO789QKBR6ME7pIDF",
+   "creado": 1798668598155,
+   "ficha": {
+    "titulo": "Goodbye Cruel World",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Art rock",
+    "resumen": "Poco más de un minuto para cerrar el muro. Pink se despide de todos con una voz apagada y termina el primer disco.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters contó que aquí el personaje se queda catatónico, encogido sobre sí mismo, y que con ello el muro está completo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Es una retirada: Pink sigue ahí, pero deja de responder. El resto de la historia sucede dentro del muro.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "La despedida no tiene rabia ni lágrimas, y esa falta de emoción es lo que más inquieta.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "Una figura de bajo repetida, sin prisa.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Despedida",
+      "texto": "Pocas frases. Avisa de que nadie va a hacerle cambiar de idea.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Corte",
+      "texto": "La última palabra se queda sola y no hay acorde final que la acompañe.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Casi nada",
+      "texto": "Bajo y voz de Waters con los teclados de Wright. No hay batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El silencio",
+      "texto": "Forma parte de la canción. En vinilo tocaba levantarse a cambiar de disco, con Pink ya encerrado.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Prophet-5 y órgano Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters describió también cómo se resolvía en directo: la canción marcaba el momento de completar el muro sobre el escenario.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "La gira empezó en febrero de 1980 en Los Ángeles y siguió hasta 1981. El muro separaba físicamente al grupo del público.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Hey You",
+      "artista": "Pink Floyd",
+      "texto": "La cara siguiente empieza con Pink arrepentido, llamando desde dentro."
+     },
+     {
+      "titulo": "Stop",
+      "artista": "Pink Floyd",
+      "texto": "Otra pieza mínima en la que Pink decide algo, esta vez en sentido contrario."
+     },
+     {
+      "titulo": "Another Brick in the Wall, Pt. 3",
+      "artista": "Pink Floyd",
+      "texto": "La decisión que lleva hasta aquí."
+     },
+     {
+      "titulo": "Wish You Were Here",
+      "artista": "Pink Floyd",
+      "texto": "Otra canción sobre alguien que está presente y a la vez se ha ido."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Hey You",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/7F02x6EKYIQV3VcTaTm7oN",
+   "creado": 1798668598154,
+   "ficha": {
+    "titulo": "Hey You",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo",
+    "resumen": "Pink se arrepiente de haberse encerrado y llama a los de fuera. Nadie puede oírlo.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la describió como un grito hacia el mundo exterior que Pink en realidad se canta a sí mismo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Ezrin le avisó por teléfono de que la tercera cara no funcionaba. Waters buscó la solución y colocó esta canción al principio.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Pink se da cuenta de que se equivocó, pero el muro ya no le deja ver ni oír a nadie.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "A mitad de canción una voz de narrador corta la esperanza. Gilmour pide ayuda y Waters explica por qué no llegará.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas de Gilmour",
+      "texto": "Llamadas a gente distinta: quien pasa frío, quien envejece, quien está solo. Todas sirven también para él.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Solo",
+      "texto": "La guitarra toca la melodía de Another Brick in the Wall en otra tonalidad, sobre un Hammond saturado.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Puente",
+      "texto": "Entra Waters. Su melodía se reutiliza en Bring the Boys Back Home.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Estrofa final",
+      "texto": "La petición se vuelve desesperada y termina defendiendo que juntos se resiste mejor.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El bajo sin trastes",
+      "texto": "Lo toca Gilmour, no Waters. Las notas resbalan debajo de los arpegios.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La guitarra acústica",
+      "texto": "Lleva una afinación parecida a la Nashville, con la sexta cuerda cambiada por un mi dos octavas más agudo. De ahí ese brillo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Los gusanos",
+      "texto": "El ruido que acompaña su aparición lo hizo James Guthrie con un taladro de mano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El sonar",
+      "texto": "Hacia el minuto 3:23 suena un pitido parecido al de un submarino, que recuerda al comienzo de Echoes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y voz en el puente y la última estrofa.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz en las dos primeras estrofas, guitarras, pedal steel y bajo sin trastes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano Fender Rhodes, Hammond y ARP Quadra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "James Guthrie",
+      "texto": "Taladro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se rodó para la película, pero la escena se eliminó, al parecer para acortarla. Una copia de trabajo en blanco y negro está entre los extras del DVD.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Fue la cara B de Comfortably Numb en junio de 1980.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El cambio de orden fue de última hora, igual que la sustitución de What Shall We Do Now? por Empty Spaces.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Comfortably Numb",
+      "artista": "Pink Floyd",
+      "texto": "Cierra la misma cara, con la inyección que anula estas ganas de salir."
+     },
+     {
+      "titulo": "Is There Anybody Out There?",
+      "artista": "Pink Floyd",
+      "texto": "La misma llamada, reducida a una sola pregunta."
+     },
+     {
+      "titulo": "Echoes",
+      "artista": "Pink Floyd",
+      "texto": "El otro pitido de sonar de Pink Floyd, y una letra sobre reconocerse en un desconocido."
+     },
+     {
+      "titulo": "Wish You Were Here",
+      "artista": "Pink Floyd",
+      "texto": "Guitarra acústica, Gilmour a la voz y otra distancia imposible de salvar."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Hey You (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hey_You_(Pink_Floyd_song)"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Is There Anybody Out There?",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/5HAjss9faCAowGY8dM24r6",
+   "creado": 1798668598153,
+   "ficha": {
+    "titulo": "Is There Anybody Out There?",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Art rock, folk",
+    "resumen": "Una pregunta repetida en la oscuridad y, después, una guitarra clásica. Pink comprueba si queda alguien al otro lado del muro.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la presentó como una pieza de ambiente.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La pregunta se repite y nadie contesta, lo que da a entender la respuesta.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "La segunda mitad cambia de aire por completo. Puede ser calma o puede ser que Pink haya dejado de esperar.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Primera mitad",
+      "texto": "Un zumbido de sintetizador, efectos y la voz que pregunta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Segunda mitad",
+      "texto": "Solo de guitarra clásica, cercano al folk inglés, con arreglo de Michael Kamen.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El guitarrista",
+      "texto": "No es Gilmour. Intentó tocar el solo, pero no quedó satisfecho con su técnica de dedos, y llamaron a Joe DiBlasi.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La gaviota",
+      "texto": "Ese chillido es la guitarra de Gilmour con los cables del pedal wah-wah enchufados al revés. Un sonido parecido está en Echoes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La televisión",
+      "texto": "De fondo hay diálogos de las series Gunsmoke y Gomer Pyle, U.S.M.C.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra eléctrica, efectos y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Sintetizadores.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Joe DiBlasi",
+      "texto": "Guitarra clásica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Michael Kamen",
+      "texto": "Arreglo orquestal.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "En la película, Pink se lanza contra el muro terminado. Durante la guitarra ordena sus pertenencias en el suelo del hotel.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El grupo tomó este título para el álbum en directo que recoge los conciertos de The Wall.",
+      "nivel": "confirmado",
+      "fuentes": [
+       4
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Echoes",
+      "artista": "Pink Floyd",
+      "texto": "De ahí viene el grito de gaviota hecho con el wah-wah."
+     },
+     {
+      "titulo": "Hey You",
+      "artista": "Pink Floyd",
+      "texto": "La canción anterior: la misma llamada, con toda la banda."
+     },
+     {
+      "titulo": "Nobody Home",
+      "artista": "Pink Floyd",
+      "texto": "La respuesta a la pregunta está en el título."
+     },
+     {
+      "titulo": "Set the Controls for the Heart of the Sun",
+      "artista": "Pink Floyd",
+      "texto": "Waters y la soledad en el espacio, en 1968."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Is There Anybody Out There? (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Is_There_Anybody_Out_There%3F"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     },
+     {
+      "titulo": "Empty Spaces (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Empty_Spaces"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Nobody Home",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/2gTnu5RZNVFVnWdjLnyUA5",
+   "creado": 1798668598152,
+   "ficha": {
+    "titulo": "Nobody Home",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Art rock",
+    "resumen": "Pink hace inventario en una habitación de hotel. Tiene canales, un piano y buena ropa, y nadie coge el teléfono. Fue la última canción escrita para el disco.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters reconoció que algunas líneas recuerdan a Syd Barrett, como la de las gomas elásticas en las botas, y dijo que habla de mucha gente a la que ha conocido.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "También la relacionó con su experiencia en la gira de estadios de 1977.",
+       "nivel": "confirmado",
+       "fuentes": [
+        2
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Los dedos manchados de nicotina y el piano de cola se atribuyen a Richard Wright, que supuestamente tenía entonces problemas con la cocaína.",
+       "nivel": "probable",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Cada objeto de la lista debería llenar el cuarto y acaba subrayando lo vacío que está.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Inventario",
+      "texto": "Cosas pequeñas y de famoso mezcladas, sin orden de importancia.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillo",
+      "texto": "La llamada a casa que nadie contesta.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Final",
+      "texto": "Quedan las ganas de volar y ningún sitio al que ir.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La televisión",
+      "texto": "Se cuelan frases de un programa, entre ellas una de la comedia Gomer Pyle, U.S.M.C.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La orquesta",
+      "texto": "Entra por detrás del piano y agranda una escena muy doméstica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El bajo",
+      "texto": "Lo toca Gilmour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La voz",
+      "texto": "Waters casi habla. Cuando sube, la orquesta sube con él.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz y EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano y Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "New York Symphony Orchestra",
+      "texto": "Orquesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Nació de una discusión. Gilmour y Ezrin retaron a Waters a escribir una canción más, él se marchó enfadado y volvió con esta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Las fuentes no coinciden en el plazo: Gilmour recordaba que fue al día siguiente y otros hablan de dos días.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Wright salió del grupo durante la creación de The Wall, por presión de Waters. No se contó a la prensa y tocó en la gira como músico contratado.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "El retrato más conocido de Syd Barrett, de 1975."
+     },
+     {
+      "titulo": "Comfortably Numb",
+      "artista": "Pink Floyd",
+      "texto": "Tres canciones después, alguien entra por fin en la habitación. Es un médico."
+     },
+     {
+      "titulo": "One of My Turns",
+      "artista": "Pink Floyd",
+      "texto": "El mismo cuarto y la misma televisión, con más furia."
+     },
+     {
+      "titulo": "Jugband Blues",
+      "artista": "Pink Floyd",
+      "texto": "La despedida de Barrett en 1968, también con la sensación de no estar presente."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Nobody Home (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nobody_Home"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Vera",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/7FCiDC7ojdm19CJePq6QAe",
+   "creado": 1798668598151,
+   "ficha": {
+    "titulo": "Vera",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Art rock, folk",
+    "resumen": "Minuto y medio dedicado a Vera Lynn, la voz de la Segunda Guerra Mundial en el Reino Unido. Pink se pregunta qué fue de ella y de lo que prometía.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó que el recuerdo lo provoca una película de guerra en la televisión, que se oye en el disco.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Vera Lynn cantaba que los separados volverían a encontrarse. Para un hijo que perdió a su padre en la guerra, la promesa no se cumplió.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "La pregunta final va dirigida a los oyentes. Pink busca a alguien que sienta lo mismo.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "Sonidos de la película de guerra.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Pregunta",
+      "texto": "Quién se acuerda de ella y de aquel día soleado que anunciaba.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Llamada",
+      "texto": "El nombre repetido, como si pudiera contestar.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La orquesta",
+      "texto": "Acompaña a una guitarra acústica en lugar de batería y guitarras eléctricas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La brevedad",
+      "texto": "Se interrumpe antes de llegar a ser una canción completa, como un recuerdo que no se deja retener.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "El enlace",
+      "texto": "Va directa a los tambores de Bring the Boys Back Home. Conviene escucharlas juntas.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra acústica y bajo.",
+      "nivel": "probable",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Prophet-5.",
+      "nivel": "probable",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Orquesta de Nueva York",
+      "texto": "Orquesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Las partes orquestales del disco se grabaron en los estudios CBS de Nueva York, con arreglos de Michael Kamen y sin el grupo delante.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "El padre de Waters murió en la guerra. El de Pink, también.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "We'll Meet Again",
+      "artista": "Vera Lynn",
+      "texto": "La canción de 1939 a la que alude la letra."
+     },
+     {
+      "titulo": "Bring the Boys Back Home",
+      "artista": "Pink Floyd",
+      "texto": "La segunda mitad de la misma idea, a gritos."
+     },
+     {
+      "titulo": "Goodbye Blue Sky",
+      "artista": "Pink Floyd",
+      "texto": "Los bombardeos recordados desde la infancia."
+     },
+     {
+      "titulo": "The Gunner's Dream",
+      "artista": "Pink Floyd",
+      "texto": "En 1983 Waters volvió al soldado muerto y a la promesa de la posguerra."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Bring the Boys Back Home",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/4TUStFzBGQqn0GrkzVWFV4",
+   "creado": 1798668598150,
+   "ficha": {
+    "titulo": "Bring the Boys Back Home",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Art rock, música orquestal",
+    "resumen": "Un coro y una orquesta militar piden que los chicos vuelvan a casa. Waters la consideraba el centro de The Wall.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters dijo que era la canción central del álbum. Habla de la guerra y también de no permitir que otras ocupaciones pesen más que la familia y los amigos.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Los chicos son los soldados, pero también los músicos de gira y cualquier padre que falta.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Después de tantas canciones sobre un hombre solo, aquí cantan muchos. Dura poco.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Coro",
+      "texto": "Una única petición, con aire de himno.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Derrumbe",
+      "texto": "La música se deshace y vuelven voces de otras partes del disco, junto a unos golpes en la puerta.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Pregunta final",
+      "texto": "Regresa la de Is There Anybody Out There?, justo antes de que entre el médico.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Las cajas",
+      "texto": "La percusión militar es de Joe Porcaro, padre de Jeff, el batería de Mother.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El coro",
+      "texto": "Lo pone la ópera de Nueva York. No tocan ni Gilmour, ni Wright, ni Mason.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La melodía",
+      "texto": "Procede del puente de Hey You. Escúchalas una detrás de otra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Joe Porcaro",
+      "texto": "Caja.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "New York City Opera",
+      "texto": "Coro.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Orquesta de Nueva York",
+      "texto": "Orquesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Se grabó en los estudios CBS de Nueva York. En las sesiones orquestales participaron músicos de la Filarmónica y de la Sinfónica de la ciudad.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Pese a los créditos del grupo, varias piezas de esta cara apenas cuentan con sus miembros. Waters firma en solitario 22 de las 26 del álbum.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Vera",
+      "artista": "Pink Floyd",
+      "texto": "La introducción, en voz baja."
+     },
+     {
+      "titulo": "Hey You",
+      "artista": "Pink Floyd",
+      "texto": "De ahí sale la melodía."
+     },
+     {
+      "titulo": "Us and Them",
+      "artista": "Pink Floyd",
+      "texto": "Otra canción sobre quienes mandan y quienes caen."
+     },
+     {
+      "titulo": "When the Tigers Broke Free",
+      "artista": "Pink Floyd",
+      "texto": "El relato de uno de los que no volvieron: el padre de Waters."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     },
+     {
+      "titulo": "Hey You (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hey_You_(Pink_Floyd_song)"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Comfortably Numb",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/5HNCy40Ni5BZJFw1TKzRsC",
+   "creado": 1798668598149,
+   "ficha": {
+    "titulo": "Comfortably Numb",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo",
+    "resumen": "Un médico pincha a Pink para que pueda actuar. Waters canta al doctor y Gilmour, al paciente que se aleja. Incluye dos de los solos de guitarra más admirados del rock.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters partió de algo que le pasó en 1977. Antes de un concierto en Filadelfia le inyectaron un tranquilizante para unos dolores de estómago y tocó sin apenas poder levantar el brazo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "En la historia, el médico prepara al personaje para salir a escena. Waters la relacionó con la presión de que el espectáculo continúe a cualquier precio.",
+       "nivel": "confirmado",
+       "fuentes": [
+        2
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El médico pregunta dónde duele y el paciente responde con un recuerdo de infancia. Hablan de cosas distintas y nadie lo nota.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El alivio es real, pero sirve a quien necesita que Pink trabaje. Sale curado de sentir, no de lo que le pasa.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Estrofas",
+      "texto": "El doctor llama, tranquiliza, pincha y avisa de que es hora de salir.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estribillos",
+      "texto": "Pink oye las voces a lo lejos y recuerda una fiebre de niño y algo que vio un instante y perdió.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Solo final",
+      "texto": "Sin letra. En la mezcla se retira la orquesta y quedan el grupo y la guitarra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "El cambio de voz",
+      "texto": "Waters en las estrofas, en si menor. Gilmour en el estribillo. Cada uno parece estar en una habitación distinta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "El segundo solo",
+      "texto": "Gilmour grabó cinco o seis tomas y la definitiva es un montaje de las mejores. Usó distorsión Big Muff y eco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Las acústicas",
+      "texto": "En el estribillo suenan dos con una afinación parecida a la Nashville. La segunda la toca Lee Ritenour.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "La orquesta",
+      "texto": "Los arreglos son de Michael Kamen y llenan la parte cantada.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, voz en los estribillos, guitarras, pedal steel, Prophet-5 y bajo en los estribillos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, voz y bajo en las estrofas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Michael Kamen",
+      "texto": "Arreglo orquestal.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Lee Ritenour",
+      "texto": "Guitarra acústica.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Gilmour tenía la música desde 1978, de las sesiones de su primer disco en solitario. El título provisional era The Doctor.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Waters y Gilmour discutieron por la mezcla. Uno prefería la versión con orquesta de Ezrin y Kamen; el otro, una más seca. El disco usa la orquesta en la canción y la versión de Gilmour en el solo final.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Gilmour la consideraba el último rescoldo de su capacidad para trabajar con Waters.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "Con ella terminó la última actuación de Pink Floyd con Waters, en el Live 8 de Londres, el 2 de julio de 2005.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     },
+     {
+      "texto": "En la gira de The Wall, Waters cantaba al pie del muro y Gilmour tocaba los solos desde lo alto.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Run Like Hell",
+      "artista": "Pink Floyd",
+      "texto": "Pink, ya en el escenario y bajo los efectos de la inyección."
+     },
+     {
+      "titulo": "Hey You",
+      "artista": "Pink Floyd",
+      "texto": "La misma afinación brillante y otro reparto de voces."
+     },
+     {
+      "titulo": "Shine On You Crazy Diamond (Pts. 1-5)",
+      "artista": "Pink Floyd",
+      "texto": "Gilmour cuenta con la guitarra lo que la letra no dice."
+     },
+     {
+      "titulo": "Comfortably Numb",
+      "artista": "Scissor Sisters",
+      "texto": "Versión bailable que llegó al número 10 en el Reino Unido en 2004."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Comfortably Numb (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comfortably_Numb"
+     },
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "The Show Must Go On",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/077OhUjy58qkjscrXjW696",
+   "creado": 1798668598148,
+   "ficha": {
+    "titulo": "The Show Must Go On",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, pop vocal",
+    "resumen": "La medicina ha hecho efecto y hay que salir a tocar. Pink duda, pide volver a casa y el coro lo empuja al escenario.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la relacionó con Comfortably Numb y con la presión que lleva a actuar aunque uno no esté en condiciones.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Es el último momento en que se oye a Pink antes de transformarse. Se pregunta si ha sido culpa suya y no obtiene respuesta.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El título es la frase que se repite en el teatro. Aquí suena a orden.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Llamada",
+      "texto": "Pide auxilio a sus padres como un niño.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Dudas",
+      "texto": "Repasa qué ha pasado y si está a tiempo de echarse atrás.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Resolución",
+      "texto": "El coro cierra la discusión por él.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Los coros",
+      "texto": "Bruce Johnston, Toni Tennille, Joe Chemay, Jon Joyce, Stan Farber y Jim Haas cantan también en otras canciones de esta cara. Johnston es miembro de los Beach Boys.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La voz principal",
+      "texto": "Es Gilmour, aunque la canción la firma Waters.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El tono",
+      "texto": "Armonías dulces para una situación angustiosa. El choque es deliberado.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música y letra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz, guitarra acústica y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Piano y Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bruce Johnston, Toni Tennille, Joe Chemay, Jon Joyce, Stan Farber y Jim Haas",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Los coros se grabaron con cantantes de sesión, en un disco en el que Waters y Ezrin recurrieron a muchos músicos de fuera.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En la entrevista de 1979, Waters recordó haber actuado él mismo enfermo o deprimido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       1
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Comfortably Numb",
+      "artista": "Pink Floyd",
+      "texto": "La inyección que hace posible esta salida a escena."
+     },
+     {
+      "titulo": "In the Flesh",
+      "artista": "Pink Floyd",
+      "texto": "Lo que aparece al levantarse el telón."
+     },
+     {
+      "titulo": "Mother",
+      "artista": "Pink Floyd",
+      "texto": "La persona a la que Pink sigue llamando cuando tiene miedo."
+     },
+     {
+      "titulo": "The Show Must Go On",
+      "artista": "Queen",
+      "texto": "Mismo título en 1991, con el sentido contrario: seguir como forma de resistencia."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "In the Flesh",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/5OFi9CIyD6s1oENyHapK2W",
+   "creado": 1798668598147,
+   "ficha": {
+    "titulo": "In the Flesh",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, hard rock",
+    "resumen": "Vuelve la música del principio, sin interrogación. Pink se cree un dictador y convierte su concierto en un mitin.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Para Waters, el aislamiento acumulado desemboca en los sentimientos fascistas del personaje.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Al hablar de esta parte del disco recordó el concierto de Montreal de 1977 en el que escupió a un seguidor.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El cantante señala a minorías entre el público y las amenaza. La letra enseña lo fácil que resulta, con luces y volumen, que un público aplauda el odio.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "Pink no ha salido del muro. Ha metido dentro al público.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Apertura",
+      "texto": "El mismo riff que abría el disco, ahora con un coro solemne.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Anuncio",
+      "texto": "El verdadero Pink no ha podido venir y lo sustituye otra banda.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Selección",
+      "texto": "El líder recorre la sala con la mirada y decide quién sobra.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Compáralas",
+      "texto": "Escucha esta y In the Flesh? seguidas. La música es casi igual y la letra ha pasado de la advertencia a la persecución.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "El coro",
+      "texto": "Las mismas voces amables de The Show Must Go On acompañan aquí a un discurso de odio.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El órgano",
+      "texto": "Vuelve Fred Mandel al Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voz, bajo y EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarra eléctrica y ARP Quadra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Fred Mandel",
+      "texto": "Órgano Hammond.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "James Guthrie",
+      "texto": "ARP Quadra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bruce Johnston, Toni Tennille, Joe Chemay, Jon Joyce, Stan Farber y Jim Haas",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "El título recupera el nombre de la gira de 1977, en la que Waters empezó a sentirse separado del público.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En la película de 1982, dirigida por Alan Parker, Pink es Bob Geldof, cantante de The Boomtown Rats.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "In the Flesh?",
+      "artista": "Pink Floyd",
+      "texto": "La primera aparición del tema, con la pregunta aún abierta."
+     },
+     {
+      "titulo": "Run Like Hell",
+      "artista": "Pink Floyd",
+      "texto": "El mitin sale a la calle."
+     },
+     {
+      "titulo": "Waiting for the Worms",
+      "artista": "Pink Floyd",
+      "texto": "La tercera y peor fase del delirio."
+     },
+     {
+      "titulo": "Pigs (Three Different Ones)",
+      "artista": "Pink Floyd",
+      "texto": "Waters contra quienes imponen su moral, en Animals."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Run Like Hell",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/0EaLRxrtnq7Mqhdf8q9txr",
+   "creado": 1798668598146,
+   "ficha": {
+    "titulo": "Run Like Hell",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, hard rock",
+    "resumen": "La multitud de Pink sale de caza. Sobre un eco de guitarra que no se detiene, la letra aconseja correr.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters la situó dentro del concierto: es una canción más del espectáculo, cantada bajo el efecto de las drogas. El público corea el nombre del grupo y acaba coreando la palabra martillo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Pink, en pleno delirio, se cree un dictador y convierte a su público en una turba violenta.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "La letra cambia de lado sin avisar. A ratos habla el perseguidor y a ratos alguien que conoce el peligro.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "El público corea y la guitarra arranca con un ritmo de motor.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Estrofas",
+      "texto": "Consejos para esconderse, dichos con voz de amenaza.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Interludio",
+      "texto": "Carreras, jadeos, risas y un frenazo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La guitarra",
+      "texto": "Gilmour afina en re grave la sexta cuerda y deja que el eco complete el ritmo. Toca menos notas de las que se oyen.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El solo de Wright",
+      "texto": "Lo hace con un Prophet-5. Wikipedia lo señala como el único solo de teclado del disco.",
+      "nivel": "probable",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Los efectos",
+      "texto": "Guthrie corre y jadea, y Phil Taylor, técnico del grupo, pone el chirrido de neumáticos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Los platillos",
+      "texto": "Algunos están grabados al revés.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "David Gilmour",
+      "texto": "Música, guitarras, bajo y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Roger Waters",
+      "texto": "Letra, voz principal, risas y gritos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bobbye Hall",
+      "texto": "Congas y bongós.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "James Guthrie y Phil Taylor",
+      "texto": "Efectos de sonido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Waters tenía una versión con música suya, que se descartó en las maquetas.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Salió como sencillo en abril de 1980. Llegó al 15 en Canadá y al 53 en Estados Unidos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Es la última composición firmada por Gilmour y Waters juntos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Tras la marcha de Waters, Pink Floyd cerró muchos conciertos con ella, en versiones de más de nueve minutos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Gilmour la dejó fuera de su gira de 2024 porque la letra le parecía aterradora y violenta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Short and Sweet",
+      "artista": "David Gilmour",
+      "texto": "De su disco de 1978. Gilmour reconocía el parecido: misma afinación y acordes sobre re."
+     },
+     {
+      "titulo": "The Trial",
+      "artista": "Pink Floyd",
+      "texto": "Comparte la secuencia de acordes de las estrofas."
+     },
+     {
+      "titulo": "One of These Days",
+      "artista": "Pink Floyd",
+      "texto": "Otro ritmo construido con eco, en este caso en el bajo."
+     },
+     {
+      "titulo": "Young Lust",
+      "artista": "Pink Floyd",
+      "texto": "El Pink fanfarrón de antes de la caída."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Run Like Hell (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Run_Like_Hell"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Waiting for the Worms",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/2DVkYfl2YuOMlRfC98srEG",
+   "creado": 1798668598145,
+   "ficha": {
+    "titulo": "Waiting for the Worms",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo",
+    "resumen": "El delirio de Pink llega al extremo: un desfile, un megáfono y un programa de odio. Entre medias se cuela una voz dulce que promete volver a los buenos tiempos.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó que el efecto de las drogas va pasando y los sentimientos verdaderos del personaje intentan volver.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      },
+      {
+       "texto": "Los martillos simbolizan la opresión. El discurso con megáfono lo relacionó con una marcha del National Front, la extrema derecha británica, en Londres.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Pink se ve a sí mismo como un dictador que agita el odio racista. Algunos estudiosos leen aquí el temor de Waters a una deriva ultranacionalista en su país.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "Los gusanos son la descomposición: lo que crece dentro de quien lleva demasiado tiempo encerrado.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "La voz amable de Gilmour es la más peligrosa, porque presenta la expulsión de los inmigrantes como un recuerdo feliz.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Entrada",
+      "texto": "Pink se despide de cualquier contacto con los demás, ya detrás de su muro.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Alternancia",
+      "texto": "La voz áspera de Waters y la serena de Gilmour se turnan sobre una marcha lenta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Megáfono",
+      "texto": "La arenga pierde sentido poco a poco mientras la multitud corea la palabra martillo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Final",
+      "texto": "Un grito lo detiene todo y empieza Stop.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "La cuenta",
+      "texto": "Se hace en alemán. La referencia al nazismo está antes de la primera palabra de la letra.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El motivo recurrente",
+      "texto": "Cerca del final aparece la figura de cuatro notas que comparten Another Brick in the Wall, Hey You y The Trial.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Los coros",
+      "texto": "Son de los mismos cantantes de sesión que en The Show Must Go On, más Ezrin y Wright.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El volumen",
+      "texto": "El coro de la multitud crece hasta tapar al líder. Al final ya no manda él.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra, voces, megáfono y EMS VCS 3.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Voz, guitarras, bajo y Prophet-5.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Órgano y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Piano y coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bruce Johnston, Toni Tennille, Joe Chemay, Jon Joyce, Stan Farber y Jim Haas",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Su título de trabajo era Follow the Worms.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Para la película, Gerald Scarfe animó los martillos que desfilan, una de las imágenes más conocidas de The Wall.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En directo, Waters la cantaba con abrigo de cuero y megáfono. Al final las luces se apagaban y aparecía un muñeco de Pink.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Stop",
+      "artista": "Pink Floyd",
+      "texto": "La interrupción que llega justo después."
+     },
+     {
+      "titulo": "The Happiest Days of Our Lives",
+      "artista": "Pink Floyd",
+      "texto": "La arenga usa un ritmo parecido al de la canción de los maestros."
+     },
+     {
+      "titulo": "Sheep",
+      "artista": "Pink Floyd",
+      "texto": "Otra masa que obedece hasta que deja de hacerlo."
+     },
+     {
+      "titulo": "The Fletcher Memorial Home",
+      "artista": "Pink Floyd",
+      "texto": "En 1983 Waters pasó de los dictadores imaginarios a los gobernantes con nombre y apellidos."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "Waiting for the Worms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Waiting_for_the_Worms"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Stop",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/21L1dVOTGhvAKvBXXnTIHj",
+   "creado": 1798668598144,
+   "ficha": {
+    "titulo": "Stop",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Art rock",
+    "resumen": "Treinta segundos. Pink frena el delirio, quiere quitarse el uniforme y volver a casa, y se da cuenta de que antes tiene que saber si es culpable.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters situó aquí el paso hacia el juicio, que es del personaje contra sí mismo.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "Es la primera vez que Pink asume una responsabilidad. Hasta ahora los ladrillos los ponían otros.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "La culpa es lo que lo saca del muro. Necesita un veredicto para poder dejar de esconderse.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Alto",
+      "texto": "Una orden a todo lo anterior, incluido él mismo.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Cansancio",
+      "texto": "Renuncia al papel de líder.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "Duda",
+      "texto": "Se pregunta si ha sido culpable desde el principio. La respuesta es The Trial.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Voz y piano",
+      "texto": "El piano lo toca Ezrin. No hay ningún otro músico del grupo aparte de Waters.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El hueco",
+      "texto": "Llega después del momento más ruidoso del disco. El silencio de alrededor pesa tanto como las notas.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "Dura 30 segundos y es la pieza más corta del álbum.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "En los conciertos, la palabra del título la cantaba un muñeco de Pink al empezar el tema.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "The Trial",
+      "artista": "Pink Floyd",
+      "texto": "El juicio que pide."
+     },
+     {
+      "titulo": "Waiting for the Worms",
+      "artista": "Pink Floyd",
+      "texto": "Lo que detiene."
+     },
+     {
+      "titulo": "Goodbye Cruel World",
+      "artista": "Pink Floyd",
+      "texto": "La otra decisión en un minuto: allí se encierra, aquí quiere salir."
+     },
+     {
+      "titulo": "Speak to Me",
+      "artista": "Pink Floyd",
+      "texto": "Otra pieza mínima de Pink Floyd que solo se entiende con lo que viene después."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     },
+     {
+      "titulo": "Waiting for the Worms (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Waiting_for_the_Worms"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "The Trial",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/1UMXtudajhlocMzXVSngDU",
+   "creado": 1798668598143,
+   "ficha": {
+    "titulo": "The Trial",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Rock progresivo, opereta",
+    "resumen": "Pink se juzga a sí mismo. Declaran el maestro, la esposa y la madre, y un juez grotesco lo condena a lo que más teme: que lo vean.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters explicó que el juicio ocurre dentro de la cabeza de Pink y que el juez es parte de él. El resultado es dejar de estar aislado.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "La condena consiste en quedar expuesto ante los demás. Para eso hay que derribar el muro.",
+       "nivel": "interpretacion",
+       "fuentes": [
+        2
+       ]
+      },
+      {
+       "texto": "El delito es haber mostrado sentimientos. El tribunal castiga con más sentimientos, y el castigo acaba siendo la cura.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Fiscal",
+      "texto": "Abre la sesión y presenta el caso con aire de comedia musical.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Testigos",
+      "texto": "El maestro, la esposa y la madre dan su versión. Entre uno y otro, Pink canta que se ha vuelto loco.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Juez",
+      "texto": "Entran la guitarra de Gilmour y la batería de Mason. Llega el veredicto.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Derrumbe",
+      "texto": "La multitud pide tirar el muro y se oye caer.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Una voz, muchos papeles",
+      "texto": "Los hace todos Waters: acento escocés para el maestro, del norte de Inglaterra para la madre y londinense popular para el fiscal y el juez.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La orquesta",
+      "texto": "Lleva casi toda la canción. El grupo de rock no aparece hasta la sentencia.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Los acordes",
+      "texto": "La secuencia es la misma de Run Like Hell, irreconocible con otro arreglo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "El motivo final",
+      "texto": "La guitarra distorsionada recupera la melodía de Another Brick in the Wall.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y todas las voces de los personajes.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin",
+      "texto": "Coautor de la canción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "David Gilmour",
+      "texto": "Guitarras y bajo.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Richard Wright",
+      "texto": "Piano.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Nick Mason",
+      "texto": "Bombo y platos.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Michael Kamen",
+      "texto": "Dirección de la orquesta.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Vicki Brown y Clare Torry",
+      "texto": "Coros.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "El primer título fue Trial by Puppet.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "texto": "Gerald Scarfe la animó para los conciertos y la película: el maestro es una marioneta, la madre se convierte en muro y el juez es un trasero con peluca.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Es la única canción del disco firmada por Ezrin, el productor canadiense que ordenó la historia.",
+      "nivel": "confirmado",
+      "fuentes": [
+       3
+      ]
+     },
+     {
+      "texto": "Clare Torry, que aquí hace coros, es la voz de The Great Gig in the Sky.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "Outside the Wall",
+      "artista": "Pink Floyd",
+      "texto": "El epílogo, con el muro ya en el suelo."
+     },
+     {
+      "titulo": "The Great Gig in the Sky",
+      "artista": "Pink Floyd",
+      "texto": "La actuación principal de Clare Torry con Pink Floyd."
+     },
+     {
+      "titulo": "Mother",
+      "artista": "Pink Floyd",
+      "texto": "La declaración completa de una de las testigos, en la primera cara."
+     },
+     {
+      "titulo": "Run Like Hell",
+      "artista": "Pink Floyd",
+      "texto": "Los mismos acordes con guitarra y eco."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Trial (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Trial_(song)"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
+  },
+  {
+   "titulo": "Outside the Wall",
+   "artista": "Pink Floyd",
+   "album": "The Wall",
+   "url": "https://open.spotify.com/track/1nW0lHGLpE1iQDP5Nvt3x1",
+   "creado": 1798668598142,
+   "ficha": {
+    "titulo": "Outside the Wall",
+    "artista": "Pink Floyd",
+    "album": "The Wall",
+    "anio": "1979",
+    "genero": "Folk, art rock",
+    "resumen": "Después del derrumbe, una tonada de feria. Recuerda que fuera del muro hay gente que te quiere y que también se cansa. La melodía devuelve al principio del disco.",
+    "significado": {
+     "autores": [
+      {
+       "texto": "Waters señaló que la melodía del cierre vuelve y da al álbum forma de círculo. No quiso explicar qué significa esta última declaración.",
+       "nivel": "confirmado",
+       "fuentes": [
+        1
+       ]
+      }
+     ],
+     "interpretaciones": [
+      {
+       "texto": "El punto de vista cambia. Por primera vez se piensa en quienes estaban al otro lado, esperando a que alguien saliera.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      },
+      {
+       "texto": "El final no promete nada. La historia puede volver a empezar en cuanto se reproduce la primera canción.",
+       "nivel": "interpretacion",
+       "fuentes": []
+      }
+     ]
+    },
+    "secciones": [
+     {
+      "nombre": "Los de fuera",
+      "texto": "Gente que va sola o en grupo y que sigue acercándose al muro.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "El desgaste",
+      "texto": "Algunos abandonan. Querer a quien se encierra también cansa.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     },
+     {
+      "nombre": "La frase cortada",
+      "texto": "El disco termina a mitad de una pregunta, y el resto se oye al comienzo de In the Flesh?",
+      "nivel": "probable",
+      "fuentes": []
+     }
+    ],
+    "guia": [
+     {
+      "nombre": "Los instrumentos",
+      "texto": "Concertina, clarinete y mandolina, tocados por músicos invitados. Ni guitarras eléctricas ni batería.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "La voz",
+      "texto": "Waters recita más que canta, y un coro infantil lo sigue.",
+      "nivel": "probable",
+      "fuentes": []
+     },
+     {
+      "nombre": "El bucle",
+      "texto": "Pon el disco en repetición y escucha cómo encaja el final con los primeros segundos.",
+      "nivel": "interpretacion",
+      "fuentes": []
+     }
+    ],
+    "creditos": [
+     {
+      "nombre": "Roger Waters",
+      "texto": "Música, letra y voz.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Frank Marocco",
+      "texto": "Concertina.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Larry Williams",
+      "texto": "Clarinete.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Trevor Veitch",
+      "texto": "Mandolina.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     },
+     {
+      "nombre": "Bob Ezrin, David Gilmour, James Guthrie y Roger Waters",
+      "texto": "Producción.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "creacion": [
+     {
+      "texto": "The Wall se publicó el 30 de noviembre de 1979. Fue número uno en Estados Unidos durante 15 semanas y llegó al 3 en el Reino Unido.",
+      "nivel": "confirmado",
+      "fuentes": [
+       2
+      ]
+     }
+    ],
+    "banda": [
+     {
+      "texto": "Wright ya no participó en The Final Cut (1983), el último álbum de Pink Floyd con Waters.",
+      "nivel": "confirmado",
+      "fuentes": []
+     }
+    ],
+    "conexiones": [
+     {
+      "titulo": "In the Flesh?",
+      "artista": "Pink Floyd",
+      "texto": "Donde vuelve a empezar todo."
+     },
+     {
+      "titulo": "The Trial",
+      "artista": "Pink Floyd",
+      "texto": "El derrumbe que la precede."
+     },
+     {
+      "titulo": "Eclipse",
+      "artista": "Pink Floyd",
+      "texto": "Otro cierre breve que intenta abarcar todo el disco."
+     },
+     {
+      "titulo": "Two Suns in the Sunset",
+      "artista": "Pink Floyd",
+      "texto": "El final de The Final Cut, la despedida de Waters del grupo."
+     }
+    ],
+    "fuentes": [
+     {
+      "titulo": "Roger Waters con Tommy Vance, BBC Radio 1, noviembre de 1979 (Brain Damage)",
+      "url": "https://brain-damage.co.uk/roger-waters-interviews/november-1979-bbc-radio-1.html"
+     },
+     {
+      "titulo": "The Wall (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wall"
+     }
+    ]
+   }
   }
  ],
  "colores": {
@@ -28049,6 +33225,12 @@
    "#534f52",
    "#1a1141",
    "#f9f7f5"
+  ],
+  "cqyv74if6sqi": [
+   "#f1f0ed",
+   "#c9c6c0",
+   "#87847e",
+   "#2b2a29"
   ]
  }
 }
